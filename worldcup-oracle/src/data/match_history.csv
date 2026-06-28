@@ -1,0 +1,3001 @@
+date,home_team,away_team,home_score,away_score,tournament,neutral
+2010-01-01,Brazil,Switzerland,2,0,FIFA World Cup,0
+2010-01-05,Qatar,Iran,0,0,UEFA Nations League,0
+2010-01-05,France,Jamaica,2,0,CAF WCQ,0
+2010-01-06,Cameroon,Tunisia,3,3,Friendly,0
+2010-01-09,Cameroon,Netherlands,2,0,Friendly,1
+2010-01-10,Austria,France,1,2,UEFA Nations League,1
+2010-01-11,Slovakia,Algeria,0,2,CONCACAF WCQ,1
+2010-01-13,Poland,Venezuela,2,0,AFC WCQ,0
+2010-01-14,Japan,Saudi Arabia,1,4,Friendly,0
+2010-01-17,Costa Rica,Mexico,1,2,Friendly,1
+2010-01-21,Morocco,Ghana,4,2,CONCACAF WCQ,0
+2010-01-22,Spain,Uruguay,0,2,Friendly,0
+2010-01-23,Japan,Croatia,1,0,Friendly,0
+2010-01-23,Venezuela,Senegal,1,2,CONCACAF WCQ,0
+2010-01-26,Egypt,Mexico,2,0,CONCACAF WCQ,1
+2010-01-26,Canada,Tunisia,0,2,CONCACAF WCQ,0
+2010-01-26,Argentina,Poland,0,1,CAF WCQ,1
+2010-01-27,Slovakia,USA,0,2,FIFA World Cup,0
+2010-01-28,Mexico,Panama,0,2,CONCACAF WCQ,1
+2010-01-30,England,Germany,0,1,Friendly,0
+2010-01-31,Trinidad and Tobago,Canada,0,2,Friendly,0
+2010-02-06,Ecuador,Spain,1,1,CONCACAF WCQ,1
+2010-02-07,South Korea,Peru,4,0,AFC WCQ,0
+2010-02-07,South Africa,Brazil,2,3,FIFA World Cup,1
+2010-02-10,Ivory Coast,Mexico,0,1,FIFA World Cup,1
+2010-02-11,Belgium,Nigeria,2,0,CONMEBOL WCQ,1
+2010-02-12,Nigeria,Slovakia,2,3,AFC WCQ,1
+2010-02-12,South Korea,England,1,1,FIFA World Cup,0
+2010-02-13,Serbia,Colombia,0,1,AFC WCQ,0
+2010-02-14,Portugal,Iraq,0,3,AFC WCQ,0
+2010-02-15,Algeria,Serbia,0,3,Friendly,1
+2010-02-18,Iraq,Costa Rica,0,0,CONCACAF WCQ,0
+2010-02-22,Croatia,Belgium,2,0,UEFA Nations League,0
+2010-02-24,Jamaica,Cameroon,1,1,AFC WCQ,1
+2010-02-24,Ecuador,Italy,1,2,CAF WCQ,1
+2010-02-26,Czechia,Spain,1,2,CONCACAF WCQ,0
+2010-03-01,France,Switzerland,0,1,AFC WCQ,0
+2010-03-04,Tunisia,Algeria,0,1,FIFA World Cup,0
+2010-03-06,Portugal,Cameroon,2,1,CONMEBOL WCQ,0
+2010-03-07,Uruguay,England,0,0,Friendly,0
+2010-03-10,Jamaica,Qatar,0,2,CONCACAF WCQ,0
+2010-03-10,Panama,Argentina,0,0,CONCACAF WCQ,1
+2010-03-13,Netherlands,Japan,1,0,CONMEBOL WCQ,0
+2010-03-14,Iraq,Algeria,1,1,CAF WCQ,1
+2010-03-18,Morocco,Spain,0,4,AFC WCQ,0
+2010-03-21,Nigeria,Colombia,1,2,FIFA World Cup,0
+2010-03-25,Colombia,Senegal,2,2,FIFA World Cup,0
+2010-03-28,Venezuela,England,2,2,AFC WCQ,1
+2010-03-28,Morocco,Iraq,0,1,AFC WCQ,0
+2010-03-28,Egypt,Ivory Coast,1,1,AFC WCQ,1
+2010-03-28,South Korea,France,0,2,FIFA World Cup,0
+2010-03-29,Chile,Germany,0,1,CONMEBOL WCQ,0
+2010-03-29,Australia,Colombia,0,0,AFC WCQ,0
+2010-03-30,Japan,South Africa,1,1,CONMEBOL WCQ,0
+2010-03-30,Costa Rica,Nigeria,1,3,CAF WCQ,0
+2010-03-31,Saudi Arabia,Uruguay,2,3,CAF WCQ,0
+2010-03-31,Venezuela,Serbia,1,0,CAF WCQ,1
+2010-04-01,Australia,Iran,0,2,FIFA World Cup,0
+2010-04-01,Ivory Coast,Netherlands,3,4,Friendly,0
+2010-04-02,Spain,Egypt,2,0,CAF WCQ,0
+2010-04-04,Czechia,Nigeria,1,1,CAF WCQ,0
+2010-04-07,Ghana,Japan,1,0,AFC WCQ,1
+2010-04-08,Czechia,Panama,0,0,CONMEBOL WCQ,0
+2010-04-09,Austria,Costa Rica,2,1,CAF WCQ,1
+2010-04-09,Peru,Ecuador,2,0,UEFA Nations League,1
+2010-04-14,Brazil,Iran,1,0,CONCACAF WCQ,0
+2010-04-14,Ghana,Croatia,1,1,AFC WCQ,0
+2010-04-15,Panama,Belgium,0,1,FIFA World Cup,0
+2010-04-19,Switzerland,Germany,0,2,Friendly,0
+2010-04-21,Brazil,Czechia,0,2,AFC WCQ,1
+2010-04-22,Morocco,Belgium,1,1,CONMEBOL WCQ,1
+2010-04-25,Colombia,Poland,0,1,FIFA World Cup,0
+2010-04-27,Czechia,Morocco,1,2,FIFA World Cup,1
+2010-05-03,Nigeria,Germany,0,1,CONMEBOL WCQ,0
+2010-05-06,Mexico,Iran,1,0,CAF WCQ,1
+2010-05-07,Cameroon,Spain,1,0,CONMEBOL WCQ,0
+2010-05-11,Uruguay,Morocco,3,3,CAF WCQ,1
+2010-05-14,Tunisia,Panama,0,0,CONMEBOL WCQ,0
+2010-05-14,Poland,Cameroon,1,2,Friendly,0
+2010-05-14,Qatar,Peru,1,2,CONCACAF WCQ,1
+2010-05-15,Italy,Algeria,3,2,AFC WCQ,0
+2010-05-17,Senegal,Jamaica,3,3,AFC WCQ,0
+2010-05-17,Senegal,Portugal,0,2,CAF WCQ,1
+2010-05-20,Ghana,Trinidad and Tobago,2,0,UEFA Nations League,0
+2010-05-21,Mexico,Colombia,1,0,AFC WCQ,0
+2010-05-23,Portugal,Netherlands,1,1,CONCACAF WCQ,0
+2010-05-26,Jamaica,Spain,0,1,CAF WCQ,0
+2010-05-30,Denmark,Czechia,1,0,UEFA Nations League,0
+2010-06-02,Tunisia,Canada,0,2,CONCACAF WCQ,1
+2010-06-02,Peru,Cameroon,0,1,CONMEBOL WCQ,0
+2010-06-04,Portugal,Spain,0,1,FIFA World Cup,1
+2010-06-04,Czechia,Ecuador,1,2,CONCACAF WCQ,0
+2010-06-05,Brazil,Italy,1,2,FIFA World Cup,0
+2010-06-07,Egypt,Chile,0,0,CAF WCQ,1
+2010-06-08,Costa Rica,Panama,0,0,CONCACAF WCQ,0
+2010-06-12,Denmark,South Korea,2,0,AFC WCQ,1
+2010-06-12,Brazil,Canada,2,2,Friendly,0
+2010-06-16,Slovakia,Chile,0,1,UEFA Nations League,0
+2010-06-19,Japan,Morocco,2,3,Friendly,0
+2010-06-20,Poland,Croatia,0,2,CONMEBOL WCQ,0
+2010-06-21,Australia,Slovakia,2,0,CONMEBOL WCQ,0
+2010-06-24,Australia,Tunisia,4,3,CONMEBOL WCQ,1
+2010-06-29,Poland,Serbia,2,3,CAF WCQ,1
+2010-06-30,Mexico,Spain,1,2,CAF WCQ,1
+2010-07-03,Italy,Costa Rica,1,1,UEFA Nations League,1
+2010-07-05,Austria,Portugal,1,2,AFC WCQ,1
+2010-07-07,Czechia,Peru,2,1,CAF WCQ,0
+2010-07-07,Nigeria,Costa Rica,1,2,CONMEBOL WCQ,1
+2010-07-08,Croatia,Belgium,1,1,CONCACAF WCQ,0
+2010-07-09,Tunisia,Peru,1,0,CONCACAF WCQ,0
+2010-07-10,Germany,Trinidad and Tobago,1,0,CONMEBOL WCQ,0
+2010-07-22,Brazil,France,0,2,UEFA Nations League,1
+2010-07-24,Tunisia,Portugal,0,0,FIFA World Cup,1
+2010-07-24,Morocco,Costa Rica,2,2,Friendly,0
+2010-07-24,Costa Rica,Saudi Arabia,2,1,CAF WCQ,1
+2010-07-26,Senegal,Ecuador,1,0,CONMEBOL WCQ,1
+2010-07-31,Morocco,Argentina,0,1,CONMEBOL WCQ,0
+2010-08-04,Argentina,France,1,2,CAF WCQ,1
+2010-08-04,Egypt,Netherlands,2,0,FIFA World Cup,0
+2010-08-10,Croatia,USA,2,2,FIFA World Cup,0
+2010-08-18,Chile,Qatar,2,4,CAF WCQ,1
+2010-08-18,Ghana,Qatar,2,2,Friendly,1
+2010-08-19,Colombia,Panama,3,3,CAF WCQ,0
+2010-08-19,Qatar,Panama,1,2,UEFA Nations League,1
+2010-08-23,Colombia,Switzerland,1,1,FIFA World Cup,1
+2010-08-26,Mexico,Tunisia,2,0,AFC WCQ,1
+2010-08-28,Ivory Coast,England,0,1,CONCACAF WCQ,1
+2010-08-30,Belgium,Czechia,1,2,UEFA Nations League,0
+2010-08-30,Portugal,USA,3,0,UEFA Nations League,0
+2010-09-01,Spain,Japan,2,2,FIFA World Cup,0
+2010-09-03,Spain,South Korea,2,1,FIFA World Cup,0
+2010-09-04,Costa Rica,Iraq,0,0,CAF WCQ,0
+2010-09-05,Panama,Trinidad and Tobago,2,0,UEFA Nations League,0
+2010-09-05,Iran,Morocco,1,1,CAF WCQ,1
+2010-09-06,Slovakia,South Africa,1,0,CONMEBOL WCQ,1
+2010-09-06,Serbia,Argentina,2,2,CAF WCQ,1
+2010-09-07,Belgium,Ghana,1,3,FIFA World Cup,0
+2010-09-10,Italy,Nigeria,1,0,Friendly,0
+2010-09-15,Panama,Saudi Arabia,1,2,Friendly,0
+2010-09-17,Jamaica,Peru,1,0,Friendly,1
+2010-09-19,Ivory Coast,Czechia,1,2,Friendly,0
+2010-09-19,Spain,Brazil,2,3,FIFA World Cup,0
+2010-09-20,Ivory Coast,Japan,3,0,CONCACAF WCQ,0
+2010-09-22,Algeria,Chile,0,2,Friendly,0
+2010-09-23,Chile,Nigeria,2,2,AFC WCQ,0
+2010-09-23,Mexico,Tunisia,2,0,AFC WCQ,0
+2010-09-25,Panama,Jamaica,0,2,AFC WCQ,0
+2010-09-29,Tunisia,Mexico,2,4,CAF WCQ,1
+2010-09-29,Jamaica,Netherlands,1,2,UEFA Nations League,0
+2010-10-01,Austria,South Africa,2,2,CONCACAF WCQ,1
+2010-10-05,Jamaica,Algeria,1,1,FIFA World Cup,0
+2010-10-09,Egypt,Serbia,3,3,FIFA World Cup,0
+2010-10-10,Morocco,Ivory Coast,3,0,AFC WCQ,0
+2010-10-14,Argentina,Senegal,2,0,FIFA World Cup,1
+2010-10-17,Chile,Ecuador,1,3,CAF WCQ,1
+2010-10-17,Poland,Uruguay,2,3,UEFA Nations League,0
+2010-10-17,Slovakia,Tunisia,0,1,CONCACAF WCQ,0
+2010-10-21,Ghana,Australia,1,1,CONMEBOL WCQ,0
+2010-10-23,Croatia,Brazil,0,1,CONCACAF WCQ,0
+2010-10-24,Venezuela,Saudi Arabia,2,2,AFC WCQ,0
+2010-10-26,Italy,Denmark,0,1,CAF WCQ,0
+2010-10-27,Germany,Japan,1,0,AFC WCQ,1
+2010-10-30,Senegal,Italy,2,2,Friendly,1
+2010-10-31,Netherlands,Chile,2,0,CONMEBOL WCQ,0
+2010-11-02,Qatar,Slovakia,0,1,CONCACAF WCQ,0
+2010-11-05,Ivory Coast,Serbia,0,2,CAF WCQ,0
+2010-11-07,Colombia,Trinidad and Tobago,1,0,FIFA World Cup,0
+2010-11-09,Qatar,England,2,3,CAF WCQ,0
+2010-11-13,Argentina,Ecuador,0,2,FIFA World Cup,0
+2010-11-13,Uruguay,Senegal,0,1,UEFA Nations League,1
+2010-11-14,Senegal,Algeria,0,1,FIFA World Cup,1
+2010-11-16,Costa Rica,Portugal,2,2,CONMEBOL WCQ,0
+2010-11-17,Netherlands,Panama,2,0,FIFA World Cup,1
+2010-11-19,Tunisia,Algeria,1,1,CAF WCQ,0
+2010-11-19,Costa Rica,England,0,2,AFC WCQ,1
+2010-11-23,Ivory Coast,Croatia,2,2,FIFA World Cup,0
+2010-11-24,Uruguay,Brazil,2,2,CAF WCQ,0
+2010-11-26,Switzerland,Nigeria,2,1,UEFA Nations League,0
+2010-11-28,Jamaica,South Korea,0,1,Friendly,0
+2010-11-28,Iraq,Jamaica,0,0,AFC WCQ,0
+2010-11-29,Switzerland,Tunisia,1,1,FIFA World Cup,1
+2010-11-29,Chile,Panama,0,4,AFC WCQ,1
+2010-11-30,Switzerland,Iran,0,1,AFC WCQ,0
+2010-12-02,Japan,Switzerland,2,0,CAF WCQ,1
+2010-12-03,Australia,France,1,1,Friendly,0
+2010-12-07,Chile,Croatia,2,2,UEFA Nations League,0
+2010-12-10,Nigeria,Ecuador,2,1,Friendly,0
+2010-12-11,Belgium,Poland,4,2,CAF WCQ,0
+2010-12-11,Egypt,Ecuador,0,3,AFC WCQ,0
+2010-12-11,Serbia,Senegal,3,1,AFC WCQ,0
+2010-12-13,Czechia,Venezuela,0,2,CONCACAF WCQ,1
+2010-12-14,Costa Rica,Panama,3,3,FIFA World Cup,1
+2010-12-15,South Africa,Brazil,1,2,CONMEBOL WCQ,1
+2010-12-16,Austria,Portugal,1,0,CAF WCQ,0
+2010-12-18,Brazil,Germany,1,0,FIFA World Cup,0
+2010-12-23,Egypt,Iran,1,0,FIFA World Cup,0
+2010-12-24,Venezuela,Italy,2,2,CONCACAF WCQ,0
+2010-12-25,Czechia,Morocco,1,2,Friendly,0
+2010-12-25,Colombia,Croatia,0,1,CONCACAF WCQ,1
+2010-12-26,Brazil,Japan,0,2,Friendly,0
+2010-12-27,Brazil,Nigeria,2,3,UEFA Nations League,1
+2010-12-28,Brazil,Portugal,2,3,FIFA World Cup,0
+2011-01-01,Colombia,Costa Rica,1,1,UEFA Nations League,1
+2011-01-02,Belgium,Portugal,1,0,FIFA World Cup,0
+2011-01-07,Portugal,Netherlands,0,1,AFC WCQ,0
+2011-01-09,Iran,Egypt,0,2,CAF WCQ,0
+2011-01-10,Morocco,Peru,0,1,UEFA Nations League,0
+2011-01-10,Portugal,Belgium,1,1,FIFA World Cup,0
+2011-01-11,Portugal,England,0,1,CONMEBOL WCQ,1
+2011-01-12,Senegal,Argentina,1,1,Friendly,0
+2011-01-12,Brazil,USA,2,2,CONMEBOL WCQ,0
+2011-01-13,Netherlands,Peru,2,2,FIFA World Cup,0
+2011-01-23,Austria,Slovakia,2,1,AFC WCQ,0
+2011-01-25,Croatia,Morocco,2,1,Friendly,0
+2011-01-27,Ghana,Morocco,0,0,CONCACAF WCQ,0
+2011-01-29,Ecuador,Australia,4,0,AFC WCQ,1
+2011-02-05,Germany,Cameroon,1,0,CAF WCQ,0
+2011-02-06,Chile,Italy,1,0,CONCACAF WCQ,0
+2011-02-08,Morocco,Egypt,2,2,CAF WCQ,0
+2011-02-15,Panama,Australia,1,1,CAF WCQ,0
+2011-02-16,Iran,Panama,0,1,CONCACAF WCQ,0
+2011-02-16,Ecuador,USA,2,0,FIFA World Cup,0
+2011-02-17,Germany,Austria,1,0,FIFA World Cup,1
+2011-02-18,Colombia,Netherlands,0,2,CONMEBOL WCQ,1
+2011-02-20,Tunisia,USA,0,1,Friendly,1
+2011-02-25,Nigeria,Canada,2,1,Friendly,1
+2011-02-26,Portugal,Iran,1,1,UEFA Nations League,0
+2011-02-27,South Africa,Australia,2,2,UEFA Nations League,0
+2011-02-27,Qatar,Ivory Coast,1,1,FIFA World Cup,1
+2011-02-28,Venezuela,Algeria,1,0,CAF WCQ,0
+2011-03-03,Japan,Switzerland,4,0,FIFA World Cup,0
+2011-03-05,Iraq,Australia,1,2,Friendly,1
+2011-03-06,Senegal,Costa Rica,2,0,Friendly,0
+2011-03-07,Brazil,Serbia,1,0,FIFA World Cup,0
+2011-03-08,Saudi Arabia,South Africa,3,4,FIFA World Cup,0
+2011-03-12,Tunisia,Costa Rica,1,0,UEFA Nations League,0
+2011-03-13,Netherlands,Senegal,1,0,CONMEBOL WCQ,0
+2011-03-14,Japan,Senegal,0,1,Friendly,0
+2011-03-16,Senegal,Czechia,2,1,CONMEBOL WCQ,0
+2011-03-17,Jamaica,Iraq,2,2,FIFA World Cup,0
+2011-03-20,Panama,Czechia,0,1,CAF WCQ,0
+2011-03-20,Jamaica,USA,1,2,UEFA Nations League,1
+2011-03-21,Chile,Czechia,3,1,CONCACAF WCQ,1
+2011-03-23,Italy,Portugal,1,3,FIFA World Cup,0
+2011-03-24,Saudi Arabia,Iraq,1,0,CONCACAF WCQ,0
+2011-03-25,Chile,Cameroon,1,0,CONCACAF WCQ,0
+2011-03-25,France,Costa Rica,0,0,CAF WCQ,0
+2011-03-27,Italy,Morocco,2,1,Friendly,0
+2011-03-30,Germany,Mexico,2,0,CONCACAF WCQ,0
+2011-03-31,Portugal,Qatar,1,1,FIFA World Cup,0
+2011-04-01,Costa Rica,Chile,3,3,CONCACAF WCQ,0
+2011-04-02,Uruguay,Saudi Arabia,3,3,AFC WCQ,1
+2011-04-04,Denmark,Ghana,4,2,AFC WCQ,0
+2011-04-04,Ecuador,Iran,1,0,CONCACAF WCQ,1
+2011-04-06,Iran,Australia,3,1,Friendly,1
+2011-04-10,Croatia,Slovakia,1,1,FIFA World Cup,0
+2011-04-12,Costa Rica,Germany,2,2,CONCACAF WCQ,0
+2011-04-13,Ivory Coast,Algeria,0,2,CONCACAF WCQ,0
+2011-04-14,South Korea,Chile,1,2,Friendly,0
+2011-04-18,Belgium,Panama,0,2,CONMEBOL WCQ,0
+2011-04-20,Japan,Venezuela,1,0,CAF WCQ,1
+2011-04-21,Morocco,Tunisia,3,0,AFC WCQ,0
+2011-04-26,Germany,South Korea,2,2,FIFA World Cup,1
+2011-04-27,Venezuela,Iraq,1,1,UEFA Nations League,0
+2011-05-01,Saudi Arabia,Ghana,0,1,CAF WCQ,0
+2011-05-02,Iraq,Croatia,1,2,UEFA Nations League,0
+2011-05-06,Morocco,Argentina,1,1,CONCACAF WCQ,1
+2011-05-07,Tunisia,Ecuador,0,2,CONMEBOL WCQ,1
+2011-05-09,Spain,Qatar,2,0,CONCACAF WCQ,1
+2011-05-09,Spain,Trinidad and Tobago,1,1,CONMEBOL WCQ,0
+2011-05-11,Panama,Australia,1,2,CAF WCQ,0
+2011-05-12,Portugal,Poland,1,1,Friendly,0
+2011-05-13,Portugal,Italy,3,0,CONCACAF WCQ,0
+2011-05-14,Morocco,Denmark,1,2,FIFA World Cup,1
+2011-05-15,Canada,Iraq,1,1,CONCACAF WCQ,0
+2011-05-15,USA,Brazil,1,2,CAF WCQ,1
+2011-05-21,Portugal,Brazil,3,1,CAF WCQ,1
+2011-05-22,Brazil,Senegal,2,1,UEFA Nations League,0
+2011-05-27,Austria,Brazil,2,3,UEFA Nations League,0
+2011-05-28,Switzerland,Austria,1,2,UEFA Nations League,0
+2011-05-30,Spain,France,0,1,FIFA World Cup,1
+2011-06-03,Croatia,Morocco,0,1,CONCACAF WCQ,1
+2011-06-04,Argentina,Ivory Coast,4,0,AFC WCQ,1
+2011-06-05,Italy,Costa Rica,2,2,AFC WCQ,0
+2011-06-07,England,Jamaica,2,2,UEFA Nations League,1
+2011-06-08,Uruguay,Ghana,2,2,Friendly,0
+2011-06-10,Iran,Algeria,2,0,CAF WCQ,0
+2011-06-11,Austria,USA,1,1,FIFA World Cup,0
+2011-06-11,Serbia,Trinidad and Tobago,0,0,Friendly,0
+2011-06-15,Senegal,Belgium,2,1,Friendly,0
+2011-06-16,Venezuela,Iraq,2,1,UEFA Nations League,1
+2011-06-20,Nigeria,Colombia,0,1,AFC WCQ,1
+2011-06-20,Venezuela,Austria,0,1,Friendly,1
+2011-06-23,Canada,Egypt,0,1,UEFA Nations League,1
+2011-06-24,Switzerland,Croatia,2,2,CAF WCQ,1
+2011-06-24,Cameroon,South Africa,1,2,CAF WCQ,0
+2011-06-25,Panama,Canada,0,2,Friendly,0
+2011-06-25,Brazil,Croatia,1,4,FIFA World Cup,0
+2011-06-25,Australia,Serbia,0,2,FIFA World Cup,1
+2011-06-30,Algeria,Brazil,2,2,CAF WCQ,0
+2011-06-30,Italy,Costa Rica,0,2,UEFA Nations League,0
+2011-07-02,Qatar,Switzerland,0,0,FIFA World Cup,0
+2011-07-04,Belgium,Jamaica,0,0,FIFA World Cup,1
+2011-07-04,Japan,Tunisia,3,3,CONCACAF WCQ,0
+2011-07-04,Cameroon,Germany,2,1,CAF WCQ,0
+2011-07-08,Brazil,Cameroon,0,1,UEFA Nations League,0
+2011-07-08,Ivory Coast,Chile,0,1,CAF WCQ,0
+2011-07-10,Germany,Denmark,0,1,AFC WCQ,0
+2011-07-10,South Africa,Brazil,0,2,CONMEBOL WCQ,0
+2011-07-11,Spain,Cameroon,4,1,AFC WCQ,1
+2011-07-11,Peru,Iraq,0,1,FIFA World Cup,0
+2011-07-11,Qatar,Iraq,2,3,CAF WCQ,0
+2011-07-14,Saudi Arabia,Nigeria,0,2,UEFA Nations League,0
+2011-07-14,Colombia,Iraq,1,1,FIFA World Cup,0
+2011-07-15,Germany,Ivory Coast,1,1,Friendly,1
+2011-07-22,Qatar,South Korea,0,2,UEFA Nations League,0
+2011-07-23,Cameroon,Ivory Coast,0,1,CAF WCQ,0
+2011-07-24,Colombia,Mexico,1,0,CONMEBOL WCQ,0
+2011-07-25,USA,Chile,0,2,CONMEBOL WCQ,0
+2011-07-26,Slovakia,Netherlands,1,2,CONCACAF WCQ,0
+2011-07-27,Brazil,England,1,1,UEFA Nations League,1
+2011-07-28,Spain,Trinidad and Tobago,0,0,Friendly,0
+2011-07-29,Venezuela,Chile,4,3,FIFA World Cup,1
+2011-07-31,South Korea,Portugal,2,2,Friendly,1
+2011-08-02,Saudi Arabia,Argentina,0,2,Friendly,0
+2011-08-04,Cameroon,Austria,0,4,CONMEBOL WCQ,1
+2011-08-05,Iraq,Algeria,1,1,Friendly,1
+2011-08-08,Poland,Portugal,0,0,AFC WCQ,0
+2011-08-13,Nigeria,Qatar,3,4,Friendly,0
+2011-08-17,Netherlands,Peru,1,3,FIFA World Cup,0
+2011-08-18,Peru,Qatar,0,2,Friendly,1
+2011-08-19,South Korea,Croatia,0,0,UEFA Nations League,0
+2011-08-21,Iraq,South Korea,1,1,Friendly,1
+2011-08-21,Iran,Croatia,2,3,CONMEBOL WCQ,1
+2011-08-22,Cameroon,Denmark,2,0,CONMEBOL WCQ,0
+2011-08-24,Germany,Italy,0,2,UEFA Nations League,0
+2011-08-24,Algeria,Uruguay,2,0,FIFA World Cup,0
+2011-08-28,Peru,Nigeria,1,2,Friendly,1
+2011-09-01,USA,Costa Rica,1,0,CAF WCQ,0
+2011-09-05,Cameroon,Egypt,2,2,UEFA Nations League,0
+2011-09-06,Costa Rica,England,2,2,CONCACAF WCQ,0
+2011-09-06,Argentina,Denmark,1,0,FIFA World Cup,0
+2011-09-07,Poland,Trinidad and Tobago,1,0,CAF WCQ,0
+2011-09-07,Switzerland,Croatia,1,1,CONMEBOL WCQ,0
+2011-09-08,Canada,Colombia,3,3,CONMEBOL WCQ,0
+2011-09-10,South Africa,Slovakia,1,1,AFC WCQ,0
+2011-09-17,Peru,Morocco,2,3,FIFA World Cup,1
+2011-09-19,Ivory Coast,England,1,2,Friendly,0
+2011-09-22,Colombia,Peru,0,0,UEFA Nations League,0
+2011-09-23,Uruguay,Venezuela,0,1,Friendly,0
+2011-09-26,Belgium,Austria,0,0,CONMEBOL WCQ,0
+2011-09-29,Uruguay,Colombia,0,1,AFC WCQ,0
+2011-09-29,Jamaica,Qatar,1,1,CONCACAF WCQ,1
+2011-10-05,Netherlands,Serbia,0,1,Friendly,0
+2011-10-05,England,Portugal,0,0,CONCACAF WCQ,1
+2011-10-05,Nigeria,Ecuador,1,2,CONMEBOL WCQ,0
+2011-10-05,Ghana,South Korea,3,3,FIFA World Cup,1
+2011-10-06,Egypt,Qatar,0,0,CONCACAF WCQ,1
+2011-10-08,Austria,Qatar,3,1,CAF WCQ,1
+2011-10-09,Czechia,Venezuela,0,1,UEFA Nations League,0
+2011-10-09,Netherlands,Costa Rica,3,1,AFC WCQ,0
+2011-10-10,Australia,Belgium,3,1,Friendly,0
+2011-10-10,Portugal,South Korea,1,2,UEFA Nations League,0
+2011-10-10,Switzerland,Netherlands,0,0,CAF WCQ,0
+2011-10-11,Panama,Qatar,4,1,CAF WCQ,0
+2011-10-14,Italy,Tunisia,1,0,FIFA World Cup,1
+2011-10-14,Saudi Arabia,Brazil,2,2,AFC WCQ,0
+2011-10-18,Switzerland,Jamaica,2,1,AFC WCQ,1
+2011-10-20,Panama,Egypt,3,2,FIFA World Cup,1
+2011-10-20,Qatar,Iraq,0,0,CAF WCQ,0
+2011-10-23,Slovakia,Ivory Coast,0,1,FIFA World Cup,0
+2011-10-27,Belgium,Argentina,1,2,AFC WCQ,1
+2011-10-28,Germany,Argentina,0,1,CONCACAF WCQ,1
+2011-10-28,Australia,Panama,2,0,CAF WCQ,1
+2011-11-02,South Africa,Cameroon,1,1,AFC WCQ,0
+2011-11-03,Germany,Ivory Coast,1,1,UEFA Nations League,0
+2011-11-10,Poland,Austria,0,1,CAF WCQ,0
+2011-11-12,Iraq,Peru,0,0,UEFA Nations League,0
+2011-11-16,Ecuador,Colombia,0,1,CONMEBOL WCQ,1
+2011-11-18,Jamaica,Canada,0,2,FIFA World Cup,1
+2011-11-20,Italy,Netherlands,1,1,FIFA World Cup,0
+2011-11-26,Ivory Coast,Ghana,1,0,Friendly,0
+2011-11-26,Trinidad and Tobago,Mexico,1,2,FIFA World Cup,0
+2011-11-27,Nigeria,Cameroon,2,0,UEFA Nations League,0
+2011-11-27,South Korea,Trinidad and Tobago,0,1,FIFA World Cup,1
+2011-11-27,Ivory Coast,Czechia,0,2,Friendly,1
+2011-11-28,Japan,Austria,1,1,CONMEBOL WCQ,0
+2011-12-01,Spain,Italy,3,0,AFC WCQ,0
+2011-12-06,Switzerland,Germany,0,0,UEFA Nations League,0
+2011-12-08,Netherlands,Ivory Coast,3,1,AFC WCQ,0
+2011-12-09,Argentina,Uruguay,1,1,AFC WCQ,0
+2011-12-12,Saudi Arabia,Morocco,4,3,UEFA Nations League,0
+2011-12-13,Panama,Italy,0,0,FIFA World Cup,0
+2011-12-14,Slovakia,Qatar,1,0,AFC WCQ,1
+2011-12-14,Colombia,Qatar,2,1,CAF WCQ,0
+2011-12-17,Mexico,Panama,0,1,FIFA World Cup,0
+2011-12-21,Austria,Costa Rica,2,3,AFC WCQ,0
+2011-12-21,Algeria,Uruguay,0,1,AFC WCQ,0
+2011-12-23,Germany,Panama,4,3,CONCACAF WCQ,1
+2011-12-23,Nigeria,Costa Rica,4,0,FIFA World Cup,0
+2011-12-26,Portugal,Denmark,2,1,AFC WCQ,1
+2011-12-26,Belgium,Portugal,2,2,AFC WCQ,0
+2011-12-28,Uruguay,Tunisia,2,2,CONMEBOL WCQ,0
+2011-12-28,Jamaica,Czechia,1,0,AFC WCQ,0
+2012-01-01,Brazil,Colombia,1,1,CAF WCQ,0
+2012-01-03,Canada,Australia,1,1,CONCACAF WCQ,0
+2012-01-05,England,Argentina,2,1,CONCACAF WCQ,0
+2012-01-06,Iraq,South Korea,2,2,CONCACAF WCQ,1
+2012-01-08,Trinidad and Tobago,Argentina,0,1,FIFA World Cup,0
+2012-01-09,Switzerland,Venezuela,2,2,CAF WCQ,0
+2012-01-10,Poland,Austria,1,0,CONCACAF WCQ,0
+2012-01-11,England,Czechia,2,0,CONCACAF WCQ,0
+2012-01-14,Denmark,Trinidad and Tobago,1,0,UEFA Nations League,0
+2012-01-15,Slovakia,Argentina,0,0,CONCACAF WCQ,0
+2012-01-19,Croatia,Mexico,1,0,CAF WCQ,1
+2012-01-22,Italy,Colombia,3,0,Friendly,0
+2012-01-23,Austria,Croatia,1,2,UEFA Nations League,0
+2012-01-24,Costa Rica,Netherlands,2,0,AFC WCQ,0
+2012-01-24,Ivory Coast,Slovakia,2,0,AFC WCQ,1
+2012-01-24,Jamaica,Mexico,0,1,CONMEBOL WCQ,1
+2012-01-27,Venezuela,Trinidad and Tobago,1,0,Friendly,0
+2012-01-28,Italy,Morocco,1,1,UEFA Nations League,0
+2012-02-01,Switzerland,Czechia,2,1,UEFA Nations League,0
+2012-02-02,Austria,Switzerland,1,2,CONMEBOL WCQ,1
+2012-02-02,Colombia,Austria,2,2,UEFA Nations League,0
+2012-02-03,Denmark,Peru,3,0,AFC WCQ,1
+2012-02-05,Algeria,Germany,0,2,CAF WCQ,0
+2012-02-08,Tunisia,Peru,3,3,AFC WCQ,0
+2012-02-15,Panama,Japan,0,1,CAF WCQ,1
+2012-02-16,Uruguay,Denmark,0,2,UEFA Nations League,0
+2012-02-16,Colombia,USA,1,1,Friendly,0
+2012-02-22,Italy,Ghana,1,1,AFC WCQ,1
+2012-02-27,Nigeria,South Korea,1,3,FIFA World Cup,0
+2012-03-01,Panama,Egypt,0,1,CONMEBOL WCQ,1
+2012-03-02,Spain,Canada,0,0,AFC WCQ,0
+2012-03-02,Qatar,Tunisia,1,0,Friendly,1
+2012-03-04,Senegal,Portugal,0,3,UEFA Nations League,0
+2012-03-04,USA,Australia,2,0,UEFA Nations League,1
+2012-03-06,USA,Denmark,1,2,CONCACAF WCQ,0
+2012-03-09,Tunisia,Ghana,0,1,AFC WCQ,0
+2012-03-12,Switzerland,Australia,3,3,Friendly,0
+2012-03-13,Ecuador,Qatar,2,2,CAF WCQ,0
+2012-03-17,Italy,Venezuela,0,0,Friendly,1
+2012-03-19,Qatar,Brazil,0,2,CONMEBOL WCQ,1
+2012-03-21,Serbia,Trinidad and Tobago,0,2,CONCACAF WCQ,1
+2012-03-23,Cameroon,Belgium,0,3,UEFA Nations League,0
+2012-03-24,Italy,Portugal,0,0,CONCACAF WCQ,0
+2012-03-27,Panama,Mexico,1,2,FIFA World Cup,0
+2012-03-28,Panama,France,1,2,CONMEBOL WCQ,1
+2012-03-29,Uruguay,South Korea,1,2,CAF WCQ,0
+2012-03-29,Senegal,Japan,1,0,CONCACAF WCQ,0
+2012-03-30,Poland,Egypt,1,0,CAF WCQ,0
+2012-04-02,Ghana,Japan,0,2,CONMEBOL WCQ,1
+2012-04-02,Poland,Colombia,2,1,CAF WCQ,1
+2012-04-05,South Korea,England,3,1,UEFA Nations League,0
+2012-04-06,USA,Spain,0,2,Friendly,1
+2012-04-06,Cameroon,Trinidad and Tobago,1,1,FIFA World Cup,0
+2012-04-07,Slovakia,Saudi Arabia,2,1,CONMEBOL WCQ,1
+2012-04-07,Austria,Jamaica,0,1,FIFA World Cup,0
+2012-04-08,Italy,Brazil,1,1,AFC WCQ,0
+2012-04-09,Saudi Arabia,Spain,3,3,UEFA Nations League,0
+2012-04-12,Panama,Czechia,1,2,CONMEBOL WCQ,0
+2012-04-16,Nigeria,Algeria,0,3,FIFA World Cup,0
+2012-04-23,Ghana,France,2,3,CAF WCQ,1
+2012-04-25,Algeria,Morocco,0,1,AFC WCQ,1
+2012-04-25,Serbia,Spain,2,2,Friendly,0
+2012-04-28,Ecuador,Venezuela,0,1,AFC WCQ,1
+2012-04-30,Germany,Belgium,1,0,CONCACAF WCQ,0
+2012-05-01,Egypt,Switzerland,1,2,AFC WCQ,1
+2012-05-02,Tunisia,Nigeria,0,0,UEFA Nations League,0
+2012-05-04,Italy,Uruguay,3,2,CONMEBOL WCQ,0
+2012-05-08,Qatar,Morocco,2,3,AFC WCQ,0
+2012-05-13,Germany,Saudi Arabia,1,0,Friendly,1
+2012-05-16,Portugal,Peru,1,1,CONCACAF WCQ,1
+2012-05-18,Peru,Iraq,1,2,CONCACAF WCQ,0
+2012-05-19,Denmark,Cameroon,1,0,FIFA World Cup,1
+2012-05-21,Ecuador,Italy,0,1,Friendly,1
+2012-05-22,Brazil,Iran,2,0,UEFA Nations League,0
+2012-05-23,Peru,Australia,0,1,AFC WCQ,0
+2012-05-26,Ecuador,South Korea,2,3,CAF WCQ,1
+2012-06-01,Portugal,Belgium,1,0,CAF WCQ,0
+2012-06-02,Chile,Nigeria,0,1,Friendly,0
+2012-06-03,Venezuela,South Africa,0,1,UEFA Nations League,1
+2012-06-03,Austria,Peru,1,1,FIFA World Cup,0
+2012-06-04,Trinidad and Tobago,Cameroon,0,0,Friendly,0
+2012-06-06,Tunisia,Australia,2,2,AFC WCQ,0
+2012-06-07,Denmark,Germany,2,2,CONMEBOL WCQ,1
+2012-06-10,Germany,Peru,2,1,Friendly,0
+2012-06-17,Italy,France,2,0,CONMEBOL WCQ,0
+2012-06-20,Ecuador,Argentina,1,4,Friendly,0
+2012-06-22,Portugal,Panama,2,1,AFC WCQ,1
+2012-06-23,Iraq,Belgium,2,2,CONCACAF WCQ,0
+2012-06-25,Austria,Mexico,2,1,FIFA World Cup,0
+2012-06-27,South Korea,Venezuela,1,2,FIFA World Cup,0
+2012-06-27,Costa Rica,Panama,0,3,CONCACAF WCQ,1
+2012-07-02,Denmark,Brazil,2,3,CONMEBOL WCQ,0
+2012-07-03,Germany,Cameroon,3,0,Friendly,0
+2012-07-04,Egypt,Colombia,0,2,Friendly,0
+2012-07-05,Netherlands,Croatia,0,0,CAF WCQ,1
+2012-07-07,Czechia,Poland,1,1,CONCACAF WCQ,1
+2012-07-09,South Africa,Austria,0,1,UEFA Nations League,0
+2012-07-09,Peru,Spain,2,3,CONMEBOL WCQ,0
+2012-07-10,Trinidad and Tobago,Czechia,0,3,AFC WCQ,1
+2012-07-10,Saudi Arabia,Senegal,2,2,AFC WCQ,1
+2012-07-12,England,Belgium,0,0,CONCACAF WCQ,0
+2012-07-13,Mexico,Czechia,2,2,FIFA World Cup,0
+2012-07-16,Nigeria,Spain,0,1,AFC WCQ,0
+2012-07-19,Croatia,Qatar,2,2,CONCACAF WCQ,1
+2012-07-22,Saudi Arabia,Argentina,1,3,FIFA World Cup,0
+2012-07-22,Japan,Venezuela,1,0,UEFA Nations League,0
+2012-07-23,Austria,Costa Rica,0,1,CONCACAF WCQ,1
+2012-07-24,Algeria,Panama,0,1,UEFA Nations League,0
+2012-07-25,Slovakia,Jamaica,1,0,Friendly,1
+2012-07-26,Spain,Senegal,2,1,CAF WCQ,0
+2012-07-26,Iraq,Ecuador,1,2,CONMEBOL WCQ,1
+2012-08-03,Netherlands,Denmark,1,1,AFC WCQ,0
+2012-08-03,Morocco,Slovakia,3,3,CONMEBOL WCQ,0
+2012-08-06,Netherlands,Algeria,1,0,CONMEBOL WCQ,0
+2012-08-07,South Africa,Italy,0,1,FIFA World Cup,0
+2012-08-09,Ghana,Mexico,2,1,AFC WCQ,1
+2012-08-09,Costa Rica,Serbia,3,2,AFC WCQ,0
+2012-08-10,USA,Serbia,1,2,Friendly,0
+2012-08-12,Ivory Coast,Austria,2,3,CONMEBOL WCQ,0
+2012-08-18,Brazil,Tunisia,3,2,CONMEBOL WCQ,0
+2012-08-19,Mexico,Slovakia,1,1,AFC WCQ,1
+2012-08-20,Portugal,Panama,3,2,CAF WCQ,0
+2012-08-27,Ivory Coast,Japan,0,2,CONMEBOL WCQ,1
+2012-08-27,Netherlands,Saudi Arabia,2,3,UEFA Nations League,1
+2012-08-29,Poland,Uruguay,1,1,Friendly,0
+2012-08-30,Croatia,Venezuela,0,4,FIFA World Cup,1
+2012-08-31,South Africa,Ivory Coast,2,2,UEFA Nations League,1
+2012-09-05,Trinidad and Tobago,Czechia,2,1,CONCACAF WCQ,0
+2012-09-07,Poland,Cameroon,2,3,Friendly,0
+2012-09-09,Poland,Morocco,0,1,AFC WCQ,1
+2012-09-09,Panama,Denmark,0,2,Friendly,0
+2012-09-10,Croatia,Ivory Coast,2,2,CONMEBOL WCQ,0
+2012-09-12,Jamaica,Serbia,1,0,CONCACAF WCQ,0
+2012-09-13,Brazil,Tunisia,1,2,AFC WCQ,0
+2012-09-14,Trinidad and Tobago,Denmark,3,3,CAF WCQ,0
+2012-09-15,Denmark,Canada,3,2,Friendly,0
+2012-09-15,Jamaica,Trinidad and Tobago,2,2,FIFA World Cup,0
+2012-09-18,Iran,Costa Rica,1,0,AFC WCQ,0
+2012-09-20,Nigeria,Italy,0,0,AFC WCQ,0
+2012-09-25,Croatia,Senegal,2,2,CONMEBOL WCQ,0
+2012-09-25,Switzerland,Poland,2,2,CONMEBOL WCQ,0
+2012-09-25,Slovakia,Portugal,0,1,CONCACAF WCQ,1
+2012-09-26,Ecuador,Brazil,2,2,CONMEBOL WCQ,0
+2012-09-26,Portugal,Italy,0,2,AFC WCQ,1
+2012-09-26,Algeria,South Africa,1,4,FIFA World Cup,0
+2012-10-02,Iraq,USA,0,1,CAF WCQ,0
+2012-10-06,Iraq,Belgium,0,2,UEFA Nations League,0
+2012-10-14,Denmark,Iran,0,1,CONCACAF WCQ,1
+2012-10-15,Saudi Arabia,Italy,0,1,UEFA Nations League,1
+2012-10-16,Germany,Australia,1,1,Friendly,0
+2012-10-17,Morocco,Egypt,2,2,UEFA Nations League,0
+2012-10-17,Spain,Switzerland,1,1,UEFA Nations League,1
+2012-10-18,Austria,Iran,0,1,CONCACAF WCQ,0
+2012-10-23,Canada,Nigeria,0,2,AFC WCQ,0
+2012-10-24,South Korea,Cameroon,1,1,CONMEBOL WCQ,1
+2012-10-28,Japan,Croatia,3,2,Friendly,1
+2012-10-28,France,Chile,3,2,CONMEBOL WCQ,0
+2012-10-29,Qatar,England,1,2,UEFA Nations League,0
+2012-10-29,Italy,Belgium,3,1,UEFA Nations League,0
+2012-10-30,Belgium,Spain,1,2,CONMEBOL WCQ,1
+2012-10-30,USA,Mexico,2,0,CONCACAF WCQ,1
+2012-10-30,England,Argentina,0,3,FIFA World Cup,1
+2012-10-30,Slovakia,South Africa,0,2,AFC WCQ,0
+2012-10-31,Argentina,Qatar,0,3,AFC WCQ,1
+2012-11-03,Czechia,Austria,2,3,Friendly,0
+2012-11-05,Serbia,Japan,1,2,AFC WCQ,1
+2012-11-07,Trinidad and Tobago,Mexico,0,0,Friendly,0
+2012-11-09,Chile,Iran,1,3,CONMEBOL WCQ,1
+2012-11-09,Cameroon,Nigeria,2,2,FIFA World Cup,0
+2012-11-11,Jamaica,Ghana,2,3,Friendly,0
+2012-11-15,Chile,Austria,2,3,CONMEBOL WCQ,1
+2012-11-15,Czechia,Chile,0,0,CONCACAF WCQ,1
+2012-11-17,Colombia,Czechia,2,2,UEFA Nations League,1
+2012-11-23,Austria,Mexico,2,4,CAF WCQ,0
+2012-11-24,Ivory Coast,Japan,3,1,FIFA World Cup,1
+2012-11-24,South Korea,Canada,1,1,FIFA World Cup,0
+2012-11-26,Trinidad and Tobago,Italy,1,2,CONMEBOL WCQ,0
+2012-11-26,Portugal,Cameroon,2,0,UEFA Nations League,1
+2012-11-26,Austria,Belgium,0,2,CONCACAF WCQ,1
+2012-11-28,Ivory Coast,South Korea,2,2,CONMEBOL WCQ,0
+2012-11-29,Spain,Germany,2,0,FIFA World Cup,1
+2012-11-29,Peru,Egypt,2,2,CAF WCQ,0
+2012-11-29,Jamaica,Belgium,2,3,CONMEBOL WCQ,0
+2012-12-01,France,Venezuela,2,1,AFC WCQ,1
+2012-12-04,Ivory Coast,Mexico,3,1,FIFA World Cup,0
+2012-12-05,Iraq,Nigeria,0,3,FIFA World Cup,0
+2012-12-05,Panama,Croatia,3,3,AFC WCQ,1
+2012-12-06,Iran,Croatia,0,3,Friendly,0
+2012-12-08,Chile,England,0,3,CONCACAF WCQ,1
+2012-12-11,South Africa,Cameroon,2,0,CONMEBOL WCQ,0
+2012-12-14,Cameroon,Czechia,2,0,CONCACAF WCQ,1
+2012-12-14,Chile,Qatar,1,1,CAF WCQ,0
+2012-12-15,Switzerland,Austria,1,1,CONCACAF WCQ,1
+2012-12-16,Czechia,Austria,0,1,AFC WCQ,0
+2012-12-17,Australia,Morocco,1,1,Friendly,0
+2012-12-17,South Africa,Qatar,2,2,FIFA World Cup,0
+2012-12-19,Brazil,Jamaica,0,0,UEFA Nations League,1
+2012-12-19,Egypt,Australia,0,1,UEFA Nations League,0
+2012-12-20,Egypt,Morocco,3,4,FIFA World Cup,0
+2012-12-21,Saudi Arabia,Denmark,0,2,CONMEBOL WCQ,1
+2012-12-21,Switzerland,England,1,1,AFC WCQ,0
+2012-12-22,Canada,Italy,0,1,CONMEBOL WCQ,0
+2012-12-28,Venezuela,Austria,1,2,UEFA Nations League,0
+2012-12-31,Argentina,Serbia,0,0,FIFA World Cup,1
+2013-01-01,Cameroon,Ivory Coast,4,3,Friendly,0
+2013-01-04,Senegal,USA,2,0,CAF WCQ,1
+2013-01-06,Canada,Ivory Coast,1,3,CAF WCQ,0
+2013-01-10,Austria,Jamaica,3,1,CONMEBOL WCQ,0
+2013-01-11,Italy,Netherlands,1,0,CONCACAF WCQ,0
+2013-01-13,Slovakia,Czechia,1,2,CONMEBOL WCQ,0
+2013-01-13,Saudi Arabia,Senegal,3,2,CONMEBOL WCQ,1
+2013-01-20,France,Nigeria,1,0,AFC WCQ,0
+2013-01-23,Slovakia,Senegal,1,0,Friendly,1
+2013-01-26,Brazil,Croatia,0,1,UEFA Nations League,0
+2013-01-29,Chile,Egypt,3,3,AFC WCQ,1
+2013-01-30,Switzerland,Morocco,3,0,UEFA Nations League,1
+2013-02-01,Spain,Nigeria,2,0,FIFA World Cup,0
+2013-02-01,Brazil,Jamaica,0,0,Friendly,0
+2013-02-02,Australia,Japan,1,1,CONCACAF WCQ,0
+2013-02-02,Canada,France,0,2,CAF WCQ,0
+2013-02-02,Venezuela,Iraq,2,1,UEFA Nations League,0
+2013-02-03,Senegal,Chile,1,0,UEFA Nations League,1
+2013-02-05,Chile,Slovakia,0,2,FIFA World Cup,0
+2013-02-06,Iran,Croatia,1,0,CONMEBOL WCQ,0
+2013-02-07,Nigeria,England,2,2,AFC WCQ,1
+2013-02-09,Ivory Coast,Poland,0,1,CONMEBOL WCQ,1
+2013-02-14,Mexico,Ivory Coast,2,1,CAF WCQ,1
+2013-02-18,Panama,Tunisia,0,1,CONCACAF WCQ,0
+2013-02-20,Nigeria,South Africa,1,1,UEFA Nations League,1
+2013-02-21,Jamaica,Slovakia,0,1,CAF WCQ,0
+2013-02-21,Cameroon,Germany,1,1,UEFA Nations League,1
+2013-02-23,Chile,Mexico,2,2,CAF WCQ,0
+2013-03-04,Czechia,Canada,2,1,CAF WCQ,0
+2013-03-06,Argentina,Colombia,2,0,CONMEBOL WCQ,0
+2013-03-07,Colombia,Italy,1,1,CAF WCQ,0
+2013-03-07,Qatar,England,0,2,Friendly,0
+2013-03-09,Australia,Serbia,1,0,UEFA Nations League,0
+2013-03-10,Chile,Trinidad and Tobago,2,1,FIFA World Cup,1
+2013-03-12,Netherlands,Serbia,1,0,CONMEBOL WCQ,1
+2013-03-14,Saudi Arabia,Netherlands,1,0,UEFA Nations League,1
+2013-03-18,Venezuela,Poland,1,2,CAF WCQ,0
+2013-03-19,Nigeria,Panama,1,0,CAF WCQ,0
+2013-03-19,Senegal,Morocco,1,4,Friendly,1
+2013-03-22,Argentina,Iran,1,1,UEFA Nations League,0
+2013-03-24,Switzerland,Chile,1,2,UEFA Nations League,1
+2013-03-26,Poland,Tunisia,2,4,FIFA World Cup,1
+2013-03-28,Poland,Belgium,2,1,AFC WCQ,1
+2013-04-03,Saudi Arabia,Tunisia,2,2,Friendly,1
+2013-04-05,Brazil,Italy,1,0,UEFA Nations League,0
+2013-04-06,Panama,Iraq,1,0,CONCACAF WCQ,0
+2013-04-10,Brazil,England,0,0,AFC WCQ,0
+2013-04-16,Qatar,South Africa,3,1,AFC WCQ,0
+2013-04-18,Iran,Ivory Coast,1,1,AFC WCQ,1
+2013-04-19,Nigeria,Egypt,0,2,CAF WCQ,0
+2013-04-21,Colombia,Algeria,1,0,CONCACAF WCQ,0
+2013-04-22,Panama,South Africa,1,4,FIFA World Cup,0
+2013-04-22,Canada,Mexico,1,2,FIFA World Cup,1
+2013-04-25,Australia,Panama,1,3,CONMEBOL WCQ,0
+2013-04-26,Cameroon,Saudi Arabia,1,1,CONMEBOL WCQ,0
+2013-04-27,Poland,Chile,2,0,AFC WCQ,0
+2013-04-27,Portugal,Czechia,3,0,CONCACAF WCQ,0
+2013-04-28,Senegal,Panama,1,0,CAF WCQ,1
+2013-04-29,Belgium,Mexico,1,0,CONCACAF WCQ,0
+2013-04-29,Venezuela,Costa Rica,2,1,CAF WCQ,1
+2013-05-02,Switzerland,Costa Rica,1,1,UEFA Nations League,0
+2013-05-04,Argentina,Trinidad and Tobago,1,0,UEFA Nations League,0
+2013-05-08,South Korea,Spain,1,1,AFC WCQ,0
+2013-05-11,Ivory Coast,Switzerland,0,1,FIFA World Cup,0
+2013-05-11,Algeria,Peru,3,2,CAF WCQ,0
+2013-05-14,USA,Canada,2,3,Friendly,0
+2013-05-15,Switzerland,USA,2,2,FIFA World Cup,1
+2013-05-17,Morocco,Venezuela,2,2,AFC WCQ,0
+2013-05-21,Egypt,Algeria,2,4,CONMEBOL WCQ,0
+2013-05-25,Tunisia,Slovakia,0,3,FIFA World Cup,0
+2013-05-25,Colombia,Iran,3,0,CONCACAF WCQ,0
+2013-05-26,Egypt,Croatia,0,3,CONCACAF WCQ,0
+2013-05-26,Qatar,Brazil,2,2,FIFA World Cup,0
+2013-05-30,Ivory Coast,Canada,1,1,FIFA World Cup,0
+2013-05-31,Portugal,Colombia,1,3,CONMEBOL WCQ,1
+2013-06-02,Argentina,Ivory Coast,1,0,CONMEBOL WCQ,1
+2013-06-03,Croatia,Ivory Coast,1,0,CONCACAF WCQ,0
+2013-06-03,Serbia,South Korea,4,2,UEFA Nations League,1
+2013-06-04,Qatar,Ivory Coast,2,0,CONCACAF WCQ,0
+2013-06-04,Panama,Costa Rica,0,2,CONCACAF WCQ,0
+2013-06-05,Cameroon,Qatar,2,1,CONMEBOL WCQ,0
+2013-06-09,Croatia,Panama,1,1,CAF WCQ,0
+2013-06-10,Ivory Coast,Costa Rica,1,1,AFC WCQ,0
+2013-06-12,Iraq,Trinidad and Tobago,1,0,Friendly,0
+2013-06-12,Qatar,Czechia,2,1,CONCACAF WCQ,1
+2013-06-13,USA,Spain,0,2,UEFA Nations League,1
+2013-06-14,South Africa,Venezuela,0,1,FIFA World Cup,0
+2013-06-16,Belgium,Cameroon,0,3,CAF WCQ,0
+2013-06-19,South Africa,Poland,2,1,UEFA Nations League,1
+2013-06-20,Ivory Coast,Slovakia,1,3,FIFA World Cup,0
+2013-06-20,Ecuador,Cameroon,0,0,AFC WCQ,0
+2013-06-22,Panama,Austria,1,2,CONMEBOL WCQ,1
+2013-06-24,Algeria,South Africa,1,2,CONMEBOL WCQ,0
+2013-06-26,Denmark,Ivory Coast,0,2,Friendly,1
+2013-06-30,Slovakia,Venezuela,0,2,CONCACAF WCQ,0
+2013-06-30,South Africa,Nigeria,0,3,CONMEBOL WCQ,0
+2013-07-02,Panama,South Korea,1,1,Friendly,0
+2013-07-02,Panama,Morocco,1,2,CONMEBOL WCQ,0
+2013-07-02,France,Cameroon,2,0,Friendly,0
+2013-07-06,Iran,Denmark,0,2,AFC WCQ,0
+2013-07-10,Canada,Austria,3,0,CONCACAF WCQ,0
+2013-07-13,Algeria,Brazil,1,2,CONMEBOL WCQ,1
+2013-07-18,Algeria,Nigeria,0,4,Friendly,0
+2013-07-20,Poland,Ecuador,0,1,CAF WCQ,0
+2013-07-20,Trinidad and Tobago,Chile,0,0,AFC WCQ,1
+2013-07-21,Peru,France,1,2,FIFA World Cup,1
+2013-07-26,Croatia,Iraq,1,0,CONCACAF WCQ,0
+2013-07-28,Netherlands,Costa Rica,0,2,CAF WCQ,1
+2013-07-29,Spain,Saudi Arabia,0,0,Friendly,0
+2013-07-31,Switzerland,Brazil,0,0,CONCACAF WCQ,0
+2013-08-01,Panama,Senegal,2,3,CONCACAF WCQ,0
+2013-08-02,Saudi Arabia,Ivory Coast,2,2,UEFA Nations League,1
+2013-08-02,England,Iraq,2,1,Friendly,1
+2013-08-05,Senegal,USA,3,2,CONMEBOL WCQ,0
+2013-08-07,Ecuador,Switzerland,0,0,CONCACAF WCQ,0
+2013-08-13,Germany,Poland,3,0,CAF WCQ,0
+2013-08-14,Venezuela,Argentina,1,1,Friendly,1
+2013-08-18,Egypt,Senegal,0,3,CONMEBOL WCQ,0
+2013-08-19,Germany,Croatia,2,1,Friendly,1
+2013-08-21,Egypt,Belgium,0,1,UEFA Nations League,1
+2013-08-24,Portugal,Japan,2,2,FIFA World Cup,1
+2013-08-25,Switzerland,Colombia,0,2,CONMEBOL WCQ,0
+2013-08-27,Colombia,Saudi Arabia,3,1,FIFA World Cup,0
+2013-08-28,Spain,South Korea,3,3,FIFA World Cup,0
+2013-08-30,Netherlands,South Korea,2,1,FIFA World Cup,0
+2013-08-31,Italy,Cameroon,3,0,CONCACAF WCQ,1
+2013-09-04,Serbia,Brazil,2,3,UEFA Nations League,0
+2013-09-13,Venezuela,Algeria,1,0,Friendly,0
+2013-09-16,Panama,Chile,0,1,UEFA Nations League,0
+2013-09-18,Canada,Panama,2,1,AFC WCQ,1
+2013-09-19,Ghana,Senegal,1,3,AFC WCQ,1
+2013-09-25,Uruguay,Saudi Arabia,1,4,AFC WCQ,0
+2013-09-27,Egypt,Japan,1,1,CONMEBOL WCQ,1
+2013-09-29,Saudi Arabia,Argentina,0,1,AFC WCQ,0
+2013-10-02,Czechia,Tunisia,1,2,CONCACAF WCQ,0
+2013-10-03,Ivory Coast,Spain,1,2,CONMEBOL WCQ,1
+2013-10-03,Qatar,Morocco,2,3,CONMEBOL WCQ,0
+2013-10-05,Saudi Arabia,Denmark,1,1,AFC WCQ,0
+2013-10-06,Denmark,Australia,0,3,UEFA Nations League,0
+2013-10-08,Belgium,Peru,1,1,AFC WCQ,0
+2013-10-09,Australia,Qatar,1,1,AFC WCQ,0
+2013-10-16,Ghana,Portugal,0,1,CONCACAF WCQ,0
+2013-10-22,Jamaica,Slovakia,2,1,FIFA World Cup,0
+2013-10-25,Italy,Australia,2,1,CONCACAF WCQ,1
+2013-10-28,Croatia,USA,0,1,Friendly,0
+2013-10-30,Ghana,Italy,2,4,CAF WCQ,1
+2013-10-31,Argentina,USA,0,2,UEFA Nations League,0
+2013-11-01,Colombia,Italy,0,2,CONMEBOL WCQ,0
+2013-11-06,Australia,Qatar,2,1,CAF WCQ,1
+2013-11-07,Algeria,Costa Rica,2,1,AFC WCQ,0
+2013-11-12,Netherlands,Brazil,0,3,CONMEBOL WCQ,1
+2013-11-13,Nigeria,USA,2,3,Friendly,0
+2013-11-15,Trinidad and Tobago,Senegal,2,2,CAF WCQ,1
+2013-11-20,Croatia,USA,1,0,CONCACAF WCQ,0
+2013-11-22,Netherlands,Denmark,0,3,FIFA World Cup,0
+2013-11-24,Nigeria,Argentina,0,1,FIFA World Cup,0
+2013-11-24,Tunisia,Ecuador,1,1,FIFA World Cup,1
+2013-11-25,Algeria,Costa Rica,4,1,AFC WCQ,1
+2013-11-27,Mexico,Poland,0,2,Friendly,0
+2013-11-29,Colombia,Nigeria,2,1,CONCACAF WCQ,1
+2013-11-30,Algeria,Qatar,2,2,CONMEBOL WCQ,1
+2013-12-06,Czechia,Croatia,1,2,FIFA World Cup,0
+2013-12-07,Iran,Jamaica,4,2,Friendly,0
+2013-12-12,Egypt,Iraq,0,2,FIFA World Cup,0
+2013-12-12,Nigeria,Algeria,1,1,Friendly,0
+2013-12-16,Venezuela,Uruguay,0,1,AFC WCQ,0
+2013-12-18,Mexico,Chile,1,1,CONMEBOL WCQ,0
+2013-12-20,Venezuela,Australia,2,1,CONCACAF WCQ,1
+2013-12-21,Croatia,Spain,3,0,CONCACAF WCQ,0
+2013-12-22,Algeria,Spain,2,3,CONMEBOL WCQ,1
+2013-12-22,South Korea,Ecuador,0,1,Friendly,0
+2013-12-22,Italy,South Africa,0,0,UEFA Nations League,1
+2013-12-24,Cameroon,England,2,3,AFC WCQ,0
+2014-01-05,Brazil,Egypt,2,3,FIFA World Cup,0
+2014-01-05,Ghana,Denmark,2,4,CONCACAF WCQ,1
+2014-01-06,Ecuador,Belgium,2,3,CONMEBOL WCQ,0
+2014-01-09,Egypt,Germany,1,2,FIFA World Cup,0
+2014-01-09,Germany,Czechia,1,0,CAF WCQ,0
+2014-01-11,Peru,Croatia,0,2,CAF WCQ,1
+2014-01-13,Switzerland,Costa Rica,0,2,CAF WCQ,0
+2014-01-16,Colombia,Argentina,0,4,FIFA World Cup,0
+2014-01-17,Switzerland,Argentina,2,4,FIFA World Cup,0
+2014-01-17,Portugal,Ghana,2,1,FIFA World Cup,0
+2014-01-20,Morocco,Ecuador,2,3,AFC WCQ,0
+2014-01-21,Ghana,Netherlands,1,0,UEFA Nations League,0
+2014-01-22,Iraq,Brazil,0,1,FIFA World Cup,0
+2014-01-24,Saudi Arabia,Ivory Coast,0,1,Friendly,0
+2014-01-25,Japan,Cameroon,2,1,AFC WCQ,0
+2014-01-30,Tunisia,Ghana,3,3,FIFA World Cup,0
+2014-02-05,Germany,Senegal,1,2,Friendly,1
+2014-02-05,Croatia,Brazil,0,2,Friendly,1
+2014-02-07,Ivory Coast,Cameroon,2,2,Friendly,1
+2014-02-08,Czechia,Iraq,0,1,CAF WCQ,0
+2014-02-09,Canada,South Africa,0,1,CONMEBOL WCQ,0
+2014-02-10,Peru,USA,2,1,CONCACAF WCQ,0
+2014-02-11,Serbia,Netherlands,2,3,FIFA World Cup,0
+2014-02-13,Netherlands,Chile,1,0,CAF WCQ,0
+2014-02-15,Iraq,Venezuela,1,0,CAF WCQ,0
+2014-02-15,Japan,Nigeria,1,1,FIFA World Cup,0
+2014-02-19,USA,Ecuador,2,2,FIFA World Cup,1
+2014-02-22,Tunisia,Iran,3,0,CONCACAF WCQ,0
+2014-02-22,Morocco,Ivory Coast,1,0,AFC WCQ,1
+2014-03-04,Netherlands,Mexico,0,0,CONCACAF WCQ,0
+2014-03-05,Cameroon,Austria,0,2,CONMEBOL WCQ,0
+2014-03-06,USA,Chile,0,0,CONMEBOL WCQ,1
+2014-03-07,Spain,Senegal,3,3,FIFA World Cup,0
+2014-03-08,Cameroon,Algeria,0,2,UEFA Nations League,0
+2014-03-09,Denmark,Ecuador,1,1,CAF WCQ,0
+2014-03-09,South Korea,Iran,1,1,FIFA World Cup,1
+2014-03-10,Poland,Panama,2,0,Friendly,0
+2014-03-10,Nigeria,Algeria,3,1,FIFA World Cup,0
+2014-03-13,Belgium,Trinidad and Tobago,1,0,AFC WCQ,1
+2014-03-14,Ivory Coast,Denmark,1,1,AFC WCQ,0
+2014-03-23,Qatar,Ecuador,3,3,CAF WCQ,0
+2014-03-24,Trinidad and Tobago,South Korea,1,0,Friendly,1
+2014-03-25,Qatar,Chile,0,0,CONCACAF WCQ,0
+2014-03-26,Iraq,Peru,1,0,FIFA World Cup,0
+2014-04-01,Czechia,South Africa,0,0,UEFA Nations League,0
+2014-04-01,Italy,Poland,0,1,AFC WCQ,0
+2014-04-05,Trinidad and Tobago,Belgium,0,2,CAF WCQ,0
+2014-04-05,Brazil,Spain,0,0,Friendly,1
+2014-04-08,South Africa,Belgium,0,4,UEFA Nations League,0
+2014-04-09,Italy,Serbia,3,2,UEFA Nations League,0
+2014-04-09,Slovakia,Netherlands,0,0,CONCACAF WCQ,1
+2014-04-10,Poland,Colombia,0,3,CONCACAF WCQ,0
+2014-04-14,USA,Austria,2,3,UEFA Nations League,0
+2014-04-19,England,Croatia,1,1,UEFA Nations League,0
+2014-04-21,South Korea,Senegal,0,1,CAF WCQ,1
+2014-04-24,Germany,Switzerland,1,0,CONMEBOL WCQ,0
+2014-04-27,Poland,Algeria,1,0,CAF WCQ,0
+2014-04-30,South Korea,Costa Rica,2,2,UEFA Nations League,0
+2014-05-02,Argentina,Egypt,1,0,UEFA Nations League,1
+2014-05-06,Argentina,Ghana,1,2,CONCACAF WCQ,0
+2014-05-09,Iran,Costa Rica,3,2,CAF WCQ,1
+2014-05-10,Qatar,Switzerland,1,2,CAF WCQ,0
+2014-05-11,Ghana,Chile,0,2,UEFA Nations League,0
+2014-05-11,USA,South Korea,2,2,FIFA World Cup,0
+2014-05-14,Czechia,Uruguay,1,4,FIFA World Cup,1
+2014-05-15,Algeria,Venezuela,2,1,FIFA World Cup,0
+2014-05-19,Ecuador,Mexico,2,0,Friendly,0
+2014-05-22,Nigeria,Costa Rica,0,1,CONMEBOL WCQ,1
+2014-05-22,USA,Slovakia,3,2,FIFA World Cup,1
+2014-05-30,Nigeria,Australia,0,1,CONMEBOL WCQ,1
+2014-05-30,Portugal,Slovakia,2,1,AFC WCQ,0
+2014-06-05,Slovakia,Ivory Coast,0,0,Friendly,0
+2014-06-11,Trinidad and Tobago,Tunisia,1,0,CONCACAF WCQ,1
+2014-06-16,England,Trinidad and Tobago,2,2,Friendly,0
+2014-06-17,Argentina,Iraq,1,1,CONMEBOL WCQ,1
+2014-06-17,Italy,Senegal,2,2,Friendly,0
+2014-06-19,Australia,Belgium,0,0,FIFA World Cup,0
+2014-06-19,Spain,Australia,3,3,FIFA World Cup,0
+2014-06-20,Slovakia,Germany,0,2,CONMEBOL WCQ,0
+2014-06-21,Mexico,Switzerland,2,0,CONMEBOL WCQ,0
+2014-06-22,Germany,Qatar,2,3,Friendly,0
+2014-06-23,Jamaica,Canada,2,2,Friendly,0
+2014-06-23,Netherlands,South Africa,1,0,FIFA World Cup,0
+2014-06-26,Saudi Arabia,Uruguay,2,0,CONMEBOL WCQ,0
+2014-06-27,Uruguay,Serbia,1,2,Friendly,0
+2014-06-28,Qatar,Morocco,1,1,CAF WCQ,1
+2014-06-28,Peru,Netherlands,1,2,CONCACAF WCQ,0
+2014-06-30,Algeria,Egypt,2,3,CONCACAF WCQ,1
+2014-07-05,Qatar,Algeria,3,1,CAF WCQ,0
+2014-07-06,Czechia,Serbia,2,2,UEFA Nations League,0
+2014-07-15,Trinidad and Tobago,Switzerland,2,2,CAF WCQ,0
+2014-07-22,Ivory Coast,Saudi Arabia,1,0,CAF WCQ,0
+2014-07-22,Czechia,Germany,0,3,AFC WCQ,0
+2014-07-26,Austria,Japan,1,2,CONCACAF WCQ,0
+2014-07-26,Spain,Tunisia,1,2,CAF WCQ,1
+2014-07-28,Uruguay,Morocco,1,0,FIFA World Cup,1
+2014-07-30,Spain,Croatia,3,1,FIFA World Cup,1
+2014-07-30,Argentina,Trinidad and Tobago,3,3,UEFA Nations League,1
+2014-08-01,France,Netherlands,3,0,Friendly,0
+2014-08-02,Iraq,Morocco,0,1,CAF WCQ,0
+2014-08-05,Morocco,Tunisia,1,2,CONMEBOL WCQ,0
+2014-08-07,Slovakia,Tunisia,0,0,Friendly,0
+2014-08-09,Ecuador,Jamaica,2,0,CAF WCQ,1
+2014-08-11,Egypt,Senegal,1,3,CAF WCQ,0
+2014-08-12,England,Slovakia,2,2,CONCACAF WCQ,1
+2014-08-16,Serbia,Netherlands,1,1,Friendly,0
+2014-08-20,Saudi Arabia,England,0,1,AFC WCQ,0
+2014-08-21,Tunisia,Belgium,2,2,CAF WCQ,0
+2014-08-22,Saudi Arabia,Iraq,1,1,CONCACAF WCQ,0
+2014-08-22,Netherlands,Germany,0,3,AFC WCQ,0
+2014-08-24,Qatar,Nigeria,3,2,FIFA World Cup,1
+2014-08-25,Iraq,Italy,3,3,UEFA Nations League,0
+2014-08-26,Portugal,Slovakia,2,0,FIFA World Cup,1
+2014-08-29,Senegal,France,1,2,FIFA World Cup,1
+2014-08-31,Trinidad and Tobago,Australia,0,0,FIFA World Cup,0
+2014-09-01,Tunisia,South Korea,1,2,CONMEBOL WCQ,0
+2014-09-02,USA,Japan,1,2,CAF WCQ,0
+2014-09-02,Poland,Serbia,0,1,UEFA Nations League,0
+2014-09-09,Ghana,Costa Rica,0,2,CONCACAF WCQ,0
+2014-09-09,Argentina,South Africa,1,0,Friendly,1
+2014-09-10,Switzerland,Serbia,1,2,CAF WCQ,0
+2014-09-10,Australia,Poland,3,2,AFC WCQ,0
+2014-09-13,Switzerland,Slovakia,0,0,Friendly,0
+2014-09-15,Jamaica,Venezuela,1,2,CONMEBOL WCQ,1
+2014-09-15,USA,South Korea,0,0,CONCACAF WCQ,0
+2014-09-15,France,Cameroon,2,0,CONMEBOL WCQ,0
+2014-09-16,Peru,Iran,0,1,CONMEBOL WCQ,1
+2014-09-16,Canada,Czechia,2,2,CONCACAF WCQ,0
+2014-09-16,Qatar,Saudi Arabia,0,1,Friendly,0
+2014-09-16,Senegal,Canada,1,1,CONMEBOL WCQ,1
+2014-09-17,Germany,South Korea,1,1,AFC WCQ,0
+2014-09-19,Tunisia,Spain,1,2,CONCACAF WCQ,0
+2014-09-19,Senegal,Ivory Coast,1,0,CONCACAF WCQ,0
+2014-09-21,Egypt,Morocco,1,0,FIFA World Cup,1
+2014-09-22,Japan,Belgium,0,1,CONCACAF WCQ,0
+2014-09-22,Slovakia,Czechia,3,1,FIFA World Cup,0
+2014-09-22,Nigeria,Denmark,1,0,CONCACAF WCQ,0
+2014-09-24,Switzerland,Venezuela,1,2,CAF WCQ,0
+2014-09-26,Japan,Colombia,0,2,CONMEBOL WCQ,1
+2014-09-27,Venezuela,Qatar,0,0,CONMEBOL WCQ,0
+2014-09-27,Mexico,Germany,2,0,CONMEBOL WCQ,0
+2014-09-28,South Korea,Iran,1,2,Friendly,0
+2014-09-29,Ecuador,Ghana,1,1,CONCACAF WCQ,0
+2014-09-30,Canada,Argentina,0,0,UEFA Nations League,1
+2014-10-02,Ecuador,Netherlands,2,0,CONCACAF WCQ,1
+2014-10-08,Costa Rica,Nigeria,1,0,UEFA Nations League,0
+2014-10-15,Poland,Croatia,3,2,CAF WCQ,0
+2014-10-17,Qatar,Poland,0,2,FIFA World Cup,0
+2014-10-19,Italy,Cameroon,1,3,AFC WCQ,0
+2014-10-19,Peru,Netherlands,2,4,UEFA Nations League,0
+2014-10-20,Spain,Qatar,4,3,CONCACAF WCQ,0
+2014-10-20,Peru,Iran,1,0,UEFA Nations League,0
+2014-10-20,Ivory Coast,Slovakia,1,2,Friendly,1
+2014-10-21,Denmark,Cameroon,0,1,CONMEBOL WCQ,1
+2014-10-24,Portugal,Japan,1,2,CONMEBOL WCQ,1
+2014-10-25,Japan,Colombia,0,1,AFC WCQ,0
+2014-10-26,Chile,Ghana,0,0,Friendly,0
+2014-10-27,Austria,South Korea,3,1,CONCACAF WCQ,1
+2014-10-28,Algeria,Iraq,1,2,CONMEBOL WCQ,0
+2014-10-28,Qatar,Ghana,1,0,CONCACAF WCQ,0
+2014-11-06,South Africa,Qatar,2,0,CONMEBOL WCQ,1
+2014-11-09,Belgium,England,1,0,UEFA Nations League,1
+2014-11-15,Serbia,Czechia,1,2,FIFA World Cup,0
+2014-11-20,Qatar,Chile,1,1,UEFA Nations League,0
+2014-11-20,Uruguay,England,0,0,AFC WCQ,1
+2014-11-20,Uruguay,Nigeria,4,3,AFC WCQ,1
+2014-11-23,USA,Denmark,1,0,CONMEBOL WCQ,0
+2014-11-25,Nigeria,Ivory Coast,0,2,UEFA Nations League,1
+2014-11-28,Italy,Poland,0,1,CONMEBOL WCQ,0
+2014-11-29,Canada,Serbia,2,2,Friendly,0
+2014-12-02,Qatar,Saudi Arabia,0,1,Friendly,0
+2014-12-02,Argentina,France,2,2,CAF WCQ,0
+2014-12-07,Chile,England,1,1,CONCACAF WCQ,0
+2014-12-10,Slovakia,South Korea,1,1,AFC WCQ,0
+2014-12-11,Ecuador,Switzerland,0,4,CAF WCQ,0
+2014-12-13,USA,Costa Rica,2,1,Friendly,0
+2014-12-16,Serbia,Nigeria,2,2,AFC WCQ,1
+2014-12-18,Costa Rica,Peru,2,2,FIFA World Cup,1
+2014-12-21,Italy,Poland,2,1,CONMEBOL WCQ,1
+2014-12-22,Canada,Germany,1,1,FIFA World Cup,0
+2014-12-26,Canada,Serbia,2,2,FIFA World Cup,0
+2014-12-26,Qatar,Argentina,0,2,CAF WCQ,0
+2014-12-28,Serbia,Czechia,0,0,CAF WCQ,0
+2014-12-28,Netherlands,Slovakia,0,1,Friendly,1
+2014-12-29,Switzerland,Peru,0,3,Friendly,0
+2014-12-30,France,Saudi Arabia,3,0,CONMEBOL WCQ,0
+2015-01-02,Czechia,England,0,1,AFC WCQ,1
+2015-01-05,Czechia,Ivory Coast,0,1,FIFA World Cup,0
+2015-01-08,Qatar,Australia,0,1,UEFA Nations League,0
+2015-01-11,France,South Korea,0,2,Friendly,0
+2015-01-11,Poland,Denmark,2,2,CAF WCQ,1
+2015-01-12,Ivory Coast,Qatar,1,0,AFC WCQ,0
+2015-01-13,Trinidad and Tobago,Portugal,2,2,CONCACAF WCQ,0
+2015-01-14,Italy,Australia,2,3,UEFA Nations League,0
+2015-01-14,Italy,Spain,1,2,AFC WCQ,1
+2015-01-14,Nigeria,Portugal,2,0,CAF WCQ,0
+2015-01-15,South Africa,Senegal,1,0,AFC WCQ,0
+2015-01-15,Trinidad and Tobago,Poland,3,2,CONCACAF WCQ,0
+2015-01-16,England,Canada,1,0,CAF WCQ,1
+2015-01-16,Italy,Morocco,1,0,FIFA World Cup,0
+2015-01-20,Trinidad and Tobago,Saudi Arabia,1,1,CONCACAF WCQ,0
+2015-01-21,USA,Slovakia,1,2,UEFA Nations League,0
+2015-01-21,Canada,Senegal,0,1,CAF WCQ,0
+2015-01-22,Germany,Tunisia,2,1,CAF WCQ,0
+2015-01-23,Egypt,Iran,2,1,FIFA World Cup,1
+2015-01-23,Argentina,Slovakia,1,4,Friendly,0
+2015-01-24,Ecuador,South Korea,0,2,CAF WCQ,1
+2015-01-25,South Africa,Costa Rica,3,0,CONCACAF WCQ,0
+2015-01-27,Egypt,Denmark,1,1,Friendly,1
+2015-01-28,England,Croatia,1,2,CAF WCQ,1
+2015-01-29,Czechia,Venezuela,4,2,CONCACAF WCQ,1
+2015-01-29,Costa Rica,Poland,0,1,Friendly,0
+2015-02-04,Belgium,Argentina,1,2,UEFA Nations League,0
+2015-02-04,Venezuela,Croatia,0,1,CAF WCQ,0
+2015-02-09,Portugal,Morocco,1,3,Friendly,0
+2015-02-16,Portugal,Costa Rica,0,0,CAF WCQ,1
+2015-02-18,Venezuela,Iran,3,4,CONCACAF WCQ,0
+2015-02-18,Iran,Denmark,1,2,UEFA Nations League,1
+2015-02-19,Argentina,Italy,0,0,CONCACAF WCQ,1
+2015-02-19,Cameroon,South Korea,0,2,CONCACAF WCQ,0
+2015-02-20,Switzerland,Colombia,1,0,AFC WCQ,0
+2015-02-22,Chile,Austria,0,2,AFC WCQ,1
+2015-02-28,Mexico,Japan,1,2,UEFA Nations League,0
+2015-03-03,Australia,Qatar,1,0,CAF WCQ,1
+2015-03-07,Portugal,France,3,3,Friendly,1
+2015-03-08,England,Czechia,2,0,AFC WCQ,1
+2015-03-10,Poland,Cameroon,2,1,CONMEBOL WCQ,0
+2015-03-14,Colombia,Qatar,0,2,Friendly,1
+2015-03-15,South Africa,Trinidad and Tobago,1,1,UEFA Nations League,1
+2015-03-15,Colombia,Senegal,2,2,CONMEBOL WCQ,1
+2015-03-18,Costa Rica,USA,1,1,Friendly,1
+2015-03-20,Tunisia,Slovakia,0,1,AFC WCQ,0
+2015-03-21,Germany,Canada,1,1,CONCACAF WCQ,1
+2015-03-22,Colombia,Ivory Coast,0,1,CONMEBOL WCQ,1
+2015-03-24,Venezuela,Switzerland,0,0,CONMEBOL WCQ,0
+2015-03-27,Iraq,Venezuela,1,0,UEFA Nations League,1
+2015-03-27,Morocco,USA,3,3,FIFA World Cup,1
+2015-03-30,Ghana,South Africa,0,3,UEFA Nations League,0
+2015-04-11,Chile,Venezuela,0,0,Friendly,1
+2015-04-12,Poland,Argentina,1,2,CONMEBOL WCQ,0
+2015-04-17,Slovakia,Ecuador,1,0,CONMEBOL WCQ,0
+2015-04-19,Italy,Colombia,1,0,FIFA World Cup,0
+2015-04-20,Switzerland,Senegal,2,1,FIFA World Cup,0
+2015-04-22,South Korea,Peru,1,2,FIFA World Cup,0
+2015-04-25,Austria,Jamaica,4,3,Friendly,0
+2015-05-01,Iraq,Ecuador,0,2,CONMEBOL WCQ,0
+2015-05-08,Croatia,Chile,1,0,CONMEBOL WCQ,0
+2015-05-09,Venezuela,Czechia,2,1,AFC WCQ,1
+2015-05-11,England,Brazil,2,2,CONCACAF WCQ,0
+2015-05-15,Tunisia,Cameroon,1,0,FIFA World Cup,0
+2015-05-15,USA,Chile,1,2,UEFA Nations League,0
+2015-05-15,Chile,Panama,0,0,AFC WCQ,1
+2015-05-17,France,Mexico,1,1,CONCACAF WCQ,1
+2015-05-18,South Korea,Colombia,1,1,Friendly,1
+2015-05-21,Denmark,Colombia,3,0,CONMEBOL WCQ,0
+2015-05-22,Senegal,Panama,3,3,CONCACAF WCQ,1
+2015-05-24,Uruguay,Nigeria,1,1,CONMEBOL WCQ,1
+2015-05-28,Croatia,France,2,0,CONCACAF WCQ,1
+2015-05-29,Iran,Belgium,1,3,CONCACAF WCQ,0
+2015-05-30,Croatia,Egypt,0,4,CONCACAF WCQ,0
+2015-05-30,South Korea,Jamaica,1,1,AFC WCQ,0
+2015-06-06,Mexico,Croatia,3,2,UEFA Nations League,0
+2015-06-06,USA,South Korea,1,2,CONCACAF WCQ,0
+2015-06-08,Netherlands,Iraq,1,0,Friendly,0
+2015-06-11,Ivory Coast,Senegal,2,2,AFC WCQ,0
+2015-06-12,Panama,Austria,1,1,Friendly,0
+2015-06-13,Serbia,Tunisia,2,3,CONCACAF WCQ,0
+2015-06-15,England,Spain,3,4,FIFA World Cup,1
+2015-06-15,South Korea,Ghana,2,0,AFC WCQ,1
+2015-06-19,Mexico,Nigeria,3,3,CONMEBOL WCQ,0
+2015-06-22,Morocco,Algeria,2,2,CONCACAF WCQ,0
+2015-06-23,Serbia,Ivory Coast,0,0,UEFA Nations League,0
+2015-06-25,Trinidad and Tobago,Argentina,0,2,CAF WCQ,0
+2015-06-27,Iran,Jamaica,3,1,CAF WCQ,0
+2015-06-30,Czechia,Mexico,1,2,CAF WCQ,0
+2015-06-30,Denmark,Ecuador,2,1,CAF WCQ,0
+2015-07-03,Switzerland,Cameroon,1,0,CONMEBOL WCQ,1
+2015-07-06,Nigeria,Canada,2,0,Friendly,0
+2015-07-07,Switzerland,Panama,2,2,Friendly,1
+2015-07-10,Portugal,England,2,0,Friendly,0
+2015-07-10,Venezuela,Colombia,0,1,CONMEBOL WCQ,0
+2015-07-10,Ecuador,Poland,0,2,CONMEBOL WCQ,0
+2015-07-12,Jamaica,South Africa,1,2,CONCACAF WCQ,0
+2015-07-15,Morocco,Jamaica,3,0,Friendly,1
+2015-07-17,Denmark,Cameroon,2,0,CONCACAF WCQ,1
+2015-07-18,Japan,Denmark,2,0,CONCACAF WCQ,0
+2015-07-18,Chile,Poland,2,2,AFC WCQ,0
+2015-07-20,Argentina,Germany,2,0,FIFA World Cup,0
+2015-07-27,Senegal,Italy,0,2,CONCACAF WCQ,1
+2015-07-27,Belgium,Italy,2,2,UEFA Nations League,0
+2015-07-27,Peru,Colombia,0,2,UEFA Nations League,0
+2015-07-30,Ecuador,Qatar,1,2,CONMEBOL WCQ,1
+2015-08-02,France,Algeria,2,1,UEFA Nations League,0
+2015-08-02,Denmark,Qatar,1,1,CAF WCQ,0
+2015-08-02,Qatar,Ivory Coast,2,2,CONMEBOL WCQ,0
+2015-08-07,Denmark,USA,3,2,FIFA World Cup,0
+2015-08-10,Switzerland,Italy,1,1,FIFA World Cup,1
+2015-08-10,Germany,Canada,2,2,Friendly,0
+2015-08-11,Chile,Mexico,1,3,CONMEBOL WCQ,0
+2015-08-14,Iraq,France,1,2,Friendly,0
+2015-08-15,Poland,Italy,0,1,AFC WCQ,1
+2015-08-15,Poland,South Africa,1,1,CONCACAF WCQ,1
+2015-08-15,Trinidad and Tobago,Serbia,1,2,Friendly,0
+2015-08-16,Netherlands,Qatar,0,0,FIFA World Cup,0
+2015-08-16,England,Portugal,4,0,FIFA World Cup,1
+2015-08-24,Czechia,Switzerland,2,2,UEFA Nations League,0
+2015-08-26,Tunisia,Chile,0,1,AFC WCQ,0
+2015-08-27,Belgium,France,3,3,CAF WCQ,0
+2015-09-02,Canada,Ivory Coast,3,0,CONCACAF WCQ,1
+2015-09-05,Colombia,Algeria,2,2,FIFA World Cup,0
+2015-09-13,Iraq,Slovakia,1,1,CAF WCQ,0
+2015-09-14,Uruguay,Costa Rica,1,0,AFC WCQ,0
+2015-09-16,Argentina,Chile,1,0,UEFA Nations League,1
+2015-09-17,Ecuador,Slovakia,0,0,FIFA World Cup,0
+2015-09-18,Poland,Austria,3,4,Friendly,1
+2015-09-23,Australia,Jamaica,0,1,CONCACAF WCQ,0
+2015-09-23,Qatar,Peru,2,2,AFC WCQ,1
+2015-09-29,Denmark,Jamaica,0,0,FIFA World Cup,1
+2015-10-02,South Korea,Peru,3,0,CONMEBOL WCQ,1
+2015-10-07,Switzerland,Uruguay,0,2,CONMEBOL WCQ,0
+2015-10-08,Netherlands,Cameroon,1,1,CAF WCQ,0
+2015-10-10,Costa Rica,Trinidad and Tobago,0,2,Friendly,1
+2015-10-12,France,Tunisia,1,4,Friendly,0
+2015-10-13,England,Iran,2,1,FIFA World Cup,0
+2015-10-14,Belgium,Cameroon,0,1,AFC WCQ,0
+2015-10-14,Spain,Germany,3,2,AFC WCQ,0
+2015-10-15,Belgium,Ivory Coast,4,2,CONCACAF WCQ,0
+2015-10-16,Australia,Jamaica,3,3,CAF WCQ,0
+2015-10-17,Japan,France,0,2,AFC WCQ,0
+2015-10-18,Cameroon,Italy,1,1,CONCACAF WCQ,0
+2015-10-20,South Korea,Uruguay,1,0,Friendly,1
+2015-10-21,Qatar,Ghana,1,1,AFC WCQ,0
+2015-10-22,Czechia,Iran,1,1,FIFA World Cup,0
+2015-10-23,England,Costa Rica,2,1,CONCACAF WCQ,0
+2015-10-24,France,Austria,2,2,UEFA Nations League,1
+2015-10-25,Egypt,Iran,3,3,UEFA Nations League,1
+2015-10-28,Japan,Australia,1,2,Friendly,0
+2015-10-28,Colombia,Japan,1,1,Friendly,0
+2015-10-30,Australia,Peru,2,0,UEFA Nations League,0
+2015-10-31,Panama,Mexico,1,1,CONMEBOL WCQ,1
+2015-11-01,Spain,Peru,3,2,AFC WCQ,1
+2015-11-03,Panama,Morocco,0,1,CONMEBOL WCQ,0
+2015-11-09,England,Iraq,2,1,CONMEBOL WCQ,0
+2015-11-14,Iraq,Morocco,2,2,CONMEBOL WCQ,0
+2015-11-15,Argentina,Colombia,0,1,UEFA Nations League,0
+2015-11-19,Chile,Brazil,0,2,Friendly,0
+2015-11-20,Panama,Portugal,1,2,AFC WCQ,0
+2015-11-20,Tunisia,Chile,2,1,UEFA Nations League,1
+2015-11-21,Australia,Canada,0,1,CONCACAF WCQ,0
+2015-11-22,Iran,Senegal,0,3,CONMEBOL WCQ,0
+2015-11-24,Switzerland,Canada,1,1,CAF WCQ,0
+2015-11-27,Qatar,Mexico,1,0,CONCACAF WCQ,1
+2015-11-28,Brazil,Serbia,2,1,FIFA World Cup,1
+2015-12-01,Iran,Chile,3,4,CAF WCQ,0
+2015-12-01,USA,Iran,0,1,AFC WCQ,0
+2015-12-04,Austria,Iraq,2,2,UEFA Nations League,0
+2015-12-04,USA,Brazil,0,2,UEFA Nations League,1
+2015-12-07,Venezuela,Netherlands,1,2,FIFA World Cup,1
+2015-12-09,Jamaica,Poland,0,2,UEFA Nations League,1
+2015-12-24,Belgium,France,2,0,CONCACAF WCQ,0
+2015-12-25,Saudi Arabia,Belgium,0,1,CAF WCQ,1
+2015-12-26,Iran,Nigeria,1,1,Friendly,1
+2015-12-26,Iraq,Senegal,1,2,Friendly,0
+2015-12-26,Saudi Arabia,Belgium,1,1,UEFA Nations League,0
+2015-12-28,France,USA,1,2,FIFA World Cup,0
+2015-12-30,Argentina,Qatar,1,0,UEFA Nations League,1
+2015-12-30,Jamaica,Mexico,2,2,Friendly,1
+2015-12-31,Poland,Nigeria,0,1,FIFA World Cup,0
+2015-12-31,Ecuador,Nigeria,0,2,CAF WCQ,1
+2016-01-01,Germany,Iraq,0,2,CAF WCQ,0
+2016-01-08,Czechia,Ghana,0,1,Friendly,0
+2016-01-08,Denmark,France,2,2,FIFA World Cup,0
+2016-01-08,Denmark,Australia,1,2,CAF WCQ,0
+2016-01-09,Mexico,France,0,1,Friendly,1
+2016-01-09,Ecuador,Jamaica,2,2,CONCACAF WCQ,0
+2016-01-11,Australia,Netherlands,0,1,UEFA Nations League,1
+2016-01-11,Switzerland,Australia,2,3,FIFA World Cup,0
+2016-01-16,Ecuador,Portugal,1,2,FIFA World Cup,0
+2016-01-23,Italy,France,0,0,UEFA Nations League,1
+2016-01-25,Saudi Arabia,Venezuela,0,0,AFC WCQ,1
+2016-01-26,Denmark,South Africa,1,1,AFC WCQ,0
+2016-01-27,Peru,Cameroon,2,1,CAF WCQ,0
+2016-01-27,Jamaica,Austria,0,0,AFC WCQ,0
+2016-01-27,USA,Uruguay,1,1,FIFA World Cup,0
+2016-01-30,South Korea,England,1,1,CAF WCQ,0
+2016-02-03,Austria,Germany,0,1,CONCACAF WCQ,0
+2016-02-06,Morocco,Costa Rica,0,1,Friendly,0
+2016-02-06,Serbia,South Africa,1,3,Friendly,0
+2016-02-06,Croatia,Morocco,3,2,CONCACAF WCQ,0
+2016-02-09,Morocco,Uruguay,2,2,CONMEBOL WCQ,0
+2016-02-09,Trinidad and Tobago,Ecuador,1,3,CONMEBOL WCQ,0
+2016-02-12,Egypt,Portugal,0,0,AFC WCQ,1
+2016-02-12,Ivory Coast,Algeria,1,0,CONMEBOL WCQ,1
+2016-02-13,Slovakia,Saudi Arabia,0,2,AFC WCQ,1
+2016-02-15,Austria,Costa Rica,1,2,AFC WCQ,0
+2016-02-16,Serbia,Iraq,0,2,Friendly,0
+2016-02-17,Algeria,Japan,1,1,CONMEBOL WCQ,0
+2016-02-19,Uruguay,Croatia,0,0,FIFA World Cup,0
+2016-02-21,Slovakia,Tunisia,1,0,CONCACAF WCQ,1
+2016-02-21,Nigeria,Jamaica,2,1,CONMEBOL WCQ,1
+2016-02-23,Austria,Mexico,2,2,FIFA World Cup,1
+2016-02-26,Peru,Morocco,3,0,FIFA World Cup,0
+2016-02-27,Slovakia,South Africa,0,1,FIFA World Cup,0
+2016-03-01,Ivory Coast,Costa Rica,2,1,CONMEBOL WCQ,1
+2016-03-03,Japan,Peru,3,1,CONCACAF WCQ,0
+2016-03-11,South Korea,Spain,2,3,AFC WCQ,0
+2016-03-12,Iraq,Morocco,0,1,FIFA World Cup,0
+2016-03-12,Ecuador,Mexico,2,2,CONMEBOL WCQ,0
+2016-03-12,Brazil,Panama,3,0,UEFA Nations League,0
+2016-03-16,Algeria,Venezuela,1,2,CONMEBOL WCQ,0
+2016-03-18,Czechia,Panama,2,2,AFC WCQ,0
+2016-03-18,South Africa,Venezuela,1,4,CAF WCQ,0
+2016-03-19,Iraq,Ghana,1,1,CONMEBOL WCQ,1
+2016-03-20,Ivory Coast,Czechia,1,0,AFC WCQ,0
+2016-03-21,Ghana,Cameroon,0,2,FIFA World Cup,0
+2016-03-22,Belgium,Slovakia,3,2,AFC WCQ,0
+2016-03-26,Saudi Arabia,Slovakia,1,0,CONCACAF WCQ,1
+2016-03-27,England,Ecuador,0,1,Friendly,1
+2016-03-28,Croatia,Iraq,2,2,FIFA World Cup,0
+2016-03-29,Japan,Ecuador,1,0,CAF WCQ,1
+2016-03-31,Peru,Iraq,0,2,CONMEBOL WCQ,0
+2016-03-31,Chile,Czechia,0,2,AFC WCQ,0
+2016-04-04,Egypt,Slovakia,3,0,CAF WCQ,0
+2016-04-07,Australia,Egypt,3,3,CONCACAF WCQ,0
+2016-04-07,Denmark,Morocco,0,4,AFC WCQ,0
+2016-04-08,Portugal,Iran,1,2,AFC WCQ,0
+2016-04-09,Colombia,Denmark,1,0,Friendly,1
+2016-04-13,Uruguay,Spain,0,0,CAF WCQ,0
+2016-04-14,Mexico,Saudi Arabia,3,3,FIFA World Cup,1
+2016-04-17,Belgium,Nigeria,0,0,CONCACAF WCQ,1
+2016-04-17,South Africa,Denmark,1,1,CAF WCQ,1
+2016-04-20,Netherlands,Trinidad and Tobago,0,1,AFC WCQ,0
+2016-04-20,Italy,Colombia,4,2,AFC WCQ,1
+2016-04-22,Nigeria,Algeria,2,2,CONMEBOL WCQ,1
+2016-04-26,Mexico,Serbia,2,1,CONCACAF WCQ,0
+2016-05-02,Ivory Coast,USA,2,0,Friendly,0
+2016-05-05,Denmark,Qatar,1,2,CONMEBOL WCQ,0
+2016-05-07,Serbia,Switzerland,0,1,CONCACAF WCQ,0
+2016-05-08,Belgium,Ivory Coast,0,0,AFC WCQ,1
+2016-05-08,Germany,Uruguay,3,0,FIFA World Cup,0
+2016-05-12,Spain,Ecuador,0,0,UEFA Nations League,1
+2016-05-13,Canada,Serbia,1,2,CONCACAF WCQ,0
+2016-05-14,Peru,Argentina,0,1,CONMEBOL WCQ,1
+2016-05-15,USA,Chile,2,2,FIFA World Cup,0
+2016-05-18,Belgium,South Korea,0,0,AFC WCQ,0
+2016-05-21,Qatar,Poland,1,0,FIFA World Cup,1
+2016-05-21,Venezuela,Switzerland,0,2,CONMEBOL WCQ,0
+2016-05-23,Ivory Coast,Morocco,1,2,CONCACAF WCQ,0
+2016-05-28,USA,Ivory Coast,1,0,CONMEBOL WCQ,0
+2016-05-31,Ecuador,Portugal,0,2,Friendly,0
+2016-06-01,Costa Rica,South Africa,0,2,FIFA World Cup,1
+2016-06-03,Trinidad and Tobago,Panama,0,1,FIFA World Cup,1
+2016-06-05,Jamaica,Saudi Arabia,0,2,UEFA Nations League,0
+2016-06-05,Switzerland,Costa Rica,1,0,FIFA World Cup,0
+2016-06-07,Tunisia,Nigeria,1,1,AFC WCQ,0
+2016-06-07,France,Saudi Arabia,3,1,CAF WCQ,0
+2016-06-08,Netherlands,Germany,1,3,CONMEBOL WCQ,1
+2016-06-10,Senegal,Trinidad and Tobago,0,2,Friendly,0
+2016-06-15,Cameroon,Iran,4,0,FIFA World Cup,1
+2016-06-15,Italy,France,0,2,CONCACAF WCQ,0
+2016-06-17,South Korea,Tunisia,1,0,AFC WCQ,1
+2016-06-20,Nigeria,South Korea,2,2,CONMEBOL WCQ,1
+2016-06-21,Peru,Belgium,0,0,FIFA World Cup,0
+2016-06-22,Algeria,South Africa,1,2,FIFA World Cup,1
+2016-06-29,Trinidad and Tobago,Colombia,2,2,UEFA Nations League,0
+2016-06-30,Colombia,Netherlands,1,1,CAF WCQ,1
+2016-07-01,Belgium,Iran,1,1,UEFA Nations League,0
+2016-07-02,Saudi Arabia,Algeria,1,0,AFC WCQ,1
+2016-07-05,England,France,3,3,Friendly,0
+2016-07-06,Uruguay,Germany,2,2,CONCACAF WCQ,0
+2016-07-10,Czechia,Iraq,1,1,CAF WCQ,1
+2016-07-11,Croatia,Argentina,2,2,CONMEBOL WCQ,0
+2016-07-13,Australia,Austria,2,1,CAF WCQ,0
+2016-07-14,Morocco,Algeria,1,1,CONMEBOL WCQ,0
+2016-07-16,Germany,Ecuador,4,2,CONCACAF WCQ,0
+2016-07-21,France,Iraq,2,2,FIFA World Cup,0
+2016-07-24,England,Argentina,1,1,CAF WCQ,0
+2016-07-26,Poland,Qatar,1,0,CAF WCQ,0
+2016-07-27,Chile,Colombia,2,4,CONCACAF WCQ,1
+2016-07-28,Mexico,Nigeria,3,1,Friendly,0
+2016-07-29,Canada,Senegal,1,0,FIFA World Cup,0
+2016-07-31,Iran,Switzerland,0,2,AFC WCQ,1
+2016-08-07,Iraq,Mexico,2,2,AFC WCQ,1
+2016-08-10,Colombia,Denmark,1,2,CONCACAF WCQ,0
+2016-08-12,Iraq,France,2,2,Friendly,1
+2016-08-14,Japan,Canada,0,2,AFC WCQ,1
+2016-08-14,Ivory Coast,South Africa,2,2,CAF WCQ,1
+2016-08-15,Colombia,Brazil,0,0,UEFA Nations League,0
+2016-08-16,Italy,Ivory Coast,1,0,CAF WCQ,1
+2016-08-16,Austria,Peru,3,3,CAF WCQ,0
+2016-08-16,Denmark,Japan,2,1,AFC WCQ,0
+2016-08-20,Belgium,Spain,1,1,CAF WCQ,1
+2016-08-22,Spain,Australia,0,1,AFC WCQ,0
+2016-08-23,England,Mexico,1,0,UEFA Nations League,0
+2016-08-27,England,Qatar,0,2,Friendly,0
+2016-08-27,Colombia,Ivory Coast,0,1,FIFA World Cup,0
+2016-08-28,Morocco,Belgium,0,1,Friendly,1
+2016-09-02,South Africa,Chile,0,1,CONMEBOL WCQ,0
+2016-09-03,Senegal,Peru,2,0,UEFA Nations League,1
+2016-09-04,Peru,Austria,1,3,AFC WCQ,0
+2016-09-07,Morocco,Cameroon,0,2,CONMEBOL WCQ,1
+2016-09-10,Ecuador,Iran,0,1,UEFA Nations League,0
+2016-09-10,Serbia,Venezuela,1,0,CONMEBOL WCQ,1
+2016-09-10,France,Chile,2,0,CONCACAF WCQ,0
+2016-09-11,Poland,Czechia,0,2,CONMEBOL WCQ,1
+2016-09-13,Austria,Algeria,1,1,FIFA World Cup,1
+2016-09-13,Egypt,Costa Rica,0,2,CONCACAF WCQ,1
+2016-09-16,Czechia,Chile,1,2,CONMEBOL WCQ,1
+2016-09-16,Chile,Australia,3,0,UEFA Nations League,0
+2016-09-17,Morocco,Australia,0,3,CAF WCQ,1
+2016-09-19,Tunisia,England,1,2,CONMEBOL WCQ,1
+2016-09-20,Italy,Venezuela,1,1,UEFA Nations League,0
+2016-09-22,Peru,Belgium,0,2,UEFA Nations League,1
+2016-09-25,Australia,Trinidad and Tobago,4,1,Friendly,1
+2016-09-25,Czechia,Japan,2,3,CONMEBOL WCQ,0
+2016-09-26,Italy,Jamaica,1,1,Friendly,1
+2016-10-01,Peru,Czechia,1,2,CONMEBOL WCQ,1
+2016-10-01,Peru,Portugal,0,1,CONMEBOL WCQ,1
+2016-10-02,Argentina,Cameroon,0,0,Friendly,0
+2016-10-08,Brazil,Germany,1,1,FIFA World Cup,0
+2016-10-10,England,Denmark,2,1,CONCACAF WCQ,1
+2016-10-11,Colombia,Denmark,2,1,AFC WCQ,0
+2016-10-12,USA,Iran,0,0,Friendly,0
+2016-10-15,Nigeria,Argentina,0,2,CAF WCQ,1
+2016-10-15,Ecuador,Brazil,2,3,UEFA Nations League,0
+2016-10-19,Ivory Coast,Tunisia,2,1,FIFA World Cup,0
+2016-10-19,Panama,South Korea,2,2,UEFA Nations League,0
+2016-10-27,Iran,Belgium,2,2,UEFA Nations League,1
+2016-10-31,Algeria,Netherlands,2,3,Friendly,0
+2016-11-02,Brazil,Tunisia,3,0,AFC WCQ,0
+2016-11-04,Serbia,Portugal,1,0,Friendly,1
+2016-11-06,Ivory Coast,Jamaica,2,0,Friendly,0
+2016-11-07,Czechia,Germany,3,4,Friendly,1
+2016-11-11,Chile,USA,2,4,UEFA Nations League,1
+2016-11-12,Nigeria,Saudi Arabia,0,0,FIFA World Cup,1
+2016-11-15,Nigeria,Netherlands,1,1,UEFA Nations League,0
+2016-11-15,South Korea,Saudi Arabia,0,2,CONCACAF WCQ,0
+2016-11-16,Croatia,Serbia,1,2,CAF WCQ,1
+2016-11-17,Nigeria,Poland,0,2,FIFA World Cup,0
+2016-11-19,Argentina,Senegal,2,2,CONMEBOL WCQ,0
+2016-11-19,Trinidad and Tobago,Morocco,1,0,UEFA Nations League,0
+2016-11-21,Canada,USA,1,1,FIFA World Cup,1
+2016-11-22,Denmark,Trinidad and Tobago,1,0,UEFA Nations League,1
+2016-11-23,Slovakia,Canada,1,3,AFC WCQ,0
+2016-11-24,Egypt,Ecuador,0,1,FIFA World Cup,0
+2016-11-28,Australia,Portugal,1,2,AFC WCQ,0
+2016-12-03,Belgium,Jamaica,4,1,FIFA World Cup,0
+2016-12-04,Ecuador,Japan,1,2,Friendly,0
+2016-12-05,Argentina,Australia,3,0,Friendly,0
+2016-12-06,Jamaica,Panama,1,0,CONMEBOL WCQ,0
+2016-12-11,Tunisia,Qatar,2,2,CONMEBOL WCQ,0
+2016-12-12,Germany,Morocco,1,1,AFC WCQ,0
+2016-12-12,Saudi Arabia,Colombia,0,2,AFC WCQ,0
+2016-12-19,Venezuela,England,0,3,FIFA World Cup,0
+2016-12-19,Egypt,Jamaica,1,2,FIFA World Cup,0
+2016-12-20,Uruguay,Brazil,1,2,UEFA Nations League,1
+2016-12-21,Senegal,Tunisia,0,2,FIFA World Cup,0
+2016-12-21,Poland,Chile,2,0,Friendly,0
+2016-12-25,Uruguay,Spain,0,1,CONMEBOL WCQ,1
+2016-12-26,Denmark,Peru,0,1,CONCACAF WCQ,0
+2016-12-27,Japan,Peru,0,2,UEFA Nations League,0
+2016-12-30,Ghana,Argentina,0,2,FIFA World Cup,1
+2016-12-31,Morocco,Croatia,2,2,FIFA World Cup,0
+2017-01-04,Czechia,England,0,2,CAF WCQ,0
+2017-01-05,Nigeria,Czechia,4,3,CONMEBOL WCQ,0
+2017-01-05,Peru,South Africa,1,0,CONCACAF WCQ,0
+2017-01-05,Netherlands,Austria,2,1,UEFA Nations League,1
+2017-01-07,Ecuador,Czechia,0,2,AFC WCQ,0
+2017-01-08,Panama,Spain,1,3,UEFA Nations League,0
+2017-01-09,Panama,Jamaica,1,1,FIFA World Cup,0
+2017-01-10,Japan,Italy,2,4,CONCACAF WCQ,0
+2017-01-13,Saudi Arabia,Ivory Coast,1,2,CAF WCQ,0
+2017-01-14,Ecuador,Spain,0,1,UEFA Nations League,1
+2017-01-15,Colombia,Jamaica,0,1,CONMEBOL WCQ,1
+2017-01-15,Poland,Japan,1,1,Friendly,1
+2017-01-17,Egypt,Austria,2,2,UEFA Nations League,0
+2017-01-17,Poland,Germany,0,1,Friendly,1
+2017-01-17,Morocco,Trinidad and Tobago,3,0,AFC WCQ,1
+2017-01-17,Cameroon,Costa Rica,0,0,AFC WCQ,0
+2017-01-18,Ghana,Saudi Arabia,3,3,CAF WCQ,0
+2017-01-21,Germany,France,2,1,CONMEBOL WCQ,1
+2017-01-24,Nigeria,Brazil,0,1,FIFA World Cup,0
+2017-01-26,Australia,Belgium,1,2,CONMEBOL WCQ,0
+2017-01-28,Canada,Germany,4,2,Friendly,1
+2017-01-28,Australia,Ivory Coast,2,2,UEFA Nations League,0
+2017-01-29,Iran,Panama,1,0,UEFA Nations League,0
+2017-01-30,Ecuador,South Africa,0,1,CONCACAF WCQ,0
+2017-01-31,Tunisia,South Korea,0,2,CAF WCQ,0
+2017-02-03,Qatar,Morocco,2,2,UEFA Nations League,0
+2017-02-12,Netherlands,Italy,1,1,UEFA Nations League,0
+2017-02-13,Italy,Colombia,0,3,Friendly,1
+2017-02-14,Netherlands,Switzerland,1,2,CAF WCQ,0
+2017-02-14,Austria,Iran,0,3,CAF WCQ,1
+2017-02-17,Tunisia,Serbia,1,0,CONMEBOL WCQ,1
+2017-02-20,Colombia,Cameroon,1,0,Friendly,0
+2017-02-22,Senegal,USA,3,1,FIFA World Cup,0
+2017-02-23,Poland,Argentina,0,0,CONMEBOL WCQ,0
+2017-02-26,Brazil,Uruguay,2,2,FIFA World Cup,0
+2017-02-26,Netherlands,Germany,1,2,UEFA Nations League,0
+2017-02-28,Iran,Germany,1,1,Friendly,0
+2017-03-03,Chile,Egypt,1,2,UEFA Nations League,0
+2017-03-08,Canada,Austria,1,0,FIFA World Cup,0
+2017-03-10,South Korea,Poland,0,1,UEFA Nations League,1
+2017-03-11,Trinidad and Tobago,Mexico,2,0,FIFA World Cup,0
+2017-03-16,Mexico,Poland,3,2,AFC WCQ,0
+2017-03-18,Algeria,Mexico,3,4,FIFA World Cup,0
+2017-03-19,Qatar,Netherlands,1,0,FIFA World Cup,0
+2017-03-21,Panama,Colombia,1,2,CONMEBOL WCQ,0
+2017-03-21,Mexico,Netherlands,1,4,CONCACAF WCQ,0
+2017-03-25,Switzerland,Iran,0,0,UEFA Nations League,1
+2017-03-30,Panama,Ghana,1,1,FIFA World Cup,0
+2017-03-31,South Africa,Senegal,2,3,AFC WCQ,0
+2017-04-01,Algeria,Poland,4,3,FIFA World Cup,0
+2017-04-02,Jamaica,Netherlands,2,3,CONMEBOL WCQ,1
+2017-04-03,Switzerland,Venezuela,2,1,UEFA Nations League,0
+2017-04-03,Serbia,Egypt,0,1,CONMEBOL WCQ,0
+2017-04-05,Qatar,South Korea,2,2,CONCACAF WCQ,1
+2017-04-06,Croatia,Ghana,1,0,AFC WCQ,0
+2017-04-07,Costa Rica,Qatar,2,4,CONCACAF WCQ,1
+2017-04-08,Italy,Denmark,2,3,CAF WCQ,0
+2017-04-10,Jamaica,Mexico,0,0,Friendly,1
+2017-04-10,Senegal,Saudi Arabia,1,1,Friendly,1
+2017-04-12,Tunisia,Venezuela,1,2,CONCACAF WCQ,0
+2017-04-12,Slovakia,Spain,0,1,AFC WCQ,0
+2017-04-14,Chile,Argentina,1,2,FIFA World Cup,0
+2017-04-14,Morocco,Iraq,1,1,CAF WCQ,0
+2017-04-15,Austria,Netherlands,1,2,Friendly,0
+2017-04-19,Cameroon,Panama,0,1,FIFA World Cup,1
+2017-04-19,Nigeria,Germany,3,2,CAF WCQ,0
+2017-04-25,Qatar,Senegal,0,1,Friendly,0
+2017-04-25,Uruguay,Japan,2,0,CONCACAF WCQ,0
+2017-04-28,Tunisia,Egypt,2,3,AFC WCQ,1
+2017-04-30,Italy,Poland,1,0,AFC WCQ,1
+2017-04-30,Portugal,Iran,1,1,UEFA Nations League,0
+2017-05-02,Costa Rica,Netherlands,0,2,FIFA World Cup,0
+2017-05-03,Qatar,Cameroon,1,1,CONCACAF WCQ,1
+2017-05-05,Poland,Senegal,1,1,UEFA Nations League,1
+2017-05-05,Czechia,Ecuador,0,1,CONMEBOL WCQ,1
+2017-05-05,Colombia,Tunisia,2,1,FIFA World Cup,0
+2017-05-09,England,Morocco,1,0,CONCACAF WCQ,0
+2017-05-11,Germany,Italy,1,1,CAF WCQ,0
+2017-05-12,France,Ghana,3,2,Friendly,1
+2017-05-13,Trinidad and Tobago,Costa Rica,1,1,AFC WCQ,1
+2017-05-15,USA,Canada,1,2,CONCACAF WCQ,0
+2017-05-15,Ecuador,Iraq,0,1,FIFA World Cup,0
+2017-05-15,Australia,Trinidad and Tobago,2,2,Friendly,1
+2017-05-22,Australia,Switzerland,2,2,UEFA Nations League,0
+2017-05-25,England,Uruguay,2,2,CONMEBOL WCQ,1
+2017-05-27,Egypt,Ivory Coast,0,0,UEFA Nations League,0
+2017-05-28,Belgium,Ecuador,3,1,Friendly,0
+2017-05-29,Denmark,USA,0,3,AFC WCQ,1
+2017-05-29,Canada,Peru,1,1,Friendly,1
+2017-05-29,France,South Korea,2,0,FIFA World Cup,1
+2017-06-03,Panama,Tunisia,1,0,Friendly,1
+2017-06-05,Egypt,Japan,2,2,AFC WCQ,0
+2017-06-06,Argentina,Canada,1,0,CONCACAF WCQ,1
+2017-06-06,Peru,Nigeria,2,2,CAF WCQ,0
+2017-06-07,Jamaica,Serbia,0,2,CAF WCQ,0
+2017-06-12,Canada,Panama,1,1,CAF WCQ,0
+2017-06-16,Jamaica,South Korea,1,2,CONCACAF WCQ,0
+2017-06-17,Germany,Poland,3,3,FIFA World Cup,0
+2017-06-21,Japan,Canada,2,0,CONCACAF WCQ,0
+2017-06-22,Netherlands,Egypt,0,2,CONCACAF WCQ,0
+2017-06-23,Portugal,South Africa,2,2,FIFA World Cup,0
+2017-06-24,Qatar,South Korea,2,2,CAF WCQ,0
+2017-06-25,Italy,Australia,3,1,FIFA World Cup,0
+2017-06-27,England,Denmark,1,0,Friendly,0
+2017-07-03,Cameroon,Denmark,1,2,CONMEBOL WCQ,0
+2017-07-03,Ghana,England,0,0,AFC WCQ,1
+2017-07-03,Poland,South Africa,3,4,UEFA Nations League,1
+2017-07-06,South Africa,Austria,2,2,UEFA Nations League,1
+2017-07-07,Australia,Brazil,1,2,AFC WCQ,0
+2017-07-09,Germany,Cameroon,3,2,Friendly,0
+2017-07-11,Czechia,Tunisia,1,2,CONCACAF WCQ,0
+2017-07-12,England,Senegal,2,4,CAF WCQ,0
+2017-07-14,Croatia,Switzerland,1,0,CAF WCQ,0
+2017-07-18,Saudi Arabia,Ivory Coast,1,1,CONCACAF WCQ,0
+2017-07-20,Portugal,Japan,3,3,FIFA World Cup,0
+2017-07-21,Germany,Egypt,2,0,Friendly,1
+2017-07-22,Colombia,Canada,1,1,CONMEBOL WCQ,0
+2017-07-25,Canada,Saudi Arabia,3,3,Friendly,0
+2017-07-26,Mexico,Venezuela,0,0,CAF WCQ,1
+2017-07-26,Algeria,Saudi Arabia,3,1,CONCACAF WCQ,1
+2017-07-26,Iran,Croatia,1,2,AFC WCQ,0
+2017-07-30,Panama,Australia,2,2,Friendly,0
+2017-07-31,Mexico,Austria,3,3,CONCACAF WCQ,1
+2017-07-31,Mexico,Japan,2,3,Friendly,0
+2017-08-03,Spain,Italy,0,1,CONMEBOL WCQ,0
+2017-08-04,Saudi Arabia,Chile,0,3,CONMEBOL WCQ,1
+2017-08-05,South Korea,Qatar,1,2,CAF WCQ,0
+2017-08-10,Iraq,Italy,1,0,CONCACAF WCQ,0
+2017-08-11,Argentina,Germany,0,1,Friendly,1
+2017-08-12,Poland,Iraq,2,0,CAF WCQ,0
+2017-08-15,Nigeria,South Korea,1,0,CAF WCQ,0
+2017-08-17,Australia,Qatar,0,1,Friendly,1
+2017-08-18,Switzerland,Algeria,2,1,AFC WCQ,0
+2017-08-20,South Korea,Denmark,0,1,AFC WCQ,0
+2017-08-20,Trinidad and Tobago,England,1,2,CONCACAF WCQ,0
+2017-08-21,USA,Denmark,0,2,CONMEBOL WCQ,1
+2017-08-22,Czechia,Panama,1,2,Friendly,0
+2017-08-28,Croatia,Jamaica,1,0,UEFA Nations League,1
+2017-08-28,Peru,England,2,2,CONCACAF WCQ,0
+2017-08-28,Ivory Coast,Venezuela,1,3,AFC WCQ,0
+2017-08-29,Venezuela,Denmark,0,2,CAF WCQ,0
+2017-08-31,Iran,Saudi Arabia,0,1,AFC WCQ,0
+2017-09-03,Cameroon,Iran,2,2,FIFA World Cup,0
+2017-09-04,Nigeria,South Africa,2,0,AFC WCQ,1
+2017-09-07,Colombia,Slovakia,4,3,CONMEBOL WCQ,1
+2017-09-08,France,Tunisia,4,0,CONMEBOL WCQ,0
+2017-09-10,Iraq,France,2,2,FIFA World Cup,1
+2017-09-11,Peru,Brazil,0,0,CONCACAF WCQ,0
+2017-09-12,Spain,Algeria,2,2,CAF WCQ,1
+2017-09-17,Poland,Qatar,2,1,FIFA World Cup,0
+2017-09-17,Slovakia,Czechia,0,3,Friendly,0
+2017-09-19,Algeria,Japan,1,3,UEFA Nations League,0
+2017-09-23,Mexico,Morocco,2,1,AFC WCQ,0
+2017-09-25,Venezuela,Denmark,1,2,UEFA Nations League,0
+2017-09-26,Saudi Arabia,Belgium,1,1,FIFA World Cup,0
+2017-09-29,Spain,Australia,2,2,CONMEBOL WCQ,1
+2017-10-03,Australia,Ivory Coast,2,0,CONCACAF WCQ,1
+2017-10-04,Ecuador,Ivory Coast,3,0,CAF WCQ,0
+2017-10-07,Japan,Netherlands,1,2,FIFA World Cup,0
+2017-10-08,Japan,Morocco,2,2,Friendly,1
+2017-10-15,Nigeria,Germany,0,1,FIFA World Cup,0
+2017-10-15,Germany,Saudi Arabia,1,1,FIFA World Cup,1
+2017-10-17,Ghana,South Korea,0,1,AFC WCQ,0
+2017-10-18,Poland,Netherlands,3,3,FIFA World Cup,1
+2017-10-21,Ghana,Portugal,2,3,CONCACAF WCQ,0
+2017-10-21,Uruguay,Tunisia,3,3,UEFA Nations League,0
+2017-10-23,Venezuela,Denmark,3,3,CONMEBOL WCQ,0
+2017-10-24,Czechia,Belgium,0,1,UEFA Nations League,0
+2017-10-24,Iran,Iraq,3,4,CONMEBOL WCQ,0
+2017-10-26,Costa Rica,Denmark,0,1,Friendly,1
+2017-10-28,Denmark,South Africa,3,3,UEFA Nations League,0
+2017-10-28,Ghana,Australia,2,2,CAF WCQ,0
+2017-10-29,England,Iran,0,2,FIFA World Cup,0
+2017-10-30,Poland,England,0,1,CONMEBOL WCQ,0
+2017-11-01,Uruguay,Mexico,2,2,Friendly,1
+2017-11-08,Canada,England,1,0,CONCACAF WCQ,0
+2017-11-12,Ghana,Serbia,0,1,CONCACAF WCQ,0
+2017-11-18,Spain,France,0,4,FIFA World Cup,1
+2017-11-19,South Africa,Costa Rica,0,0,FIFA World Cup,1
+2017-11-20,Austria,Serbia,4,3,AFC WCQ,0
+2017-11-20,Qatar,Ghana,1,0,CONMEBOL WCQ,0
+2017-11-25,Peru,South Korea,0,3,Friendly,0
+2017-11-25,Algeria,Iran,3,1,CONCACAF WCQ,0
+2017-11-26,Canada,Cameroon,1,0,CAF WCQ,0
+2017-11-29,Qatar,Colombia,1,2,CONMEBOL WCQ,0
+2017-12-01,Peru,Croatia,0,0,AFC WCQ,1
+2017-12-03,USA,Morocco,1,0,CONMEBOL WCQ,1
+2017-12-04,Netherlands,Mexico,0,0,UEFA Nations League,0
+2017-12-06,France,Peru,0,3,CONCACAF WCQ,1
+2017-12-09,Austria,Iran,1,1,Friendly,0
+2017-12-10,Spain,Iraq,2,0,CAF WCQ,1
+2017-12-12,Iraq,Venezuela,1,4,UEFA Nations League,0
+2017-12-15,Trinidad and Tobago,Egypt,2,2,CONMEBOL WCQ,1
+2017-12-15,Chile,England,1,2,Friendly,1
+2017-12-15,Canada,Japan,1,0,FIFA World Cup,1
+2017-12-16,Nigeria,Ecuador,2,1,AFC WCQ,0
+2017-12-16,England,Colombia,1,0,CONCACAF WCQ,0
+2017-12-21,South Africa,South Korea,3,3,AFC WCQ,0
+2017-12-22,Tunisia,Brazil,0,1,AFC WCQ,1
+2017-12-24,Trinidad and Tobago,Canada,2,2,CAF WCQ,0
+2017-12-25,Ghana,Cameroon,4,2,CONMEBOL WCQ,0
+2017-12-27,Czechia,Algeria,1,0,FIFA World Cup,0
+2017-12-28,Switzerland,Italy,1,1,Friendly,1
+2017-12-28,Nigeria,England,0,1,CONMEBOL WCQ,0
+2017-12-28,Cameroon,Slovakia,3,0,CONMEBOL WCQ,1
+2017-12-31,USA,England,2,0,CONMEBOL WCQ,0
+2017-12-31,Tunisia,USA,2,2,CAF WCQ,1
+2018-01-03,South Korea,Denmark,3,2,FIFA World Cup,0
+2018-01-04,Trinidad and Tobago,Japan,0,1,Friendly,0
+2018-01-08,Denmark,Egypt,1,1,Friendly,0
+2018-01-11,England,Colombia,0,0,FIFA World Cup,0
+2018-01-12,Nigeria,Algeria,0,1,FIFA World Cup,1
+2018-01-14,Ivory Coast,France,0,1,AFC WCQ,0
+2018-01-15,Venezuela,Serbia,1,1,CONCACAF WCQ,0
+2018-01-17,Panama,Germany,0,1,AFC WCQ,0
+2018-01-21,Costa Rica,Trinidad and Tobago,0,1,FIFA World Cup,0
+2018-01-23,Denmark,Egypt,3,0,CONCACAF WCQ,1
+2018-01-28,France,Chile,1,0,Friendly,0
+2018-01-30,Portugal,Spain,1,0,UEFA Nations League,0
+2018-01-30,Japan,Poland,3,2,CONMEBOL WCQ,0
+2018-01-30,Argentina,Uruguay,1,0,AFC WCQ,0
+2018-02-02,Portugal,Croatia,1,2,CAF WCQ,1
+2018-02-04,France,South Korea,1,0,Friendly,0
+2018-02-06,Germany,Jamaica,1,0,FIFA World Cup,0
+2018-02-07,Ghana,Mexico,2,1,FIFA World Cup,0
+2018-02-07,Spain,Panama,4,3,CONMEBOL WCQ,0
+2018-02-10,Chile,Australia,1,3,UEFA Nations League,1
+2018-02-11,Italy,Croatia,0,1,Friendly,0
+2018-02-17,Iraq,Mexico,2,1,CONCACAF WCQ,1
+2018-02-21,Brazil,Spain,0,1,FIFA World Cup,0
+2018-02-23,Argentina,Ivory Coast,2,2,CONMEBOL WCQ,0
+2018-02-25,Trinidad and Tobago,Germany,0,2,CONMEBOL WCQ,0
+2018-02-26,Brazil,Poland,2,2,CONCACAF WCQ,0
+2018-02-27,Morocco,Algeria,2,3,Friendly,0
+2018-03-01,Ivory Coast,Uruguay,2,2,CAF WCQ,1
+2018-03-02,Ivory Coast,Spain,1,2,CONMEBOL WCQ,0
+2018-03-10,Belgium,Brazil,0,0,CAF WCQ,0
+2018-03-14,Egypt,Qatar,0,2,Friendly,0
+2018-03-20,Ghana,Czechia,0,2,FIFA World Cup,0
+2018-03-21,Austria,Denmark,2,1,UEFA Nations League,0
+2018-03-23,Costa Rica,Trinidad and Tobago,2,1,CAF WCQ,1
+2018-03-24,Netherlands,Poland,0,2,FIFA World Cup,0
+2018-03-30,Jamaica,South Africa,0,2,CONMEBOL WCQ,0
+2018-04-01,Nigeria,Uruguay,2,3,CAF WCQ,0
+2018-04-05,Tunisia,Serbia,1,4,Friendly,0
+2018-04-08,Peru,Italy,0,1,AFC WCQ,0
+2018-04-10,Japan,England,0,2,CAF WCQ,0
+2018-04-11,Panama,Iraq,4,1,CONCACAF WCQ,0
+2018-04-13,Qatar,Germany,0,0,UEFA Nations League,0
+2018-04-14,Italy,Croatia,1,2,Friendly,0
+2018-04-15,Croatia,Iran,1,0,Friendly,0
+2018-04-16,Algeria,Germany,2,2,UEFA Nations League,0
+2018-04-17,Costa Rica,Denmark,0,1,UEFA Nations League,0
+2018-04-21,Denmark,Venezuela,2,0,UEFA Nations League,1
+2018-04-23,Nigeria,France,1,2,AFC WCQ,0
+2018-04-24,England,Egypt,2,2,FIFA World Cup,1
+2018-04-24,Austria,Peru,0,1,FIFA World Cup,0
+2018-04-28,Ecuador,Panama,0,2,CONMEBOL WCQ,1
+2018-04-28,Cameroon,South Africa,1,1,UEFA Nations League,1
+2018-04-29,Germany,Jamaica,4,2,CONMEBOL WCQ,0
+2018-04-30,Australia,Egypt,1,1,CAF WCQ,0
+2018-04-30,Tunisia,Iran,2,2,CONMEBOL WCQ,0
+2018-05-03,Peru,Japan,2,2,CONMEBOL WCQ,0
+2018-05-05,Denmark,Italy,2,1,CAF WCQ,1
+2018-05-10,Argentina,Croatia,4,3,AFC WCQ,1
+2018-05-13,Australia,Ecuador,1,1,CONMEBOL WCQ,1
+2018-05-13,Spain,Netherlands,1,1,CONCACAF WCQ,1
+2018-05-14,Czechia,France,0,1,CONMEBOL WCQ,0
+2018-05-16,Ecuador,Uruguay,0,1,UEFA Nations League,0
+2018-05-16,Denmark,Czechia,1,1,FIFA World Cup,0
+2018-05-17,Poland,France,1,3,CAF WCQ,1
+2018-05-19,Ecuador,Senegal,2,2,Friendly,0
+2018-05-21,South Korea,Croatia,0,0,CONMEBOL WCQ,0
+2018-05-21,Chile,Argentina,1,2,CAF WCQ,1
+2018-05-24,Ecuador,Serbia,2,2,FIFA World Cup,1
+2018-05-24,Brazil,Saudi Arabia,2,4,CONMEBOL WCQ,0
+2018-05-24,Belgium,Cameroon,0,3,AFC WCQ,0
+2018-05-29,Iraq,Peru,1,0,AFC WCQ,1
+2018-05-29,Canada,Germany,0,4,Friendly,1
+2018-06-01,Switzerland,Serbia,1,3,CONMEBOL WCQ,1
+2018-06-03,France,Austria,1,1,CAF WCQ,0
+2018-06-06,Mexico,Belgium,4,3,CAF WCQ,0
+2018-06-07,Slovakia,Japan,3,3,UEFA Nations League,0
+2018-06-07,Ivory Coast,Nigeria,1,1,AFC WCQ,1
+2018-06-09,Iran,USA,1,1,CAF WCQ,0
+2018-06-10,Iran,Denmark,2,2,UEFA Nations League,0
+2018-06-12,Denmark,Portugal,1,0,CONMEBOL WCQ,0
+2018-06-13,Nigeria,Colombia,2,2,CONCACAF WCQ,0
+2018-06-15,Morocco,Ghana,3,0,Friendly,1
+2018-06-15,Ecuador,Tunisia,1,2,CAF WCQ,1
+2018-06-16,Chile,Venezuela,1,0,AFC WCQ,0
+2018-06-16,Nigeria,Panama,0,0,FIFA World Cup,0
+2018-06-19,Chile,South Africa,2,2,CONMEBOL WCQ,0
+2018-06-21,Serbia,Costa Rica,0,0,UEFA Nations League,0
+2018-06-23,Slovakia,Portugal,2,2,UEFA Nations League,0
+2018-06-27,Ghana,Colombia,0,1,CAF WCQ,1
+2018-06-28,Qatar,Portugal,2,2,CONCACAF WCQ,0
+2018-06-29,Ecuador,Canada,0,1,AFC WCQ,0
+2018-07-06,Uruguay,Panama,1,1,UEFA Nations League,0
+2018-07-10,England,Italy,0,2,CAF WCQ,0
+2018-07-12,Ecuador,Ivory Coast,0,1,CONMEBOL WCQ,1
+2018-07-15,Mexico,USA,1,0,Friendly,0
+2018-07-16,Uruguay,South Africa,1,0,FIFA World Cup,0
+2018-07-18,South Korea,Australia,1,1,CONMEBOL WCQ,0
+2018-07-19,Costa Rica,Italy,1,4,CAF WCQ,0
+2018-07-20,Venezuela,Germany,1,2,UEFA Nations League,1
+2018-07-21,Denmark,Uruguay,0,1,UEFA Nations League,1
+2018-07-29,South Korea,Portugal,2,0,UEFA Nations League,1
+2018-07-29,Trinidad and Tobago,Tunisia,0,3,AFC WCQ,1
+2018-07-30,Morocco,Switzerland,1,1,FIFA World Cup,0
+2018-08-03,Colombia,Panama,0,1,AFC WCQ,0
+2018-08-08,Venezuela,Qatar,2,1,Friendly,1
+2018-08-09,Brazil,Denmark,3,3,UEFA Nations League,1
+2018-08-09,France,England,0,0,AFC WCQ,1
+2018-08-12,Portugal,Ghana,1,0,CAF WCQ,0
+2018-08-13,England,Colombia,0,1,FIFA World Cup,0
+2018-08-13,Australia,Ghana,2,0,UEFA Nations League,0
+2018-08-15,Cameroon,Germany,0,1,CONCACAF WCQ,0
+2018-08-15,Italy,Algeria,3,3,AFC WCQ,0
+2018-08-15,Brazil,Netherlands,0,0,UEFA Nations League,0
+2018-08-16,Qatar,Trinidad and Tobago,1,2,AFC WCQ,0
+2018-08-17,Algeria,Trinidad and Tobago,3,3,FIFA World Cup,0
+2018-08-20,France,Senegal,0,1,CAF WCQ,1
+2018-08-21,Slovakia,Germany,0,4,Friendly,1
+2018-08-22,Saudi Arabia,Portugal,2,2,FIFA World Cup,1
+2018-08-22,Chile,Netherlands,1,3,AFC WCQ,1
+2018-08-23,Netherlands,Uruguay,0,1,Friendly,0
+2018-08-24,Canada,Ecuador,2,1,CONCACAF WCQ,0
+2018-08-24,Canada,Venezuela,1,1,CAF WCQ,0
+2018-08-25,Chile,Ecuador,2,2,UEFA Nations League,1
+2018-08-26,Germany,Ghana,3,3,CONMEBOL WCQ,0
+2018-08-26,Peru,Mexico,0,1,FIFA World Cup,0
+2018-08-28,Croatia,Trinidad and Tobago,1,1,AFC WCQ,0
+2018-08-28,Ghana,Czechia,2,0,UEFA Nations League,0
+2018-08-28,Serbia,Iran,0,0,FIFA World Cup,1
+2018-08-29,Austria,Ecuador,0,2,Friendly,1
+2018-08-29,Nigeria,Algeria,1,1,CAF WCQ,0
+2018-08-31,Iran,Denmark,2,1,CONCACAF WCQ,1
+2018-09-04,Poland,Senegal,4,3,Friendly,0
+2018-09-05,Germany,Tunisia,1,1,FIFA World Cup,0
+2018-09-05,Austria,Italy,0,2,CAF WCQ,0
+2018-09-08,Iraq,Panama,2,2,FIFA World Cup,0
+2018-09-09,Peru,Austria,1,4,UEFA Nations League,0
+2018-09-10,Australia,Colombia,1,0,CONMEBOL WCQ,0
+2018-09-11,Germany,Panama,2,0,CAF WCQ,1
+2018-09-12,Senegal,Japan,2,1,CAF WCQ,1
+2018-09-13,Morocco,Chile,4,2,FIFA World Cup,0
+2018-09-14,England,Tunisia,0,2,CAF WCQ,1
+2018-09-15,Saudi Arabia,Iran,2,0,CAF WCQ,0
+2018-09-17,Saudi Arabia,Morocco,2,0,CONCACAF WCQ,0
+2018-09-17,Chile,Uruguay,1,2,AFC WCQ,1
+2018-09-18,Croatia,Costa Rica,2,4,FIFA World Cup,0
+2018-09-23,Senegal,Austria,2,1,CONMEBOL WCQ,1
+2018-09-27,Belgium,Slovakia,1,0,CONMEBOL WCQ,0
+2018-09-27,Nigeria,Cameroon,3,1,CAF WCQ,0
+2018-09-27,Algeria,France,0,2,FIFA World Cup,1
+2018-09-30,South Korea,Senegal,0,2,CONMEBOL WCQ,0
+2018-09-30,France,Senegal,3,1,CONMEBOL WCQ,0
+2018-10-01,South Africa,Austria,3,0,UEFA Nations League,0
+2018-10-03,Czechia,Austria,1,2,CONCACAF WCQ,0
+2018-10-06,Qatar,Morocco,0,2,UEFA Nations League,1
+2018-10-06,Mexico,Morocco,0,3,UEFA Nations League,0
+2018-10-09,Algeria,Peru,2,0,UEFA Nations League,0
+2018-10-10,Uruguay,Iran,3,2,FIFA World Cup,0
+2018-10-11,Serbia,Japan,3,3,CONMEBOL WCQ,0
+2018-10-12,Jamaica,South Korea,0,1,CAF WCQ,1
+2018-10-15,Italy,Ghana,1,0,FIFA World Cup,0
+2018-10-16,Serbia,Egypt,0,1,CAF WCQ,0
+2018-10-24,France,South Africa,1,1,Friendly,0
+2018-10-25,Morocco,Uruguay,1,2,CAF WCQ,1
+2018-10-28,Cameroon,Germany,3,4,CONCACAF WCQ,0
+2018-10-29,Australia,Colombia,4,1,FIFA World Cup,0
+2018-10-30,Trinidad and Tobago,Czechia,0,1,AFC WCQ,0
+2018-11-05,Tunisia,Qatar,0,3,Friendly,0
+2018-11-06,Tunisia,Saudi Arabia,0,1,Friendly,0
+2018-11-09,Qatar,Iraq,1,1,CAF WCQ,1
+2018-11-10,Argentina,Brazil,2,1,CONCACAF WCQ,1
+2018-11-13,Mexico,Trinidad and Tobago,2,0,Friendly,0
+2018-11-15,Austria,Egypt,2,0,CAF WCQ,0
+2018-11-16,Portugal,England,0,2,CONCACAF WCQ,0
+2018-11-17,Austria,Slovakia,1,2,CAF WCQ,0
+2018-11-24,Portugal,Croatia,3,4,CONCACAF WCQ,1
+2018-11-25,Saudi Arabia,Italy,1,0,CONCACAF WCQ,1
+2018-12-01,Serbia,Mexico,0,2,Friendly,0
+2018-12-01,Colombia,South Africa,0,1,CONCACAF WCQ,0
+2018-12-02,Chile,Colombia,1,1,CONCACAF WCQ,0
+2018-12-03,Portugal,Belgium,1,0,Friendly,0
+2018-12-04,Saudi Arabia,Switzerland,0,1,CONMEBOL WCQ,1
+2018-12-07,Algeria,Jamaica,0,1,AFC WCQ,0
+2018-12-08,Egypt,Portugal,0,2,UEFA Nations League,0
+2018-12-08,Serbia,Germany,0,1,FIFA World Cup,0
+2018-12-09,Denmark,Italy,0,1,CONMEBOL WCQ,1
+2018-12-10,Japan,USA,1,1,CONMEBOL WCQ,0
+2018-12-18,Iran,Ghana,2,4,CAF WCQ,0
+2018-12-27,Portugal,Spain,0,2,Friendly,1
+2019-01-01,Algeria,Morocco,0,1,CONCACAF WCQ,0
+2019-01-04,Algeria,Egypt,2,0,AFC WCQ,0
+2019-01-06,Canada,Australia,1,0,CONMEBOL WCQ,1
+2019-01-10,Jamaica,USA,1,1,FIFA World Cup,1
+2019-01-17,Germany,Colombia,0,2,UEFA Nations League,0
+2019-01-20,Senegal,England,2,2,FIFA World Cup,1
+2019-01-22,Poland,South Korea,0,1,CONCACAF WCQ,0
+2019-01-22,Iraq,Qatar,2,4,CONCACAF WCQ,1
+2019-01-30,England,Japan,2,1,Friendly,1
+2019-02-02,Nigeria,Austria,1,1,AFC WCQ,0
+2019-02-03,Netherlands,Austria,2,2,FIFA World Cup,1
+2019-02-09,Italy,Australia,2,1,CAF WCQ,0
+2019-02-09,Serbia,Argentina,1,2,CONCACAF WCQ,1
+2019-02-10,Uruguay,Jamaica,1,0,CONCACAF WCQ,0
+2019-02-12,Italy,Croatia,1,2,CONMEBOL WCQ,0
+2019-02-14,Serbia,Czechia,1,0,FIFA World Cup,0
+2019-02-18,Denmark,Colombia,1,1,UEFA Nations League,0
+2019-02-18,Nigeria,Saudi Arabia,2,2,UEFA Nations League,0
+2019-02-19,Belgium,Senegal,4,1,FIFA World Cup,1
+2019-02-21,Germany,France,0,1,CONMEBOL WCQ,1
+2019-02-21,USA,Jamaica,2,2,CAF WCQ,1
+2019-03-01,Costa Rica,Ivory Coast,1,2,CONMEBOL WCQ,0
+2019-03-02,Saudi Arabia,Germany,1,1,Friendly,0
+2019-03-03,Ivory Coast,Costa Rica,2,2,CONCACAF WCQ,1
+2019-03-07,Slovakia,Czechia,0,1,Friendly,0
+2019-03-10,Egypt,Ivory Coast,0,2,CAF WCQ,0
+2019-03-14,Saudi Arabia,Morocco,1,1,CONMEBOL WCQ,0
+2019-03-15,Panama,Peru,0,1,FIFA World Cup,0
+2019-03-16,Serbia,USA,0,2,CAF WCQ,0
+2019-03-16,USA,Mexico,1,3,UEFA Nations League,1
+2019-03-21,Uruguay,Algeria,2,0,Friendly,1
+2019-03-22,Australia,Morocco,1,1,CAF WCQ,0
+2019-03-23,Costa Rica,Algeria,2,1,UEFA Nations League,0
+2019-03-26,Ghana,Senegal,0,1,CONCACAF WCQ,0
+2019-03-26,Chile,Ghana,2,0,CAF WCQ,0
+2019-03-27,Slovakia,Japan,0,1,CONMEBOL WCQ,0
+2019-03-27,Canada,Italy,0,1,CONCACAF WCQ,0
+2019-03-27,Czechia,Chile,0,2,CAF WCQ,0
+2019-04-02,France,Brazil,3,0,Friendly,1
+2019-04-03,USA,Argentina,1,1,CONCACAF WCQ,0
+2019-04-08,Iran,Panama,2,2,CONMEBOL WCQ,0
+2019-04-12,Brazil,Peru,0,1,UEFA Nations League,1
+2019-04-13,Brazil,Poland,4,1,AFC WCQ,1
+2019-04-16,Slovakia,Morocco,3,3,CONMEBOL WCQ,0
+2019-04-20,South Africa,Portugal,0,1,CONMEBOL WCQ,0
+2019-04-30,Panama,Netherlands,0,3,UEFA Nations League,0
+2019-05-01,Slovakia,Qatar,4,0,CAF WCQ,0
+2019-05-03,Morocco,Croatia,0,0,UEFA Nations League,0
+2019-05-08,Switzerland,Czechia,2,1,CAF WCQ,0
+2019-05-08,Canada,Nigeria,2,0,CONMEBOL WCQ,0
+2019-05-09,France,England,0,2,CONMEBOL WCQ,1
+2019-05-11,Venezuela,Qatar,0,1,FIFA World Cup,1
+2019-05-12,South Africa,Canada,4,2,CONMEBOL WCQ,1
+2019-05-17,Saudi Arabia,Italy,0,2,CAF WCQ,0
+2019-05-18,Portugal,South Africa,1,3,UEFA Nations League,0
+2019-05-18,Ecuador,Netherlands,2,0,Friendly,1
+2019-05-19,Slovakia,Iraq,2,1,CAF WCQ,1
+2019-05-21,Netherlands,Mexico,3,0,CONMEBOL WCQ,1
+2019-05-23,Croatia,Ecuador,1,1,AFC WCQ,0
+2019-05-24,Tunisia,Colombia,0,0,CAF WCQ,0
+2019-05-27,Canada,Croatia,0,3,CONMEBOL WCQ,0
+2019-05-31,Ecuador,Costa Rica,1,1,AFC WCQ,0
+2019-05-31,Netherlands,Italy,2,2,UEFA Nations League,0
+2019-06-01,Cameroon,Uruguay,0,2,AFC WCQ,0
+2019-06-04,France,Switzerland,2,1,FIFA World Cup,1
+2019-06-06,Czechia,Algeria,3,3,CONMEBOL WCQ,0
+2019-06-11,Saudi Arabia,England,1,1,AFC WCQ,0
+2019-06-12,Venezuela,Switzerland,0,2,CAF WCQ,1
+2019-06-13,Nigeria,Saudi Arabia,1,2,CONMEBOL WCQ,1
+2019-06-17,Serbia,Jamaica,2,0,CONCACAF WCQ,0
+2019-06-20,Iraq,Venezuela,1,0,UEFA Nations League,0
+2019-06-23,Panama,Uruguay,0,2,CONMEBOL WCQ,1
+2019-06-24,Slovakia,Senegal,2,2,CAF WCQ,1
+2019-06-28,Qatar,Brazil,1,1,CONMEBOL WCQ,0
+2019-06-29,Egypt,Belgium,1,2,AFC WCQ,1
+2019-06-30,Slovakia,South Africa,0,2,FIFA World Cup,0
+2019-06-30,England,Morocco,1,1,UEFA Nations League,0
+2019-07-02,Italy,Tunisia,3,2,UEFA Nations League,0
+2019-07-04,Trinidad and Tobago,Uruguay,1,2,CONMEBOL WCQ,0
+2019-07-07,Czechia,Qatar,0,1,Friendly,0
+2019-07-13,Panama,Peru,1,0,FIFA World Cup,1
+2019-07-13,Senegal,Czechia,1,2,CAF WCQ,1
+2019-07-13,Argentina,Algeria,1,3,CONCACAF WCQ,0
+2019-07-14,Brazil,Austria,1,1,CAF WCQ,1
+2019-07-15,Cameroon,Argentina,1,2,CONMEBOL WCQ,0
+2019-07-17,Denmark,South Africa,0,0,CAF WCQ,0
+2019-07-18,Iran,South Korea,2,2,UEFA Nations League,0
+2019-07-20,Serbia,Cameroon,1,1,CONCACAF WCQ,0
+2019-07-22,Algeria,Trinidad and Tobago,0,1,FIFA World Cup,0
+2019-07-24,Switzerland,Colombia,2,2,FIFA World Cup,1
+2019-07-29,Venezuela,Uruguay,3,3,CAF WCQ,0
+2019-07-31,Serbia,Egypt,1,2,CAF WCQ,0
+2019-07-31,Belgium,Ecuador,0,1,Friendly,0
+2019-08-02,Algeria,Peru,0,3,AFC WCQ,0
+2019-08-03,Portugal,Nigeria,2,0,Friendly,0
+2019-08-08,Saudi Arabia,Uruguay,2,0,CONCACAF WCQ,0
+2019-08-09,Switzerland,Brazil,1,1,Friendly,1
+2019-08-10,Australia,Morocco,2,2,CAF WCQ,1
+2019-08-11,Switzerland,South Korea,1,2,AFC WCQ,0
+2019-08-12,Senegal,Croatia,0,1,CONMEBOL WCQ,0
+2019-08-12,Germany,Switzerland,2,1,FIFA World Cup,0
+2019-08-18,Germany,Slovakia,1,1,CAF WCQ,0
+2019-08-18,Senegal,Nigeria,1,3,CONMEBOL WCQ,1
+2019-08-23,Poland,Belgium,3,4,AFC WCQ,1
+2019-08-27,Argentina,Germany,2,2,CONMEBOL WCQ,0
+2019-08-27,Senegal,Brazil,0,1,UEFA Nations League,0
+2019-08-29,Peru,Tunisia,1,1,Friendly,0
+2019-08-31,Czechia,Iran,2,2,FIFA World Cup,0
+2019-08-31,Algeria,Saudi Arabia,1,1,AFC WCQ,0
+2019-09-05,Italy,South Korea,2,1,FIFA World Cup,0
+2019-09-05,Germany,Costa Rica,2,2,Friendly,1
+2019-09-08,Ecuador,Iran,1,0,UEFA Nations League,1
+2019-09-09,Saudi Arabia,France,3,4,FIFA World Cup,1
+2019-09-11,Croatia,Iraq,4,1,CONMEBOL WCQ,0
+2019-09-11,USA,Senegal,2,2,UEFA Nations League,1
+2019-09-12,Portugal,Costa Rica,1,0,CAF WCQ,1
+2019-09-19,England,Chile,2,1,Friendly,1
+2019-09-20,Switzerland,Costa Rica,1,0,CAF WCQ,0
+2019-09-21,Slovakia,Italy,1,4,CAF WCQ,0
+2019-09-22,Trinidad and Tobago,England,0,2,CONMEBOL WCQ,0
+2019-09-24,Colombia,Australia,1,0,FIFA World Cup,1
+2019-09-25,Italy,Trinidad and Tobago,4,0,AFC WCQ,0
+2019-09-25,Canada,Czechia,0,1,CONMEBOL WCQ,0
+2019-09-27,Ivory Coast,Colombia,2,1,CAF WCQ,0
+2019-10-01,Poland,USA,1,3,FIFA World Cup,0
+2019-10-03,Iraq,Ivory Coast,1,1,CONMEBOL WCQ,0
+2019-10-04,Ivory Coast,Mexico,1,2,AFC WCQ,0
+2019-10-05,Trinidad and Tobago,Venezuela,0,1,FIFA World Cup,0
+2019-10-05,Germany,Morocco,3,0,Friendly,0
+2019-10-06,Serbia,Slovakia,0,1,CAF WCQ,0
+2019-10-09,Morocco,France,1,1,FIFA World Cup,0
+2019-10-10,England,Croatia,1,1,UEFA Nations League,1
+2019-10-10,Iran,Morocco,0,2,AFC WCQ,1
+2019-10-11,Serbia,Germany,0,1,FIFA World Cup,1
+2019-10-15,Uruguay,Mexico,2,3,CAF WCQ,0
+2019-10-16,Austria,Panama,2,1,CONMEBOL WCQ,0
+2019-10-17,Portugal,Saudi Arabia,2,0,CAF WCQ,1
+2019-10-20,Colombia,Morocco,2,4,AFC WCQ,1
+2019-10-21,Canada,Cameroon,3,0,AFC WCQ,0
+2019-10-22,Argentina,Nigeria,1,2,UEFA Nations League,1
+2019-10-23,Poland,Serbia,1,0,UEFA Nations League,1
+2019-10-24,Serbia,South Africa,0,4,FIFA World Cup,0
+2019-10-24,Trinidad and Tobago,Switzerland,2,0,CONCACAF WCQ,0
+2019-10-25,Trinidad and Tobago,Austria,1,1,AFC WCQ,0
+2019-10-25,Australia,Brazil,1,2,CONCACAF WCQ,0
+2019-10-26,Ivory Coast,Uruguay,2,2,CONMEBOL WCQ,1
+2019-10-27,Qatar,Trinidad and Tobago,2,1,AFC WCQ,0
+2019-10-28,South Africa,Cameroon,2,2,CONCACAF WCQ,1
+2019-11-01,Switzerland,Netherlands,0,0,CONMEBOL WCQ,0
+2019-11-02,Switzerland,England,2,1,FIFA World Cup,0
+2019-11-05,Germany,Chile,3,0,Friendly,1
+2019-11-06,Tunisia,Trinidad and Tobago,2,4,Friendly,0
+2019-11-11,Netherlands,Saudi Arabia,2,0,Friendly,1
+2019-11-11,Serbia,Qatar,0,2,CONCACAF WCQ,0
+2019-11-16,Ecuador,Japan,2,3,Friendly,0
+2019-11-18,Ivory Coast,Belgium,1,1,CONCACAF WCQ,1
+2019-11-22,Peru,Panama,1,2,CONCACAF WCQ,0
+2019-11-26,Poland,Austria,2,2,Friendly,1
+2019-11-27,Slovakia,Spain,0,3,UEFA Nations League,0
+2019-12-02,Ivory Coast,Algeria,1,3,CONCACAF WCQ,0
+2019-12-06,Ecuador,Costa Rica,0,2,AFC WCQ,1
+2019-12-06,Trinidad and Tobago,Costa Rica,0,0,CONMEBOL WCQ,0
+2019-12-06,Tunisia,Serbia,2,3,AFC WCQ,0
+2019-12-06,Slovakia,Jamaica,1,2,AFC WCQ,0
+2019-12-07,Poland,Senegal,1,1,AFC WCQ,1
+2019-12-07,South Africa,Czechia,0,0,FIFA World Cup,0
+2019-12-09,Qatar,Cameroon,3,3,CONCACAF WCQ,0
+2019-12-09,Ivory Coast,France,0,2,CONMEBOL WCQ,0
+2019-12-10,Croatia,Spain,4,0,FIFA World Cup,0
+2019-12-16,Ecuador,Argentina,0,0,CONMEBOL WCQ,0
+2019-12-17,Cameroon,South Korea,0,1,CAF WCQ,0
+2019-12-19,Portugal,Peru,1,1,Friendly,0
+2019-12-19,Italy,USA,0,1,CAF WCQ,0
+2019-12-19,Morocco,South Africa,2,2,CONCACAF WCQ,0
+2019-12-24,Nigeria,Venezuela,0,1,CAF WCQ,1
+2019-12-26,Poland,Austria,3,0,CAF WCQ,0
+2019-12-27,Iraq,Canada,0,1,Friendly,0
+2019-12-29,Italy,Qatar,3,4,Friendly,0
+2020-01-01,Morocco,Australia,2,1,UEFA Nations League,0
+2020-01-03,Portugal,Ivory Coast,3,3,Friendly,0
+2020-01-03,Senegal,Slovakia,1,0,CONMEBOL WCQ,1
+2020-01-08,Canada,Saudi Arabia,1,0,Friendly,0
+2020-01-09,South Africa,South Korea,1,1,FIFA World Cup,0
+2020-01-11,Costa Rica,South Korea,1,2,UEFA Nations League,1
+2020-01-11,Chile,Canada,1,2,Friendly,1
+2020-01-14,Mexico,Belgium,2,3,CONMEBOL WCQ,1
+2020-01-15,Qatar,Chile,3,2,Friendly,0
+2020-01-16,Venezuela,Argentina,1,2,CONMEBOL WCQ,0
+2020-01-22,South Korea,Australia,2,1,CONMEBOL WCQ,1
+2020-01-22,Argentina,Iraq,2,0,FIFA World Cup,1
+2020-01-25,Mexico,Poland,4,0,CONMEBOL WCQ,0
+2020-01-26,Poland,Slovakia,4,3,CONCACAF WCQ,0
+2020-01-26,Slovakia,South Korea,2,2,UEFA Nations League,0
+2020-01-26,Ecuador,Algeria,0,1,UEFA Nations League,0
+2020-01-30,Tunisia,Spain,0,1,UEFA Nations League,1
+2020-01-30,Morocco,Cameroon,1,2,CONMEBOL WCQ,0
+2020-01-30,Netherlands,Trinidad and Tobago,4,3,CAF WCQ,1
+2020-02-01,Ivory Coast,Peru,0,1,CONCACAF WCQ,1
+2020-02-02,Slovakia,Morocco,0,3,CONCACAF WCQ,0
+2020-02-03,Tunisia,Belgium,1,2,CONMEBOL WCQ,0
+2020-02-08,Ghana,Portugal,1,2,FIFA World Cup,1
+2020-02-09,Argentina,Nigeria,3,3,Friendly,1
+2020-02-10,Canada,Egypt,2,2,CAF WCQ,1
+2020-02-12,Croatia,Ivory Coast,2,2,FIFA World Cup,0
+2020-02-13,Italy,Canada,2,1,Friendly,0
+2020-02-19,England,Morocco,1,2,Friendly,1
+2020-02-21,Nigeria,Chile,0,2,CAF WCQ,0
+2020-02-22,Argentina,Chile,1,0,CONCACAF WCQ,0
+2020-02-25,Germany,South Korea,0,3,CAF WCQ,1
+2020-02-25,Spain,Denmark,0,2,CAF WCQ,1
+2020-03-01,Morocco,France,2,2,Friendly,1
+2020-03-05,Iran,Poland,2,2,FIFA World Cup,1
+2020-03-05,Japan,Uruguay,0,2,AFC WCQ,0
+2020-03-07,Poland,Brazil,1,1,FIFA World Cup,0
+2020-03-10,Ivory Coast,Saudi Arabia,1,3,FIFA World Cup,1
+2020-03-14,Mexico,Portugal,2,2,FIFA World Cup,0
+2020-03-16,Ecuador,Denmark,2,3,CAF WCQ,1
+2020-03-16,Ivory Coast,Czechia,0,0,CONCACAF WCQ,0
+2020-03-21,Panama,England,1,3,Friendly,0
+2020-03-27,Poland,Algeria,1,3,AFC WCQ,0
+2020-03-29,Peru,Argentina,0,2,UEFA Nations League,0
+2020-03-31,Serbia,Denmark,0,3,Friendly,0
+2020-03-31,Saudi Arabia,Peru,2,2,UEFA Nations League,1
+2020-04-02,Switzerland,USA,0,1,CONCACAF WCQ,1
+2020-04-05,Mexico,Senegal,1,0,FIFA World Cup,0
+2020-04-07,Netherlands,Spain,3,0,UEFA Nations League,0
+2020-04-07,Australia,Netherlands,1,4,UEFA Nations League,0
+2020-04-08,Peru,Austria,2,3,UEFA Nations League,0
+2020-04-08,Qatar,Saudi Arabia,1,2,Friendly,0
+2020-04-09,Portugal,Iran,2,1,CONCACAF WCQ,1
+2020-04-11,France,Morocco,3,0,AFC WCQ,1
+2020-04-12,Egypt,Iran,2,0,FIFA World Cup,1
+2020-04-13,Chile,Trinidad and Tobago,0,1,FIFA World Cup,0
+2020-04-16,Denmark,Australia,2,1,FIFA World Cup,0
+2020-04-19,England,Portugal,1,0,FIFA World Cup,0
+2020-04-22,Nigeria,Japan,3,2,UEFA Nations League,0
+2020-04-23,Mexico,USA,1,0,CONCACAF WCQ,0
+2020-04-29,South Africa,Serbia,0,1,AFC WCQ,1
+2020-05-01,Belgium,Tunisia,3,2,FIFA World Cup,1
+2020-05-03,Saudi Arabia,Tunisia,0,1,FIFA World Cup,1
+2020-05-05,Nigeria,Tunisia,3,1,FIFA World Cup,0
+2020-05-05,USA,Nigeria,0,2,CONCACAF WCQ,0
+2020-05-07,Brazil,Argentina,0,0,CONCACAF WCQ,0
+2020-05-08,Portugal,USA,1,2,Friendly,0
+2020-05-10,Venezuela,Netherlands,1,1,CONMEBOL WCQ,0
+2020-05-13,Iraq,Venezuela,0,1,CONMEBOL WCQ,0
+2020-05-18,Italy,England,0,1,Friendly,0
+2020-05-19,Canada,Costa Rica,1,1,UEFA Nations League,0
+2020-05-21,Saudi Arabia,Germany,1,0,UEFA Nations League,0
+2020-05-22,Saudi Arabia,Colombia,2,3,CAF WCQ,1
+2020-05-24,Brazil,Morocco,0,2,AFC WCQ,0
+2020-05-26,Egypt,Italy,2,2,UEFA Nations League,0
+2020-05-27,Morocco,Nigeria,2,1,AFC WCQ,1
+2020-05-29,France,Uruguay,3,2,Friendly,0
+2020-06-03,Peru,England,0,1,AFC WCQ,0
+2020-06-03,Germany,Brazil,0,1,CONMEBOL WCQ,0
+2020-06-07,France,South Korea,0,1,UEFA Nations League,1
+2020-06-14,Uruguay,Costa Rica,2,0,CONMEBOL WCQ,0
+2020-06-14,Australia,Ghana,2,0,AFC WCQ,0
+2020-06-19,South Africa,Iran,0,0,CAF WCQ,0
+2020-06-19,South Korea,Algeria,2,2,FIFA World Cup,0
+2020-06-20,Denmark,USA,2,2,AFC WCQ,0
+2020-06-21,Italy,Japan,2,2,UEFA Nations League,0
+2020-06-23,Poland,Jamaica,1,0,UEFA Nations League,0
+2020-06-24,Poland,Algeria,1,0,FIFA World Cup,0
+2020-07-04,South Korea,Panama,0,2,Friendly,1
+2020-07-05,Venezuela,Panama,1,1,FIFA World Cup,0
+2020-07-07,Portugal,Algeria,1,0,CONCACAF WCQ,1
+2020-07-09,Uruguay,France,2,2,UEFA Nations League,1
+2020-07-11,Uruguay,Saudi Arabia,2,0,UEFA Nations League,0
+2020-07-12,Nigeria,Poland,3,3,UEFA Nations League,0
+2020-07-13,Belgium,Spain,2,2,CAF WCQ,0
+2020-07-13,Iraq,Tunisia,0,4,CAF WCQ,0
+2020-07-15,Trinidad and Tobago,Nigeria,0,1,AFC WCQ,0
+2020-07-16,USA,Iraq,1,4,CAF WCQ,0
+2020-07-25,Portugal,Ghana,2,1,Friendly,0
+2020-07-29,Costa Rica,Trinidad and Tobago,0,1,FIFA World Cup,0
+2020-08-04,Peru,Jamaica,1,1,AFC WCQ,1
+2020-08-07,Slovakia,Saudi Arabia,0,0,FIFA World Cup,0
+2020-08-10,Jamaica,Croatia,2,1,CONMEBOL WCQ,0
+2020-08-10,Australia,Nigeria,0,1,UEFA Nations League,1
+2020-08-10,Argentina,Iraq,1,1,CONMEBOL WCQ,0
+2020-08-15,Chile,Ivory Coast,0,3,CONCACAF WCQ,0
+2020-08-15,Saudi Arabia,Australia,0,4,CONCACAF WCQ,0
+2020-08-16,Austria,Japan,3,0,UEFA Nations League,1
+2020-08-16,England,Peru,3,0,FIFA World Cup,0
+2020-08-16,Colombia,Iraq,1,1,CONCACAF WCQ,0
+2020-08-16,France,Slovakia,1,2,UEFA Nations League,0
+2020-08-18,Egypt,Argentina,2,2,CONCACAF WCQ,1
+2020-08-18,Iraq,Spain,1,1,FIFA World Cup,0
+2020-08-20,Czechia,Tunisia,0,2,CONCACAF WCQ,0
+2020-08-21,Netherlands,Nigeria,1,1,FIFA World Cup,0
+2020-08-22,Belgium,South Africa,4,0,CAF WCQ,0
+2020-08-22,Ecuador,Serbia,2,0,CAF WCQ,0
+2020-08-28,Croatia,France,3,1,UEFA Nations League,0
+2020-08-28,Qatar,Ivory Coast,1,1,CAF WCQ,0
+2020-08-29,Netherlands,Egypt,3,1,Friendly,1
+2020-09-02,Chile,South Korea,2,4,Friendly,0
+2020-09-05,South Korea,Morocco,0,2,CAF WCQ,1
+2020-09-05,South Korea,Venezuela,1,3,AFC WCQ,0
+2020-09-05,Morocco,Tunisia,1,1,UEFA Nations League,1
+2020-09-06,Slovakia,Spain,1,2,AFC WCQ,0
+2020-09-06,Nigeria,Croatia,2,2,FIFA World Cup,1
+2020-09-07,Trinidad and Tobago,South Africa,3,2,CONCACAF WCQ,0
+2020-09-10,France,Ghana,4,0,CONCACAF WCQ,0
+2020-09-10,Nigeria,Qatar,2,2,Friendly,0
+2020-09-13,Ghana,Egypt,1,0,Friendly,1
+2020-09-16,Iraq,Slovakia,2,2,CONMEBOL WCQ,1
+2020-09-18,Serbia,Netherlands,2,2,FIFA World Cup,0
+2020-09-18,Belgium,Spain,0,1,CONCACAF WCQ,1
+2020-09-18,France,South Africa,1,1,CAF WCQ,0
+2020-09-18,Cameroon,Venezuela,0,3,CONCACAF WCQ,0
+2020-09-19,Iraq,Denmark,1,1,AFC WCQ,0
+2020-09-22,Qatar,Peru,3,3,Friendly,0
+2020-09-23,Austria,Nigeria,2,2,CONMEBOL WCQ,0
+2020-09-23,Portugal,Panama,4,1,CONMEBOL WCQ,1
+2020-09-28,Senegal,Japan,2,0,FIFA World Cup,0
+2020-09-28,Serbia,Croatia,0,1,CAF WCQ,0
+2020-09-28,Jamaica,Germany,0,2,UEFA Nations League,1
+2020-09-29,Peru,Iraq,1,0,CAF WCQ,1
+2020-09-29,Cameroon,Serbia,0,1,UEFA Nations League,0
+2020-10-01,Egypt,Mexico,2,1,CONCACAF WCQ,1
+2020-10-01,Serbia,Netherlands,1,2,CONMEBOL WCQ,0
+2020-10-03,Denmark,Chile,2,2,FIFA World Cup,0
+2020-10-06,Algeria,Croatia,2,2,UEFA Nations League,0
+2020-10-09,Switzerland,Poland,0,1,CAF WCQ,0
+2020-10-10,Morocco,Croatia,0,2,FIFA World Cup,0
+2020-10-11,Australia,Ghana,1,2,CAF WCQ,0
+2020-10-13,Argentina,Costa Rica,2,0,UEFA Nations League,0
+2020-10-14,Netherlands,Belgium,1,4,CONMEBOL WCQ,0
+2020-10-15,South Korea,Qatar,4,2,CONMEBOL WCQ,0
+2020-10-16,Iran,Chile,0,1,Friendly,1
+2020-10-19,Portugal,Ghana,3,1,CONMEBOL WCQ,1
+2020-10-20,Cameroon,Jamaica,0,2,AFC WCQ,1
+2020-10-20,Ghana,Croatia,2,1,CAF WCQ,0
+2020-11-03,Japan,Czechia,4,1,CONMEBOL WCQ,1
+2020-11-06,Spain,Algeria,0,0,CAF WCQ,1
+2020-11-08,Japan,South Korea,0,0,CAF WCQ,0
+2020-11-10,USA,Slovakia,2,2,AFC WCQ,0
+2020-11-10,Denmark,Ivory Coast,1,0,CONCACAF WCQ,0
+2020-11-10,Jamaica,Slovakia,0,1,AFC WCQ,1
+2020-11-12,Jamaica,Ghana,4,3,Friendly,0
+2020-11-12,Nigeria,South Africa,2,3,CONCACAF WCQ,0
+2020-11-16,Belgium,USA,1,1,Friendly,0
+2020-11-22,Uruguay,Peru,1,4,CONMEBOL WCQ,0
+2020-11-22,Switzerland,Venezuela,2,1,CAF WCQ,0
+2020-11-22,Egypt,Venezuela,1,1,AFC WCQ,0
+2020-11-22,Portugal,Poland,0,3,FIFA World Cup,0
+2020-11-24,Senegal,Poland,2,0,UEFA Nations League,0
+2020-11-27,Austria,Ivory Coast,1,0,UEFA Nations League,1
+2020-11-27,Mexico,Jamaica,3,2,Friendly,0
+2020-12-01,Slovakia,Cameroon,1,2,CONCACAF WCQ,0
+2020-12-02,Portugal,Peru,2,1,CONCACAF WCQ,0
+2020-12-03,South Korea,Senegal,2,1,CONCACAF WCQ,0
+2020-12-07,Croatia,Colombia,0,2,UEFA Nations League,1
+2020-12-08,Portugal,Colombia,1,2,Friendly,0
+2020-12-18,USA,Colombia,0,1,CONMEBOL WCQ,0
+2020-12-20,Morocco,Brazil,2,2,Friendly,0
+2020-12-21,Ghana,Croatia,1,2,AFC WCQ,0
+2020-12-24,Czechia,Brazil,0,1,AFC WCQ,0
+2020-12-24,Peru,Denmark,0,2,AFC WCQ,0
+2020-12-25,Italy,Serbia,2,2,UEFA Nations League,1
+2020-12-30,Egypt,Trinidad and Tobago,2,2,AFC WCQ,1
+2020-12-31,Uruguay,Chile,2,2,AFC WCQ,0
+2021-01-01,Czechia,Algeria,0,2,CAF WCQ,1
+2021-01-01,Germany,Venezuela,1,1,CAF WCQ,0
+2021-01-01,Uruguay,Venezuela,2,0,Friendly,0
+2021-01-02,Nigeria,Germany,0,1,UEFA Nations League,0
+2021-01-04,Italy,Iran,2,4,FIFA World Cup,0
+2021-01-05,Serbia,Tunisia,2,1,UEFA Nations League,0
+2021-01-10,Switzerland,Italy,2,2,CAF WCQ,0
+2021-01-10,Mexico,Slovakia,1,0,FIFA World Cup,0
+2021-01-13,Colombia,Algeria,1,1,AFC WCQ,1
+2021-01-13,Qatar,Tunisia,1,1,AFC WCQ,1
+2021-01-19,Spain,Costa Rica,2,1,AFC WCQ,0
+2021-01-20,Poland,Iraq,1,4,CONMEBOL WCQ,0
+2021-01-21,Panama,South Korea,2,2,CAF WCQ,1
+2021-01-29,Nigeria,Saudi Arabia,3,2,CAF WCQ,1
+2021-01-29,Mexico,France,0,2,CONMEBOL WCQ,0
+2021-01-30,Netherlands,Croatia,1,1,CONCACAF WCQ,1
+2021-01-30,Ghana,Senegal,0,0,FIFA World Cup,0
+2021-01-31,Poland,Slovakia,1,1,Friendly,0
+2021-01-31,South Korea,Morocco,1,2,Friendly,1
+2021-02-03,Croatia,Egypt,2,1,CONCACAF WCQ,1
+2021-02-04,South Korea,Cameroon,0,2,UEFA Nations League,0
+2021-02-08,Saudi Arabia,England,1,2,UEFA Nations League,0
+2021-02-09,Nigeria,Slovakia,1,0,AFC WCQ,0
+2021-02-12,Venezuela,Iraq,1,2,CAF WCQ,0
+2021-02-16,Japan,Colombia,2,2,UEFA Nations League,0
+2021-02-16,Czechia,Chile,0,1,Friendly,0
+2021-02-18,Iran,Denmark,1,3,UEFA Nations League,1
+2021-02-18,Egypt,Venezuela,1,1,UEFA Nations League,0
+2021-02-20,Egypt,France,0,2,CONCACAF WCQ,0
+2021-02-25,Australia,Saudi Arabia,1,3,Friendly,0
+2021-02-28,Brazil,Panama,2,2,CONMEBOL WCQ,0
+2021-03-01,Australia,Brazil,1,2,UEFA Nations League,0
+2021-03-04,France,Spain,1,2,Friendly,0
+2021-03-05,Australia,Spain,0,0,UEFA Nations League,0
+2021-03-09,Australia,Colombia,2,2,UEFA Nations League,0
+2021-03-09,England,Portugal,0,2,CONCACAF WCQ,0
+2021-03-09,Portugal,Switzerland,0,1,CONCACAF WCQ,0
+2021-03-12,Slovakia,Colombia,0,1,CAF WCQ,0
+2021-03-12,Venezuela,Czechia,1,2,CONCACAF WCQ,1
+2021-03-14,South Africa,Switzerland,2,2,CAF WCQ,0
+2021-03-16,Colombia,Peru,2,2,CONCACAF WCQ,0
+2021-03-16,Senegal,Cameroon,3,3,CONCACAF WCQ,1
+2021-03-19,Croatia,Uruguay,0,4,FIFA World Cup,0
+2021-03-20,USA,France,2,2,CONCACAF WCQ,1
+2021-03-23,Japan,Portugal,1,2,CAF WCQ,1
+2021-03-25,Costa Rica,Italy,1,4,CONMEBOL WCQ,0
+2021-03-26,Nigeria,Jamaica,1,1,Friendly,0
+2021-03-26,Iran,South Korea,1,1,Friendly,0
+2021-04-03,Italy,Poland,2,2,Friendly,0
+2021-04-03,Belgium,Italy,0,1,CAF WCQ,1
+2021-04-04,Ivory Coast,Cameroon,2,2,CONCACAF WCQ,0
+2021-04-10,Mexico,Jamaica,1,1,FIFA World Cup,0
+2021-04-10,Nigeria,France,0,4,AFC WCQ,0
+2021-04-16,England,Ecuador,3,1,UEFA Nations League,0
+2021-04-16,Tunisia,Costa Rica,0,3,Friendly,0
+2021-04-16,Senegal,Qatar,1,0,CONMEBOL WCQ,1
+2021-04-19,Serbia,Ivory Coast,0,1,CONCACAF WCQ,1
+2021-04-26,Austria,Italy,3,1,AFC WCQ,1
+2021-04-26,Argentina,Ghana,2,0,CONMEBOL WCQ,1
+2021-04-29,Italy,Ivory Coast,0,4,CONMEBOL WCQ,1
+2021-05-03,France,Iraq,1,0,FIFA World Cup,1
+2021-05-04,Italy,Netherlands,0,0,UEFA Nations League,0
+2021-05-06,Uruguay,Belgium,0,1,CAF WCQ,0
+2021-05-07,Brazil,Tunisia,1,0,CONCACAF WCQ,1
+2021-05-11,Morocco,Ghana,1,1,UEFA Nations League,0
+2021-05-16,Ivory Coast,Cameroon,0,4,CONMEBOL WCQ,1
+2021-05-26,Iran,Ghana,2,0,Friendly,0
+2021-05-27,Belgium,Uruguay,2,1,Friendly,0
+2021-05-30,Iran,Colombia,0,4,CONMEBOL WCQ,0
+2021-05-31,Canada,Slovakia,0,1,CONMEBOL WCQ,0
+2021-06-06,Jamaica,Ivory Coast,0,2,AFC WCQ,1
+2021-06-10,Serbia,Switzerland,3,2,CONMEBOL WCQ,0
+2021-06-16,Serbia,Belgium,1,2,Friendly,0
+2021-06-17,Colombia,Chile,0,1,Friendly,1
+2021-06-18,Denmark,USA,3,1,Friendly,0
+2021-06-18,Belgium,Algeria,4,0,FIFA World Cup,0
+2021-06-19,Denmark,Argentina,0,2,AFC WCQ,0
+2021-06-23,Belgium,Switzerland,1,0,CONCACAF WCQ,0
+2021-06-27,Slovakia,Ivory Coast,1,0,CONMEBOL WCQ,1
+2021-07-03,Tunisia,Slovakia,2,0,CONMEBOL WCQ,0
+2021-07-05,Ghana,Venezuela,1,1,AFC WCQ,0
+2021-07-08,Qatar,Uruguay,0,2,CONCACAF WCQ,0
+2021-07-18,Netherlands,England,1,1,CONMEBOL WCQ,0
+2021-07-18,Ivory Coast,Czechia,2,0,Friendly,1
+2021-07-23,Croatia,Portugal,0,2,UEFA Nations League,0
+2021-07-25,Italy,Chile,2,2,CONMEBOL WCQ,0
+2021-07-27,Cameroon,Saudi Arabia,2,2,UEFA Nations League,0
+2021-07-28,Italy,Australia,2,0,Friendly,0
+2021-07-30,Peru,Panama,0,2,CAF WCQ,1
+2021-07-30,Colombia,Iraq,2,0,FIFA World Cup,0
+2021-08-04,Saudi Arabia,Slovakia,0,1,CAF WCQ,0
+2021-08-09,Chile,South Africa,0,2,CAF WCQ,0
+2021-08-12,Nigeria,Croatia,2,2,AFC WCQ,1
+2021-08-13,Egypt,USA,1,1,FIFA World Cup,0
+2021-08-14,Spain,Peru,0,0,UEFA Nations League,0
+2021-08-20,Serbia,Saudi Arabia,4,3,AFC WCQ,1
+2021-08-20,Jamaica,Chile,0,1,UEFA Nations League,0
+2021-08-26,Mexico,Denmark,1,2,CONCACAF WCQ,1
+2021-08-28,South Africa,Netherlands,0,1,AFC WCQ,0
+2021-08-31,Ecuador,Cameroon,1,2,AFC WCQ,0
+2021-08-31,Austria,Belgium,0,2,CONMEBOL WCQ,0
+2021-09-01,Italy,Trinidad and Tobago,2,1,Friendly,0
+2021-09-02,Mexico,Netherlands,0,1,Friendly,0
+2021-09-05,Peru,Denmark,1,4,CAF WCQ,0
+2021-09-07,Slovakia,Ghana,3,0,CAF WCQ,0
+2021-09-09,Croatia,Algeria,1,0,AFC WCQ,1
+2021-09-10,Tunisia,Switzerland,1,1,CAF WCQ,0
+2021-09-10,Belgium,Egypt,1,0,CAF WCQ,1
+2021-09-14,Poland,Ecuador,0,0,UEFA Nations League,0
+2021-09-15,Costa Rica,South Korea,1,2,AFC WCQ,0
+2021-09-16,Poland,Iraq,3,1,Friendly,1
+2021-09-16,Algeria,Venezuela,1,2,Friendly,0
+2021-09-16,Czechia,Australia,3,2,CONCACAF WCQ,0
+2021-09-18,Iran,Portugal,0,2,CONMEBOL WCQ,0
+2021-09-22,Jamaica,Germany,0,2,CONMEBOL WCQ,0
+2021-09-23,Czechia,Spain,0,1,UEFA Nations League,1
+2021-09-24,Brazil,South Africa,2,2,Friendly,0
+2021-10-02,Argentina,Chile,4,1,Friendly,0
+2021-10-04,Slovakia,Panama,2,2,Friendly,0
+2021-10-06,Peru,Iraq,0,1,CONCACAF WCQ,0
+2021-10-06,Jamaica,Czechia,1,2,FIFA World Cup,0
+2021-10-06,Ivory Coast,Poland,2,3,CONMEBOL WCQ,0
+2021-10-07,Brazil,Portugal,0,0,CONCACAF WCQ,0
+2021-10-09,Poland,Iran,2,2,CAF WCQ,0
+2021-10-09,Czechia,Netherlands,4,2,AFC WCQ,1
+2021-10-11,South Korea,Austria,2,1,CAF WCQ,1
+2021-10-15,Slovakia,South Korea,3,2,FIFA World Cup,1
+2021-10-17,Cameroon,Croatia,0,2,CAF WCQ,0
+2021-10-25,England,Czechia,0,0,FIFA World Cup,0
+2021-10-25,Algeria,Croatia,0,2,UEFA Nations League,0
+2021-10-25,Nigeria,Serbia,2,0,CAF WCQ,1
+2021-10-29,South Korea,Slovakia,1,2,CAF WCQ,0
+2021-11-10,Chile,Belgium,1,2,CONCACAF WCQ,0
+2021-11-13,Cameroon,Panama,0,1,CAF WCQ,1
+2021-11-14,Chile,Cameroon,1,0,AFC WCQ,0
+2021-11-16,France,Jamaica,1,1,Friendly,0
+2021-11-16,Switzerland,Croatia,1,4,CONMEBOL WCQ,1
+2021-11-23,Saudi Arabia,Nigeria,1,3,Friendly,1
+2021-11-24,Belgium,Spain,0,1,CAF WCQ,0
+2021-11-28,Uruguay,Ghana,0,1,CONCACAF WCQ,1
+2021-11-28,Netherlands,Czechia,1,1,CONCACAF WCQ,0
+2021-11-29,Netherlands,Poland,1,0,CONCACAF WCQ,1
+2021-11-30,Uruguay,Spain,1,1,UEFA Nations League,0
+2021-12-07,Serbia,Iran,1,3,CONMEBOL WCQ,0
+2021-12-08,Argentina,Brazil,2,1,AFC WCQ,0
+2021-12-09,Portugal,France,1,1,FIFA World Cup,1
+2021-12-14,Qatar,South Africa,2,3,CONCACAF WCQ,0
+2021-12-15,Australia,Germany,0,2,CONCACAF WCQ,0
+2021-12-17,Tunisia,Egypt,1,1,CONCACAF WCQ,1
+2021-12-19,Canada,Germany,1,0,Friendly,0
+2021-12-20,Japan,South Africa,2,2,CONMEBOL WCQ,1
+2021-12-28,Canada,South Africa,3,3,UEFA Nations League,1
+2021-12-28,Canada,Switzerland,0,1,CONMEBOL WCQ,0
+2021-12-28,Colombia,Switzerland,2,2,FIFA World Cup,1
+2021-12-30,Iran,Serbia,1,3,FIFA World Cup,0
+2021-12-31,Uruguay,Canada,1,0,FIFA World Cup,1
+2022-01-04,Ghana,Mexico,0,0,CONCACAF WCQ,0
+2022-01-13,Brazil,Denmark,3,1,AFC WCQ,0
+2022-01-20,Slovakia,France,0,2,FIFA World Cup,0
+2022-01-22,Croatia,Japan,2,1,UEFA Nations League,0
+2022-01-23,Qatar,Slovakia,1,1,Friendly,0
+2022-01-24,Saudi Arabia,Denmark,3,4,CONCACAF WCQ,0
+2022-01-24,Germany,Qatar,3,1,Friendly,0
+2022-01-30,USA,Mexico,0,1,Friendly,0
+2022-01-30,Algeria,Spain,0,1,CONCACAF WCQ,1
+2022-01-31,Ivory Coast,Trinidad and Tobago,0,2,CONCACAF WCQ,0
+2022-02-01,Egypt,Denmark,1,2,AFC WCQ,1
+2022-02-03,Costa Rica,Brazil,0,1,CONMEBOL WCQ,0
+2022-02-04,South Africa,Tunisia,0,4,CONMEBOL WCQ,0
+2022-02-05,Saudi Arabia,Tunisia,0,3,CONMEBOL WCQ,0
+2022-02-09,Australia,Costa Rica,4,3,CONMEBOL WCQ,0
+2022-02-11,Serbia,Iraq,1,0,CONMEBOL WCQ,1
+2022-02-22,Switzerland,Chile,2,2,CONCACAF WCQ,1
+2022-02-23,Poland,Uruguay,1,0,Friendly,1
+2022-02-28,Trinidad and Tobago,Colombia,0,3,CONCACAF WCQ,1
+2022-02-28,Switzerland,Denmark,0,1,UEFA Nations League,0
+2022-03-01,Trinidad and Tobago,South Africa,0,1,Friendly,0
+2022-03-01,Poland,Senegal,0,1,CONCACAF WCQ,0
+2022-03-03,Brazil,Egypt,2,1,CAF WCQ,0
+2022-03-07,Saudi Arabia,Chile,2,1,UEFA Nations League,0
+2022-03-08,Uruguay,Ivory Coast,3,1,AFC WCQ,1
+2022-03-09,Panama,Algeria,0,1,UEFA Nations League,0
+2022-03-12,Serbia,Peru,2,3,CAF WCQ,0
+2022-03-12,Croatia,Tunisia,1,2,UEFA Nations League,1
+2022-03-16,Spain,Iran,1,2,CONCACAF WCQ,0
+2022-03-19,Nigeria,Japan,2,1,FIFA World Cup,1
+2022-03-24,Trinidad and Tobago,Chile,2,2,CAF WCQ,0
+2022-03-28,Uruguay,Germany,0,1,AFC WCQ,0
+2022-04-02,Switzerland,Peru,1,0,CAF WCQ,0
+2022-04-03,Qatar,Japan,2,3,CONCACAF WCQ,1
+2022-04-03,Czechia,Costa Rica,3,0,UEFA Nations League,0
+2022-04-09,Czechia,Spain,1,2,CAF WCQ,0
+2022-04-10,Belgium,Senegal,1,1,Friendly,0
+2022-04-16,Saudi Arabia,Venezuela,1,2,CONCACAF WCQ,0
+2022-04-20,Spain,Italy,1,2,CONCACAF WCQ,0
+2022-04-23,Iran,Denmark,0,1,CONMEBOL WCQ,1
+2022-04-23,Senegal,South Africa,3,4,CAF WCQ,1
+2022-04-24,France,Australia,2,2,UEFA Nations League,0
+2022-04-25,Australia,Czechia,1,2,Friendly,0
+2022-04-30,Panama,Algeria,0,1,CAF WCQ,1
+2022-05-01,Venezuela,South Korea,1,1,Friendly,0
+2022-05-02,Venezuela,Spain,3,4,CONMEBOL WCQ,0
+2022-05-04,Slovakia,Chile,1,2,UEFA Nations League,0
+2022-05-04,Czechia,Australia,2,2,Friendly,0
+2022-05-05,Switzerland,Senegal,0,1,AFC WCQ,1
+2022-05-06,Netherlands,Brazil,1,3,CONMEBOL WCQ,1
+2022-05-06,Switzerland,Peru,2,1,CONCACAF WCQ,1
+2022-05-13,France,Colombia,1,0,Friendly,1
+2022-05-15,Switzerland,Ivory Coast,1,0,UEFA Nations League,0
+2022-05-15,Egypt,Ecuador,2,2,FIFA World Cup,0
+2022-05-17,Slovakia,Costa Rica,0,0,CAF WCQ,0
+2022-05-19,Cameroon,Switzerland,0,3,Friendly,1
+2022-05-24,Slovakia,Argentina,0,2,CONMEBOL WCQ,1
+2022-05-25,Croatia,Denmark,2,3,FIFA World Cup,1
+2022-05-27,Japan,South Korea,1,0,Friendly,1
+2022-05-30,Slovakia,France,0,2,CAF WCQ,1
+2022-05-30,Iraq,Brazil,1,2,UEFA Nations League,1
+2022-06-01,Austria,Slovakia,2,1,CAF WCQ,0
+2022-06-01,Jamaica,Trinidad and Tobago,0,1,CONCACAF WCQ,1
+2022-06-02,South Africa,Serbia,0,4,CONCACAF WCQ,0
+2022-06-02,South Korea,Algeria,0,2,CAF WCQ,0
+2022-06-03,Ecuador,Egypt,1,0,CAF WCQ,0
+2022-06-04,Morocco,Serbia,2,0,FIFA World Cup,1
+2022-06-08,Serbia,Poland,3,3,CAF WCQ,1
+2022-06-09,Portugal,Egypt,1,0,Friendly,0
+2022-06-10,Australia,Qatar,0,2,CAF WCQ,0
+2022-06-13,Iran,Austria,2,4,CONMEBOL WCQ,0
+2022-06-18,Qatar,Nigeria,1,2,CAF WCQ,1
+2022-06-20,Colombia,Peru,1,1,FIFA World Cup,1
+2022-06-22,Argentina,Chile,1,1,AFC WCQ,1
+2022-06-26,Venezuela,Switzerland,2,2,FIFA World Cup,0
+2022-06-27,Germany,Colombia,3,1,CONMEBOL WCQ,0
+2022-07-01,Peru,Germany,2,3,CAF WCQ,0
+2022-07-01,Cameroon,Senegal,4,2,AFC WCQ,1
+2022-07-08,France,Australia,0,3,CONCACAF WCQ,1
+2022-07-09,Colombia,Iraq,2,1,CAF WCQ,0
+2022-07-14,Canada,Saudi Arabia,3,0,CONMEBOL WCQ,0
+2022-07-14,Colombia,Algeria,2,2,Friendly,0
+2022-07-15,Egypt,Iran,2,3,CONCACAF WCQ,1
+2022-07-15,Czechia,Egypt,4,2,FIFA World Cup,0
+2022-07-17,Colombia,Australia,2,1,CONCACAF WCQ,1
+2022-07-19,Portugal,Algeria,0,2,AFC WCQ,1
+2022-07-23,Iraq,Poland,2,2,Friendly,0
+2022-07-23,Saudi Arabia,England,0,0,CAF WCQ,0
+2022-07-24,Morocco,Iraq,1,2,CONCACAF WCQ,0
+2022-07-25,Qatar,Portugal,0,2,FIFA World Cup,1
+2022-07-26,Ghana,Serbia,0,3,CONMEBOL WCQ,0
+2022-07-28,Italy,South Korea,0,2,CONMEBOL WCQ,0
+2022-07-30,Saudi Arabia,Egypt,0,1,CONMEBOL WCQ,1
+2022-07-30,Germany,Colombia,1,0,CONCACAF WCQ,0
+2022-07-31,Iran,USA,1,1,Friendly,0
+2022-07-31,Italy,England,0,2,FIFA World Cup,0
+2022-08-04,Tunisia,Trinidad and Tobago,4,2,UEFA Nations League,0
+2022-08-07,Ghana,Iraq,2,1,CONCACAF WCQ,1
+2022-08-07,Australia,Saudi Arabia,1,0,Friendly,0
+2022-08-08,Nigeria,Mexico,2,1,AFC WCQ,1
+2022-08-08,Nigeria,Senegal,0,1,CONCACAF WCQ,1
+2022-08-10,Iran,Belgium,2,2,CAF WCQ,0
+2022-08-11,Senegal,Denmark,2,2,FIFA World Cup,0
+2022-08-13,Saudi Arabia,Ecuador,1,1,Friendly,0
+2022-08-18,Slovakia,Qatar,2,0,CAF WCQ,1
+2022-08-30,Czechia,USA,0,4,UEFA Nations League,0
+2022-08-30,Uruguay,Egypt,2,1,Friendly,0
+2022-08-31,Croatia,Colombia,0,0,CONMEBOL WCQ,0
+2022-09-03,Ecuador,Switzerland,2,0,FIFA World Cup,1
+2022-09-09,Nigeria,Senegal,0,2,CONCACAF WCQ,0
+2022-09-09,Iran,Tunisia,2,2,CAF WCQ,0
+2022-09-11,Iran,Peru,1,0,AFC WCQ,1
+2022-09-11,Switzerland,Brazil,0,1,CONCACAF WCQ,0
+2022-09-12,Iraq,Egypt,1,4,Friendly,1
+2022-09-21,Australia,Ecuador,2,1,UEFA Nations League,0
+2022-09-21,Saudi Arabia,Ecuador,0,1,AFC WCQ,0
+2022-09-21,Uruguay,South Korea,2,2,UEFA Nations League,1
+2022-09-22,Germany,Argentina,0,2,CONCACAF WCQ,0
+2022-09-26,Japan,Poland,2,1,CONCACAF WCQ,0
+2022-09-29,USA,Morocco,0,1,CONCACAF WCQ,0
+2022-10-02,Venezuela,Poland,1,0,AFC WCQ,0
+2022-10-03,Germany,Serbia,3,1,CONMEBOL WCQ,0
+2022-10-07,Colombia,Ivory Coast,0,0,UEFA Nations League,0
+2022-10-07,Cameroon,Slovakia,2,1,UEFA Nations League,1
+2022-10-09,Trinidad and Tobago,Panama,2,3,Friendly,1
+2022-10-10,Saudi Arabia,Senegal,0,3,Friendly,0
+2022-10-11,Colombia,Mexico,1,0,Friendly,0
+2022-10-15,USA,France,1,1,UEFA Nations League,1
+2022-10-17,Australia,South Africa,2,3,AFC WCQ,0
+2022-10-18,Senegal,Italy,2,3,UEFA Nations League,0
+2022-10-22,Mexico,Brazil,2,4,CONMEBOL WCQ,1
+2022-10-24,Senegal,Ghana,2,2,AFC WCQ,0
+2022-10-24,France,Chile,3,3,CONCACAF WCQ,0
+2022-10-26,Nigeria,Iran,4,3,Friendly,0
+2022-10-28,Portugal,Australia,0,0,UEFA Nations League,0
+2022-10-28,Tunisia,South Africa,0,0,FIFA World Cup,1
+2022-10-29,Serbia,Croatia,1,2,CAF WCQ,0
+2022-11-02,Saudi Arabia,Germany,3,3,AFC WCQ,0
+2022-11-04,Croatia,Germany,2,1,Friendly,0
+2022-11-04,Ecuador,Morocco,2,1,CONMEBOL WCQ,1
+2022-11-10,Saudi Arabia,Belgium,0,1,CONCACAF WCQ,1
+2022-11-11,Mexico,Costa Rica,0,1,FIFA World Cup,0
+2022-11-15,Saudi Arabia,Jamaica,3,3,CONCACAF WCQ,0
+2022-11-18,Panama,Switzerland,1,2,FIFA World Cup,0
+2022-11-20,Switzerland,Portugal,0,0,CAF WCQ,0
+2022-11-20,Trinidad and Tobago,Brazil,2,2,Friendly,1
+2022-11-22,Nigeria,South Korea,3,3,CAF WCQ,0
+2022-11-22,Argentina,Chile,1,1,FIFA World Cup,0
+2022-11-22,Morocco,Ecuador,2,1,CONCACAF WCQ,0
+2022-11-26,Australia,Saudi Arabia,1,0,CONMEBOL WCQ,1
+2022-11-27,USA,Argentina,1,2,UEFA Nations League,1
+2022-11-28,Iran,England,0,2,CAF WCQ,0
+2022-11-29,Iran,Tunisia,2,2,UEFA Nations League,1
+2022-11-30,Morocco,Australia,2,0,CONCACAF WCQ,0
+2022-12-03,Poland,Canada,1,2,Friendly,0
+2022-12-03,South Africa,Qatar,0,1,AFC WCQ,1
+2022-12-07,Spain,Denmark,1,1,FIFA World Cup,0
+2022-12-07,Serbia,Netherlands,1,4,Friendly,1
+2022-12-07,Colombia,Belgium,2,0,FIFA World Cup,1
+2022-12-07,Czechia,Croatia,1,2,CONMEBOL WCQ,0
+2022-12-11,Costa Rica,Netherlands,3,3,UEFA Nations League,1
+2022-12-12,Belgium,Algeria,2,4,CAF WCQ,0
+2022-12-12,South Africa,Qatar,1,2,FIFA World Cup,1
+2022-12-17,Chile,Uruguay,1,4,CONCACAF WCQ,1
+2022-12-18,Slovakia,Brazil,0,2,CAF WCQ,0
+2022-12-19,England,Jamaica,0,0,FIFA World Cup,0
+2022-12-20,Tunisia,Jamaica,4,0,UEFA Nations League,0
+2022-12-26,Croatia,Qatar,2,3,CAF WCQ,0
+2022-12-31,Mexico,Germany,2,2,CONMEBOL WCQ,0
+2023-01-02,Italy,Uruguay,1,3,UEFA Nations League,1
+2023-01-06,Tunisia,Ghana,0,0,FIFA World Cup,1
+2023-01-06,Peru,Colombia,1,2,Friendly,1
+2023-01-11,Australia,Nigeria,0,1,FIFA World Cup,1
+2023-01-12,Ecuador,Italy,2,3,Friendly,1
+2023-01-13,Brazil,Germany,1,1,UEFA Nations League,0
+2023-01-15,Panama,Italy,0,0,CAF WCQ,1
+2023-01-17,Serbia,Italy,0,1,Friendly,1
+2023-01-18,Canada,Slovakia,2,0,FIFA World Cup,0
+2023-01-19,Tunisia,Argentina,0,1,AFC WCQ,0
+2023-01-19,Denmark,England,1,2,CONCACAF WCQ,0
+2023-01-20,Czechia,Australia,0,4,CONCACAF WCQ,1
+2023-01-23,Algeria,Italy,0,1,Friendly,1
+2023-01-26,South Korea,Italy,0,2,CONCACAF WCQ,0
+2023-01-27,Iraq,Jamaica,1,2,CONCACAF WCQ,0
+2023-01-28,Costa Rica,Denmark,2,3,CAF WCQ,0
+2023-01-30,Croatia,Trinidad and Tobago,1,0,CAF WCQ,0
+2023-01-30,USA,Austria,0,2,CONMEBOL WCQ,0
+2023-02-02,Serbia,Panama,0,1,CONCACAF WCQ,1
+2023-02-06,Peru,Ecuador,1,3,CONMEBOL WCQ,0
+2023-02-06,Netherlands,Saudi Arabia,2,2,CONCACAF WCQ,1
+2023-02-07,Morocco,Belgium,0,0,AFC WCQ,0
+2023-02-10,Denmark,Slovakia,1,0,AFC WCQ,0
+2023-02-10,Netherlands,Egypt,4,2,CAF WCQ,0
+2023-02-12,Ecuador,Croatia,1,1,FIFA World Cup,0
+2023-02-13,Australia,Costa Rica,0,0,CONMEBOL WCQ,1
+2023-02-18,Uruguay,Canada,2,2,CONCACAF WCQ,0
+2023-02-19,France,Denmark,0,0,CONMEBOL WCQ,0
+2023-02-21,Chile,Portugal,0,0,UEFA Nations League,0
+2023-02-24,Trinidad and Tobago,Algeria,1,1,AFC WCQ,1
+2023-02-26,Egypt,Slovakia,0,1,UEFA Nations League,0
+2023-02-26,Poland,Uruguay,0,1,AFC WCQ,0
+2023-02-27,Japan,Argentina,0,1,Friendly,1
+2023-02-28,Iran,Switzerland,2,1,CONCACAF WCQ,0
+2023-03-05,Spain,Argentina,0,0,FIFA World Cup,0
+2023-03-08,Ivory Coast,Qatar,0,2,Friendly,0
+2023-03-10,Belgium,Nigeria,0,1,AFC WCQ,0
+2023-03-10,Cameroon,Panama,1,2,AFC WCQ,0
+2023-03-11,Saudi Arabia,Czechia,1,0,FIFA World Cup,1
+2023-03-13,Senegal,Algeria,0,4,CONMEBOL WCQ,1
+2023-03-13,Tunisia,Japan,1,2,Friendly,1
+2023-03-18,Slovakia,Australia,2,2,Friendly,1
+2023-03-19,Ecuador,South Korea,1,2,Friendly,0
+2023-03-29,Peru,Venezuela,1,2,CONMEBOL WCQ,0
+2023-04-02,England,Peru,0,0,CONMEBOL WCQ,0
+2023-04-05,Cameroon,Morocco,0,1,CONMEBOL WCQ,0
+2023-04-07,Austria,Serbia,0,1,CAF WCQ,0
+2023-04-10,Chile,France,0,0,Friendly,0
+2023-04-13,Chile,Uruguay,2,1,AFC WCQ,1
+2023-04-14,Nigeria,Mexico,1,2,CAF WCQ,0
+2023-04-15,Slovakia,Portugal,1,1,AFC WCQ,0
+2023-04-17,Italy,Colombia,1,0,UEFA Nations League,0
+2023-04-18,Czechia,Costa Rica,2,2,UEFA Nations League,0
+2023-04-21,Brazil,Ghana,1,1,CONMEBOL WCQ,0
+2023-04-22,South Africa,USA,2,2,Friendly,1
+2023-04-23,Morocco,Trinidad and Tobago,1,1,CONMEBOL WCQ,0
+2023-04-25,Ivory Coast,Panama,1,1,CONCACAF WCQ,0
+2023-04-26,Ecuador,Ivory Coast,2,0,AFC WCQ,1
+2023-04-29,Algeria,Netherlands,1,2,CONCACAF WCQ,1
+2023-04-29,South Africa,Brazil,0,2,CONMEBOL WCQ,0
+2023-04-30,Italy,France,0,2,FIFA World Cup,1
+2023-04-30,Chile,Panama,2,2,UEFA Nations League,0
+2023-05-02,Switzerland,Poland,4,1,AFC WCQ,0
+2023-05-04,Chile,Ecuador,2,2,CONMEBOL WCQ,0
+2023-05-04,Mexico,England,0,2,FIFA World Cup,0
+2023-05-06,South Korea,Austria,1,1,AFC WCQ,0
+2023-05-14,Uruguay,Serbia,0,2,FIFA World Cup,0
+2023-05-18,Czechia,Iran,2,2,Friendly,0
+2023-05-18,England,South Africa,2,0,FIFA World Cup,0
+2023-05-21,Portugal,Trinidad and Tobago,1,1,CAF WCQ,0
+2023-05-23,Belgium,Costa Rica,1,1,Friendly,0
+2023-05-24,Morocco,Trinidad and Tobago,2,1,AFC WCQ,1
+2023-05-24,Japan,Venezuela,1,0,FIFA World Cup,0
+2023-05-25,Brazil,Poland,3,1,UEFA Nations League,0
+2023-05-27,Poland,Trinidad and Tobago,1,1,CONCACAF WCQ,0
+2023-05-28,Colombia,Ghana,1,3,AFC WCQ,1
+2023-05-31,Netherlands,Ghana,2,1,FIFA World Cup,1
+2023-05-31,Italy,Austria,0,1,AFC WCQ,0
+2023-06-02,Cameroon,Egypt,0,1,UEFA Nations League,0
+2023-06-02,Germany,Italy,0,3,UEFA Nations League,0
+2023-06-04,Qatar,Ecuador,1,0,Friendly,0
+2023-06-07,Belgium,Morocco,1,2,CONCACAF WCQ,1
+2023-06-16,Australia,Iran,2,1,Friendly,1
+2023-06-16,Switzerland,Uruguay,1,2,CAF WCQ,0
+2023-06-17,Panama,Slovakia,1,1,CONCACAF WCQ,1
+2023-06-20,France,Poland,2,0,CAF WCQ,0
+2023-06-20,Saudi Arabia,Venezuela,1,0,AFC WCQ,0
+2023-06-21,Austria,Germany,1,1,FIFA World Cup,1
+2023-06-22,Morocco,Canada,2,1,UEFA Nations League,1
+2023-06-25,Croatia,Iraq,2,2,CAF WCQ,0
+2023-06-28,Australia,Argentina,0,3,CONMEBOL WCQ,0
+2023-06-30,France,Panama,2,0,FIFA World Cup,0
+2023-07-01,England,Portugal,0,1,FIFA World Cup,0
+2023-07-07,Netherlands,Peru,2,2,AFC WCQ,0
+2023-07-08,Argentina,Mexico,1,0,AFC WCQ,0
+2023-07-09,Czechia,Egypt,2,1,UEFA Nations League,1
+2023-07-11,Nigeria,Tunisia,1,4,CONMEBOL WCQ,0
+2023-07-15,Chile,Nigeria,0,1,UEFA Nations League,1
+2023-07-15,Uruguay,Argentina,0,1,CAF WCQ,1
+2023-07-18,Brazil,Belgium,1,0,FIFA World Cup,1
+2023-07-21,Argentina,Croatia,0,0,CONCACAF WCQ,1
+2023-07-24,Italy,Belgium,0,2,Friendly,1
+2023-07-25,Uruguay,Mexico,2,1,AFC WCQ,0
+2023-07-25,Egypt,Germany,0,1,Friendly,0
+2023-07-25,Cameroon,Canada,0,0,CONCACAF WCQ,0
+2023-07-26,Portugal,Trinidad and Tobago,0,2,FIFA World Cup,1
+2023-07-27,Tunisia,Slovakia,2,1,CAF WCQ,0
+2023-07-28,Morocco,Cameroon,0,2,CAF WCQ,0
+2023-07-28,Austria,Brazil,2,4,Friendly,1
+2023-07-29,Japan,Germany,2,2,CONMEBOL WCQ,1
+2023-07-30,Denmark,Algeria,0,2,CAF WCQ,0
+2023-08-02,Ivory Coast,Switzerland,1,1,CAF WCQ,0
+2023-08-03,Panama,Slovakia,1,4,CONCACAF WCQ,0
+2023-08-03,Argentina,Algeria,3,3,CAF WCQ,1
+2023-08-05,Ecuador,Iraq,3,0,Friendly,0
+2023-08-06,Portugal,Mexico,2,0,Friendly,0
+2023-08-09,Jamaica,Switzerland,3,3,UEFA Nations League,0
+2023-08-09,Qatar,France,0,2,CONMEBOL WCQ,0
+2023-08-10,Venezuela,Ghana,1,1,Friendly,1
+2023-08-10,USA,Japan,1,2,CONMEBOL WCQ,0
+2023-08-11,France,Spain,1,3,UEFA Nations League,1
+2023-08-12,USA,Ivory Coast,3,3,FIFA World Cup,0
+2023-08-13,Uruguay,Argentina,1,1,CONMEBOL WCQ,0
+2023-08-15,Morocco,Austria,1,1,CONMEBOL WCQ,1
+2023-08-18,Argentina,Belgium,1,0,CONCACAF WCQ,1
+2023-08-18,Austria,Jamaica,1,1,CONCACAF WCQ,1
+2023-08-20,Chile,South Africa,2,1,CAF WCQ,0
+2023-08-20,Austria,Jamaica,4,1,CONMEBOL WCQ,0
+2023-08-22,Iran,Belgium,0,3,UEFA Nations League,0
+2023-08-27,South Korea,Argentina,1,4,CONCACAF WCQ,0
+2023-08-27,Peru,Panama,0,3,CONMEBOL WCQ,0
+2023-08-29,Ecuador,Peru,2,1,UEFA Nations League,0
+2023-08-29,Venezuela,Ivory Coast,0,3,Friendly,0
+2023-08-30,Argentina,England,2,2,AFC WCQ,1
+2023-08-31,Iran,South Africa,0,0,CONCACAF WCQ,1
+2023-08-31,Czechia,Qatar,0,3,UEFA Nations League,1
+2023-09-01,Germany,Belgium,0,1,UEFA Nations League,1
+2023-09-03,Uruguay,Iraq,1,0,CAF WCQ,0
+2023-09-05,France,Switzerland,2,1,FIFA World Cup,0
+2023-09-07,Italy,Iran,2,2,CAF WCQ,0
+2023-09-07,Spain,Nigeria,0,2,CONMEBOL WCQ,1
+2023-09-09,South Korea,Ecuador,0,1,Friendly,0
+2023-09-10,Australia,Brazil,0,1,UEFA Nations League,0
+2023-09-13,Venezuela,Senegal,1,1,FIFA World Cup,0
+2023-09-17,France,Senegal,3,0,CONMEBOL WCQ,0
+2023-09-20,Austria,Senegal,3,1,CAF WCQ,0
+2023-09-20,Germany,Saudi Arabia,1,0,CAF WCQ,1
+2023-09-26,Peru,Tunisia,0,1,UEFA Nations League,0
+2023-09-28,South Africa,Trinidad and Tobago,1,2,Friendly,0
+2023-09-29,Japan,Serbia,3,4,FIFA World Cup,0
+2023-09-29,Qatar,Denmark,1,2,Friendly,1
+2023-10-03,Cameroon,Belgium,1,2,CONCACAF WCQ,0
+2023-10-04,Serbia,Denmark,1,2,AFC WCQ,1
+2023-10-06,Iraq,Ivory Coast,2,2,CAF WCQ,1
+2023-10-06,Egypt,Iraq,0,2,Friendly,0
+2023-10-08,Japan,Cameroon,1,2,CONCACAF WCQ,0
+2023-10-09,South Africa,USA,0,1,Friendly,0
+2023-10-11,Peru,Cameroon,0,3,CONCACAF WCQ,1
+2023-10-11,Portugal,Australia,2,0,Friendly,1
+2023-10-13,Netherlands,Senegal,1,2,FIFA World Cup,0
+2023-10-17,USA,Italy,3,1,FIFA World Cup,0
+2023-10-17,Austria,Japan,2,0,Friendly,0
+2023-10-21,Czechia,Australia,1,4,Friendly,0
+2023-10-22,Trinidad and Tobago,Ivory Coast,2,0,Friendly,0
+2023-10-23,England,Trinidad and Tobago,2,1,CONMEBOL WCQ,0
+2023-10-27,Nigeria,Japan,0,0,CONCACAF WCQ,0
+2023-10-27,Ivory Coast,Jamaica,1,4,CONCACAF WCQ,0
+2023-10-28,Chile,Mexico,2,3,CONMEBOL WCQ,0
+2023-10-28,USA,Qatar,3,1,CONCACAF WCQ,0
+2023-10-29,Japan,South Korea,2,4,CONCACAF WCQ,0
+2023-10-30,Egypt,Ghana,2,3,CAF WCQ,1
+2023-10-31,Trinidad and Tobago,Cameroon,2,1,UEFA Nations League,1
+2023-11-02,Mexico,Italy,0,0,UEFA Nations League,0
+2023-11-10,South Korea,South Africa,1,0,CONCACAF WCQ,1
+2023-11-14,Algeria,Czechia,0,1,UEFA Nations League,1
+2023-11-14,Nigeria,Japan,2,1,AFC WCQ,0
+2023-11-17,Jamaica,Egypt,1,0,CONMEBOL WCQ,0
+2023-11-18,Iraq,Croatia,2,3,FIFA World Cup,1
+2023-11-23,Morocco,Costa Rica,0,2,CONCACAF WCQ,0
+2023-12-05,Jamaica,Czechia,3,0,Friendly,0
+2023-12-06,Chile,Austria,3,3,UEFA Nations League,1
+2023-12-10,Japan,Czechia,0,4,CONCACAF WCQ,0
+2023-12-11,Poland,Saudi Arabia,2,1,CONMEBOL WCQ,0
+2023-12-13,Jamaica,Poland,1,1,Friendly,1
+2023-12-14,Serbia,Japan,0,1,AFC WCQ,0
+2023-12-15,Costa Rica,Argentina,0,3,CONCACAF WCQ,0
+2023-12-16,Panama,Netherlands,0,2,FIFA World Cup,1
+2023-12-17,Cameroon,England,0,2,CAF WCQ,0
+2023-12-20,Senegal,Slovakia,4,1,CAF WCQ,1
+2023-12-20,Brazil,Tunisia,2,0,CONCACAF WCQ,0
+2023-12-20,Ivory Coast,England,2,3,FIFA World Cup,1
+2023-12-21,Switzerland,Morocco,0,0,UEFA Nations League,0
+2023-12-21,Venezuela,Senegal,1,2,UEFA Nations League,0
+2023-12-23,Denmark,Qatar,0,2,FIFA World Cup,1
+2023-12-26,Egypt,Denmark,0,2,Friendly,0
+2023-12-27,Costa Rica,Senegal,1,1,Friendly,1
+2024-01-03,Costa Rica,Tunisia,1,0,FIFA World Cup,0
+2024-01-03,Senegal,Australia,0,2,FIFA World Cup,1
+2024-01-06,Iran,Belgium,0,2,CAF WCQ,0
+2024-01-09,Ghana,Argentina,1,1,UEFA Nations League,0
+2024-01-10,Saudi Arabia,England,0,1,CONCACAF WCQ,0
+2024-01-10,Chile,Cameroon,2,4,AFC WCQ,0
+2024-01-11,Costa Rica,Venezuela,0,0,AFC WCQ,0
+2024-01-12,England,USA,0,0,Friendly,1
+2024-01-16,Senegal,Spain,2,0,AFC WCQ,1
+2024-01-17,Nigeria,Austria,1,2,CONMEBOL WCQ,1
+2024-01-17,Spain,Colombia,2,1,FIFA World Cup,0
+2024-01-19,Costa Rica,Poland,0,4,AFC WCQ,0
+2024-01-19,England,Trinidad and Tobago,2,2,Friendly,1
+2024-01-20,Poland,Costa Rica,0,0,FIFA World Cup,1
+2024-01-21,South Africa,Brazil,2,2,UEFA Nations League,0
+2024-01-21,Egypt,Cameroon,0,0,AFC WCQ,0
+2024-01-21,Denmark,Ivory Coast,3,2,CONCACAF WCQ,1
+2024-01-22,Morocco,Iraq,2,1,FIFA World Cup,0
+2024-01-25,Nigeria,Slovakia,1,0,AFC WCQ,1
+2024-01-26,Canada,Colombia,1,2,FIFA World Cup,0
+2024-01-26,Slovakia,England,0,1,Friendly,1
+2024-01-27,Switzerland,Belgium,0,1,AFC WCQ,1
+2024-01-30,Ecuador,Nigeria,2,1,CAF WCQ,1
+2024-01-31,Colombia,Argentina,0,2,CAF WCQ,1
+2024-02-01,Ghana,Japan,1,2,CONCACAF WCQ,0
+2024-02-04,Chile,Mexico,0,1,AFC WCQ,1
+2024-02-06,Saudi Arabia,Poland,1,2,FIFA World Cup,1
+2024-02-08,Canada,South Korea,3,1,AFC WCQ,1
+2024-02-10,Cameroon,Qatar,2,0,CAF WCQ,1
+2024-02-11,Czechia,Serbia,3,3,CONCACAF WCQ,1
+2024-02-11,Austria,Saudi Arabia,0,0,Friendly,0
+2024-02-11,Colombia,Canada,0,1,CAF WCQ,1
+2024-02-13,USA,Egypt,0,2,Friendly,1
+2024-02-13,Serbia,England,1,1,UEFA Nations League,1
+2024-02-16,Panama,Peru,1,2,Friendly,0
+2024-02-16,Denmark,Jamaica,0,1,AFC WCQ,1
+2024-02-19,Ecuador,Costa Rica,2,0,AFC WCQ,0
+2024-02-20,Serbia,South Africa,0,0,AFC WCQ,0
+2024-02-20,Netherlands,Canada,0,2,FIFA World Cup,1
+2024-02-20,South Korea,Peru,2,1,FIFA World Cup,1
+2024-02-20,Trinidad and Tobago,Egypt,1,2,CONCACAF WCQ,0
+2024-02-21,Brazil,England,2,3,AFC WCQ,1
+2024-02-21,Nigeria,Qatar,3,3,FIFA World Cup,0
+2024-02-23,Ecuador,Iran,2,1,CONCACAF WCQ,0
+2024-02-25,Germany,Australia,2,0,UEFA Nations League,1
+2024-02-28,Czechia,Austria,1,1,AFC WCQ,0
+2024-02-29,Jamaica,Costa Rica,0,2,UEFA Nations League,0
+2024-03-01,Brazil,Senegal,2,2,CONMEBOL WCQ,1
+2024-03-06,Netherlands,England,0,1,FIFA World Cup,0
+2024-03-06,Morocco,Ecuador,2,0,Friendly,1
+2024-03-12,Italy,Australia,0,0,UEFA Nations League,0
+2024-03-16,Ecuador,Iraq,0,1,CONCACAF WCQ,1
+2024-03-16,Iran,USA,0,1,UEFA Nations League,0
+2024-03-17,USA,Cameroon,1,3,Friendly,0
+2024-03-20,France,Morocco,2,1,Friendly,0
+2024-03-24,Germany,Serbia,2,2,CONMEBOL WCQ,0
+2024-03-28,Ghana,Venezuela,1,1,UEFA Nations League,1
+2024-04-01,Nigeria,Algeria,0,2,CONMEBOL WCQ,0
+2024-04-01,Peru,Colombia,1,1,FIFA World Cup,0
+2024-04-01,Uruguay,Chile,1,1,UEFA Nations League,0
+2024-04-08,Netherlands,Ghana,1,0,CONMEBOL WCQ,1
+2024-04-11,Colombia,Mexico,1,0,FIFA World Cup,1
+2024-04-16,Croatia,Brazil,1,2,Friendly,0
+2024-04-16,Canada,South Korea,3,3,Friendly,0
+2024-04-20,Cameroon,Nigeria,0,3,Friendly,0
+2024-04-20,Canada,Spain,2,2,FIFA World Cup,0
+2024-04-22,Panama,Switzerland,0,4,AFC WCQ,0
+2024-04-24,Ghana,Chile,1,0,CONMEBOL WCQ,0
+2024-04-27,Denmark,Jamaica,1,0,FIFA World Cup,0
+2024-04-28,Denmark,Uruguay,1,0,FIFA World Cup,0
+2024-04-29,Serbia,Portugal,0,1,CONMEBOL WCQ,0
+2024-04-29,Mexico,Ecuador,1,2,AFC WCQ,0
+2024-04-30,Nigeria,Senegal,1,0,CONCACAF WCQ,0
+2024-05-01,Peru,Ivory Coast,1,2,CONMEBOL WCQ,0
+2024-05-01,Poland,Iran,2,0,AFC WCQ,0
+2024-05-02,Brazil,Uruguay,0,2,FIFA World Cup,1
+2024-05-02,Slovakia,Croatia,0,0,UEFA Nations League,0
+2024-05-04,Qatar,Mexico,1,2,CONCACAF WCQ,1
+2024-05-08,South Africa,Iran,2,3,Friendly,0
+2024-05-14,Denmark,Senegal,2,1,CONMEBOL WCQ,0
+2024-05-17,Italy,Saudi Arabia,0,1,CONCACAF WCQ,1
+2024-05-17,Cameroon,Switzerland,1,1,AFC WCQ,0
+2024-05-19,Jamaica,Qatar,2,2,Friendly,0
+2024-05-21,Egypt,South Africa,0,2,FIFA World Cup,1
+2024-05-21,Argentina,France,2,2,Friendly,0
+2024-05-21,Panama,Saudi Arabia,0,3,Friendly,0
+2024-05-22,Poland,Algeria,1,0,CONCACAF WCQ,1
+2024-05-25,England,Austria,1,0,FIFA World Cup,1
+2024-05-25,Algeria,Czechia,0,1,CONCACAF WCQ,0
+2024-05-30,Egypt,Qatar,3,3,FIFA World Cup,0
+2024-05-30,Switzerland,Qatar,2,1,CAF WCQ,1
+2024-05-31,Czechia,Costa Rica,1,2,FIFA World Cup,0
+2024-06-01,Uruguay,Peru,3,1,UEFA Nations League,1
+2024-06-02,Trinidad and Tobago,Chile,1,1,AFC WCQ,1
+2024-06-08,Italy,Algeria,4,2,FIFA World Cup,0
+2024-06-10,Canada,Tunisia,0,3,CAF WCQ,0
+2024-06-11,Netherlands,Chile,2,0,CAF WCQ,0
+2024-06-12,Panama,Mexico,3,3,AFC WCQ,0
+2024-06-17,Croatia,France,2,0,CONMEBOL WCQ,0
+2024-06-18,Trinidad and Tobago,Serbia,1,0,AFC WCQ,1
+2024-06-20,Senegal,Germany,0,1,Friendly,0
+2024-06-20,Slovakia,Qatar,4,2,CONCACAF WCQ,0
+2024-06-23,South Korea,Czechia,1,0,AFC WCQ,0
+2024-06-24,Tunisia,Serbia,2,2,CONCACAF WCQ,1
+2024-06-26,Australia,USA,1,2,CONMEBOL WCQ,1
+2024-06-27,Uruguay,Austria,1,0,AFC WCQ,1
+2024-06-27,Slovakia,Switzerland,1,2,AFC WCQ,1
+2024-06-30,South Africa,France,0,0,FIFA World Cup,1
+2024-07-06,Germany,South Korea,0,2,CONMEBOL WCQ,1
+2024-07-06,Jamaica,Poland,0,2,CAF WCQ,0
+2024-07-08,France,Tunisia,2,1,UEFA Nations League,0
+2024-07-08,Qatar,Nigeria,4,3,Friendly,0
+2024-07-09,USA,Canada,2,0,CONCACAF WCQ,1
+2024-07-11,Qatar,Canada,0,1,CONCACAF WCQ,0
+2024-07-11,Ivory Coast,Canada,2,4,CAF WCQ,0
+2024-07-13,Spain,Colombia,2,2,CAF WCQ,0
+2024-07-13,France,Denmark,2,3,CONCACAF WCQ,0
+2024-07-14,Chile,Italy,1,2,CAF WCQ,1
+2024-07-16,Spain,Switzerland,2,1,CONMEBOL WCQ,1
+2024-07-18,Uruguay,Colombia,0,2,CONMEBOL WCQ,0
+2024-07-19,USA,Jamaica,3,2,Friendly,0
+2024-07-20,USA,Iraq,1,1,Friendly,1
+2024-07-24,Tunisia,Trinidad and Tobago,1,2,Friendly,1
+2024-07-29,Serbia,Panama,4,2,CONMEBOL WCQ,0
+2024-07-30,Serbia,Netherlands,0,3,CAF WCQ,0
+2024-07-31,South Africa,Netherlands,0,2,CONCACAF WCQ,0
+2024-07-31,Algeria,South Africa,3,3,UEFA Nations League,0
+2024-07-31,Portugal,Saudi Arabia,1,0,Friendly,0
+2024-08-01,Costa Rica,Brazil,1,2,CONCACAF WCQ,0
+2024-08-02,Venezuela,Morocco,0,1,CONMEBOL WCQ,0
+2024-08-03,Czechia,Iran,1,2,CONMEBOL WCQ,0
+2024-08-04,Poland,Uruguay,3,3,CONCACAF WCQ,1
+2024-08-07,England,Japan,2,0,FIFA World Cup,0
+2024-08-11,Costa Rica,Cameroon,0,1,FIFA World Cup,0
+2024-08-13,Qatar,Austria,0,4,Friendly,1
+2024-08-16,Spain,Ivory Coast,2,0,UEFA Nations League,0
+2024-08-20,Netherlands,USA,2,2,CONCACAF WCQ,0
+2024-08-22,Canada,Slovakia,2,2,FIFA World Cup,0
+2024-08-24,Iraq,Saudi Arabia,1,2,CONMEBOL WCQ,0
+2024-08-26,Belgium,France,1,0,UEFA Nations League,0
+2024-08-31,Qatar,Jamaica,1,0,Friendly,0
+2024-08-31,Belgium,Trinidad and Tobago,0,2,CAF WCQ,1
+2024-09-01,England,Canada,0,0,AFC WCQ,0
+2024-09-02,Poland,Algeria,3,2,CONCACAF WCQ,0
+2024-09-03,USA,South Africa,2,4,CONMEBOL WCQ,0
+2024-09-06,Senegal,Panama,2,1,Friendly,0
+2024-09-08,Italy,Egypt,2,2,AFC WCQ,0
+2024-09-09,Spain,Denmark,0,2,CAF WCQ,0
+2024-09-10,Cameroon,Serbia,2,0,Friendly,0
+2024-09-12,Austria,Panama,1,0,CONMEBOL WCQ,0
+2024-09-13,Canada,Venezuela,1,0,Friendly,1
+2024-09-16,Brazil,Belgium,2,1,CONCACAF WCQ,0
+2024-09-19,Japan,Panama,1,2,CONMEBOL WCQ,0
+2024-09-21,Netherlands,Ecuador,3,3,FIFA World Cup,1
+2024-09-23,Slovakia,Ivory Coast,0,1,CONMEBOL WCQ,0
+2024-09-25,Chile,Iran,2,2,CAF WCQ,0
+2024-09-26,Croatia,Czechia,1,3,Friendly,0
+2024-09-28,Belgium,Nigeria,2,0,FIFA World Cup,1
+2024-09-28,Venezuela,Morocco,0,1,Friendly,0
+2024-09-29,Poland,Peru,2,1,CONCACAF WCQ,0
+2024-09-30,Chile,Jamaica,1,0,CONMEBOL WCQ,1
+2024-10-01,England,Croatia,2,1,CONCACAF WCQ,0
+2024-10-01,Senegal,Uruguay,1,1,CAF WCQ,0
+2024-10-02,Peru,Canada,4,0,FIFA World Cup,1
+2024-10-03,Algeria,Ecuador,0,2,UEFA Nations League,0
+2024-10-03,Czechia,Trinidad and Tobago,2,1,CONCACAF WCQ,0
+2024-10-09,Japan,South Africa,1,1,AFC WCQ,1
+2024-10-11,Ivory Coast,Germany,0,4,CONMEBOL WCQ,0
+2024-10-13,Spain,Australia,2,0,FIFA World Cup,0
+2024-10-14,Ecuador,Denmark,1,0,CAF WCQ,1
+2024-10-15,Italy,Jamaica,0,0,CONCACAF WCQ,1
+2024-10-16,USA,Ghana,0,0,AFC WCQ,0
+2024-10-24,Cameroon,Qatar,1,2,UEFA Nations League,0
+2024-10-26,Germany,Ecuador,2,2,CAF WCQ,1
+2024-10-26,Senegal,South Korea,0,1,CAF WCQ,0
+2024-10-27,Senegal,Nigeria,0,2,CONMEBOL WCQ,0
+2024-10-28,Italy,Morocco,2,2,Friendly,1
+2024-10-28,Peru,Morocco,0,2,FIFA World Cup,1
+2024-10-29,Jamaica,Trinidad and Tobago,1,2,CONMEBOL WCQ,0
+2024-10-30,South Korea,France,1,1,FIFA World Cup,1
+2024-10-30,Croatia,South Korea,0,0,CONCACAF WCQ,0
+2024-10-31,Nigeria,Jamaica,3,0,FIFA World Cup,0
+2024-10-31,Slovakia,Algeria,2,3,FIFA World Cup,0
+2024-11-04,Italy,South Africa,1,1,Friendly,1
+2024-11-06,Mexico,USA,2,1,CONMEBOL WCQ,0
+2024-11-09,France,Venezuela,3,1,CAF WCQ,1
+2024-11-09,Brazil,Saudi Arabia,2,2,UEFA Nations League,1
+2024-11-09,Morocco,Croatia,4,0,UEFA Nations League,1
+2024-11-10,Uruguay,Ivory Coast,3,4,CONCACAF WCQ,1
+2024-11-11,Italy,Algeria,0,1,Friendly,0
+2024-11-24,Tunisia,England,1,2,Friendly,0
+2024-11-24,Mexico,Australia,0,4,UEFA Nations League,1
+2024-12-04,USA,Peru,2,1,UEFA Nations League,1
+2024-12-04,Austria,Qatar,3,1,CAF WCQ,1
+2024-12-09,France,Senegal,0,0,CAF WCQ,0
+2024-12-10,Egypt,Italy,0,1,CONCACAF WCQ,0
+2024-12-11,Serbia,Croatia,0,3,CAF WCQ,1
+2024-12-13,Ghana,Trinidad and Tobago,0,1,AFC WCQ,0
+2024-12-13,Morocco,Jamaica,0,2,UEFA Nations League,1
+2024-12-17,Cameroon,Poland,0,3,AFC WCQ,0
+2024-12-24,Japan,Mexico,1,2,CONCACAF WCQ,1
+2024-12-26,Nigeria,Ivory Coast,3,0,CONMEBOL WCQ,0
+2024-12-27,Spain,Italy,4,0,FIFA World Cup,0
+2024-12-30,Argentina,Tunisia,1,0,UEFA Nations League,0
+2024-12-30,Czechia,Argentina,1,2,CONCACAF WCQ,0
+2025-01-01,Belgium,Portugal,2,2,CONCACAF WCQ,0
+2025-01-02,Croatia,Switzerland,2,2,AFC WCQ,1
+2025-01-02,Brazil,Trinidad and Tobago,0,4,CAF WCQ,1
+2025-01-03,Slovakia,Venezuela,0,1,FIFA World Cup,0
+2025-01-06,South Africa,Algeria,0,1,AFC WCQ,1
+2025-01-07,Ivory Coast,France,1,3,UEFA Nations League,1
+2025-01-10,Australia,Panama,2,2,Friendly,0
+2025-01-10,Senegal,Ivory Coast,1,1,Friendly,1
+2025-01-11,Canada,Morocco,0,2,CAF WCQ,1
+2025-01-15,Qatar,South Africa,3,3,UEFA Nations League,1
+2025-01-16,Morocco,Argentina,0,1,CAF WCQ,0
+2025-01-20,France,Spain,2,2,CAF WCQ,0
+2025-01-22,Tunisia,Cameroon,1,1,FIFA World Cup,1
+2025-01-24,Argentina,Mexico,2,0,CAF WCQ,0
+2025-01-25,Egypt,Poland,2,0,UEFA Nations League,0
+2025-01-25,France,Peru,1,1,AFC WCQ,0
+2025-01-26,Slovakia,Croatia,1,1,CAF WCQ,0
+2025-02-03,Ivory Coast,Italy,0,2,CONMEBOL WCQ,1
+2025-02-04,Serbia,Uruguay,2,2,AFC WCQ,0
+2025-02-04,Spain,Venezuela,0,2,Friendly,0
+2025-02-04,England,Qatar,1,0,Friendly,0
+2025-02-06,Senegal,Peru,0,2,FIFA World Cup,0
+2025-02-15,Panama,Peru,3,3,CONCACAF WCQ,0
+2025-02-16,Morocco,Costa Rica,2,1,AFC WCQ,0
+2025-02-18,Morocco,Poland,1,1,UEFA Nations League,0
+2025-02-20,Algeria,Ecuador,1,1,AFC WCQ,1
+2025-02-28,Slovakia,Czechia,1,2,Friendly,1
+2025-03-03,Belgium,Canada,2,4,FIFA World Cup,0
+2025-03-05,Iran,Egypt,2,0,CAF WCQ,0
+2025-03-06,Uruguay,Algeria,2,2,CAF WCQ,0
+2025-03-07,Saudi Arabia,South Africa,1,0,CONCACAF WCQ,1
+2025-03-08,Tunisia,Canada,1,2,AFC WCQ,1
+2025-03-10,Algeria,England,0,0,Friendly,0
+2025-03-13,Panama,Poland,4,2,CAF WCQ,0
+2025-03-14,Costa Rica,Belgium,1,1,FIFA World Cup,0
+2025-03-16,Iraq,Ecuador,1,1,AFC WCQ,1
+2025-03-17,Germany,Netherlands,2,0,CONMEBOL WCQ,0
+2025-03-17,Switzerland,Mexico,1,2,FIFA World Cup,0
+2025-03-18,Senegal,Nigeria,1,1,CAF WCQ,0
+2025-03-26,Ghana,Germany,1,2,CAF WCQ,0
+2025-03-26,Belgium,England,3,4,AFC WCQ,1
+2025-03-29,Saudi Arabia,Chile,0,1,Friendly,1
+2025-03-29,Uruguay,Germany,1,2,CONCACAF WCQ,0
+2025-04-02,Canada,Iran,2,0,CONCACAF WCQ,0
+2025-04-02,Cameroon,Denmark,0,1,FIFA World Cup,0
+2025-04-04,Denmark,Switzerland,0,0,Friendly,1
+2025-04-07,Ivory Coast,Switzerland,1,1,AFC WCQ,0
+2025-04-07,Poland,South Africa,4,0,CONCACAF WCQ,0
+2025-04-08,Italy,Mexico,1,0,AFC WCQ,0
+2025-04-13,Panama,Uruguay,3,0,CONCACAF WCQ,1
+2025-04-15,Japan,Panama,1,2,FIFA World Cup,0
+2025-04-15,Qatar,Morocco,0,0,CAF WCQ,0
+2025-04-17,Japan,Australia,3,4,CONMEBOL WCQ,1
+2025-04-24,Cameroon,Nigeria,2,0,Friendly,1
+2025-04-24,Costa Rica,South Africa,2,2,Friendly,1
+2025-04-28,Algeria,Ecuador,0,0,CONCACAF WCQ,1
+2025-05-01,Switzerland,Serbia,0,0,CAF WCQ,0
+2025-05-03,England,Brazil,2,3,CONMEBOL WCQ,0
+2025-05-08,Germany,Colombia,0,0,CAF WCQ,0
+2025-05-08,Ecuador,Saudi Arabia,2,2,Friendly,1
+2025-05-09,Ivory Coast,Argentina,1,2,CONMEBOL WCQ,0
+2025-05-12,Trinidad and Tobago,Serbia,4,3,CONCACAF WCQ,0
+2025-05-12,Mexico,Saudi Arabia,4,3,FIFA World Cup,0
+2025-05-12,Ecuador,Belgium,2,2,FIFA World Cup,0
+2025-05-13,Canada,Ghana,1,3,Friendly,0
+2025-05-14,Qatar,Ecuador,0,2,CAF WCQ,1
+2025-05-18,Ivory Coast,Japan,2,0,UEFA Nations League,1
+2025-05-19,Australia,England,0,2,CONMEBOL WCQ,0
+2025-05-19,Peru,South Africa,1,1,AFC WCQ,0
+2025-05-20,England,Poland,3,1,CONMEBOL WCQ,0
+2025-05-21,Trinidad and Tobago,Cameroon,2,2,CONMEBOL WCQ,0
+2025-05-25,Jamaica,Argentina,0,1,CONMEBOL WCQ,1
+2025-05-27,Brazil,Australia,3,3,CAF WCQ,1
+2025-05-30,Morocco,Senegal,0,1,CONCACAF WCQ,1
+2025-06-01,South Korea,Argentina,1,2,CAF WCQ,0
+2025-06-05,Ivory Coast,Trinidad and Tobago,0,2,AFC WCQ,1
+2025-06-08,South Korea,Italy,3,1,CAF WCQ,1
+2025-06-08,Ghana,England,2,2,AFC WCQ,1
+2025-06-09,Brazil,Morocco,2,1,Friendly,1
+2025-06-09,France,South Africa,2,1,Friendly,0
+2025-06-10,Brazil,Croatia,2,2,UEFA Nations League,1
+2025-06-13,England,Denmark,0,0,CONCACAF WCQ,0
+2025-06-19,Mexico,Germany,3,2,AFC WCQ,0
+2025-06-20,Colombia,Trinidad and Tobago,0,1,FIFA World Cup,1
+2025-06-21,Morocco,Argentina,0,2,FIFA World Cup,0
+2025-06-21,Slovakia,Colombia,2,2,Friendly,0
+2025-06-23,Brazil,USA,2,0,Friendly,0
+2025-06-24,France,Austria,2,2,FIFA World Cup,1
+2025-06-25,Austria,USA,1,1,CONCACAF WCQ,1
+2025-06-26,Belgium,Trinidad and Tobago,2,1,CAF WCQ,0
+2025-06-28,Saudi Arabia,Belgium,3,3,CONMEBOL WCQ,1
+2025-06-29,Spain,Ecuador,2,1,CAF WCQ,1
+2025-06-30,Uruguay,Germany,1,1,CONCACAF WCQ,0
+2025-07-05,Cameroon,Austria,1,2,AFC WCQ,0
+2025-07-12,Canada,USA,4,2,AFC WCQ,1
+2025-07-14,Brazil,Tunisia,1,1,CAF WCQ,1
+2025-07-16,Costa Rica,Poland,0,1,Friendly,0
+2025-07-16,Colombia,Austria,1,0,AFC WCQ,0
+2025-07-17,Venezuela,South Korea,0,2,FIFA World Cup,1
+2025-07-19,Netherlands,USA,2,3,AFC WCQ,0
+2025-07-20,South Africa,USA,1,2,Friendly,0
+2025-07-21,Tunisia,Qatar,1,1,Friendly,0
+2025-07-23,Germany,Iran,1,1,CONCACAF WCQ,0
+2025-07-27,Iran,Costa Rica,1,3,UEFA Nations League,0
+2025-07-27,Iran,Tunisia,1,4,FIFA World Cup,0
+2025-07-30,Spain,Tunisia,2,1,CONCACAF WCQ,0
+2025-08-01,Panama,Saudi Arabia,0,2,AFC WCQ,1
+2025-08-05,Morocco,Cameroon,4,2,UEFA Nations League,1
+2025-08-05,Costa Rica,Algeria,1,0,AFC WCQ,0
+2025-08-07,Australia,France,1,3,CONMEBOL WCQ,1
+2025-08-09,Costa Rica,Jamaica,0,1,UEFA Nations League,0
+2025-08-10,Egypt,Netherlands,0,1,FIFA World Cup,1
+2025-08-11,Ecuador,Australia,0,0,CONCACAF WCQ,0
+2025-08-14,Panama,Nigeria,0,1,Friendly,1
+2025-08-14,Brazil,Venezuela,1,1,Friendly,0
+2025-08-15,France,Belgium,2,1,CONCACAF WCQ,1
+2025-08-16,Chile,Jamaica,0,0,CONCACAF WCQ,0
+2025-08-17,England,Costa Rica,1,0,FIFA World Cup,0
+2025-08-20,Switzerland,Portugal,1,0,UEFA Nations League,0
+2025-08-22,Jamaica,Ghana,2,2,CONCACAF WCQ,0
+2025-08-22,Slovakia,Egypt,0,2,FIFA World Cup,1
+2025-08-26,Argentina,Saudi Arabia,3,3,FIFA World Cup,0
+2025-08-31,England,Uruguay,2,1,CONMEBOL WCQ,1
+2025-08-31,Algeria,Egypt,2,0,CONCACAF WCQ,0
+2025-09-02,England,Chile,0,1,CAF WCQ,0
+2025-09-05,Venezuela,Slovakia,2,3,CAF WCQ,0
+2025-09-07,England,Venezuela,1,0,Friendly,0
+2025-09-08,Tunisia,Serbia,1,1,Friendly,1
+2025-09-12,Trinidad and Tobago,Tunisia,4,0,Friendly,0
+2025-09-14,Iran,Senegal,1,1,FIFA World Cup,1
+2025-09-18,Iran,Serbia,2,2,CONMEBOL WCQ,0
+2025-09-19,Ivory Coast,Cameroon,0,1,UEFA Nations League,0
+2025-09-19,Egypt,Denmark,1,1,FIFA World Cup,0
+2025-09-19,Colombia,Denmark,2,0,UEFA Nations League,0
+2025-09-22,Austria,Mexico,2,0,Friendly,0
+2025-09-22,Morocco,Egypt,1,0,CAF WCQ,0
+2025-09-23,Mexico,Denmark,1,1,UEFA Nations League,0
+2025-09-23,Netherlands,Iraq,2,2,FIFA World Cup,1
+2025-09-24,Algeria,Belgium,1,1,AFC WCQ,1
+2025-09-24,Australia,France,0,2,FIFA World Cup,0
+2025-09-25,Algeria,Netherlands,1,1,Friendly,1
+2025-10-03,Egypt,Nigeria,1,0,CONCACAF WCQ,0
+2025-10-06,Netherlands,Egypt,0,1,AFC WCQ,0
+2025-10-06,Serbia,Portugal,2,2,CONCACAF WCQ,0
+2025-10-07,Austria,Poland,1,4,CONMEBOL WCQ,0
+2025-10-10,Denmark,Ecuador,0,1,FIFA World Cup,1
+2025-10-11,Spain,Saudi Arabia,1,0,FIFA World Cup,1
+2025-10-15,Iraq,Ghana,3,0,UEFA Nations League,1
+2025-10-16,Mexico,South Africa,3,3,Friendly,0
+2025-10-16,Colombia,Portugal,2,1,AFC WCQ,1
+2025-10-20,Nigeria,Mexico,0,3,CONCACAF WCQ,0
+2025-10-21,Belgium,Ghana,2,1,FIFA World Cup,0
+2025-10-22,Denmark,Spain,3,2,CAF WCQ,0
+2025-10-25,Senegal,Serbia,3,3,CONCACAF WCQ,0
+2025-10-29,USA,Croatia,2,1,CONMEBOL WCQ,1
+2025-11-02,Netherlands,Trinidad and Tobago,3,2,UEFA Nations League,1
+2025-11-02,Venezuela,Czechia,0,4,AFC WCQ,0
+2025-11-02,Denmark,Cameroon,3,1,CONCACAF WCQ,0
+2025-11-03,Italy,Portugal,1,1,CONMEBOL WCQ,1
+2025-11-04,Argentina,Netherlands,0,2,Friendly,1
+2025-11-05,Ecuador,Serbia,2,1,FIFA World Cup,0
+2025-11-08,Serbia,Cameroon,1,1,AFC WCQ,1
+2025-11-09,Trinidad and Tobago,Austria,4,3,FIFA World Cup,0
+2025-11-12,Mexico,Denmark,1,1,UEFA Nations League,0
+2025-11-16,Brazil,Spain,4,2,FIFA World Cup,1
+2025-11-20,Spain,Denmark,4,0,FIFA World Cup,0
+2025-11-25,Morocco,Panama,2,2,CAF WCQ,0
+2025-11-25,Canada,South Africa,1,0,CAF WCQ,1
+2025-11-29,Senegal,Austria,1,1,UEFA Nations League,0
+2025-11-30,Senegal,Uruguay,2,0,FIFA World Cup,0
+2025-11-30,Tunisia,Austria,0,2,CONCACAF WCQ,1

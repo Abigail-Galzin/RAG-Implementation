@@ -1,0 +1,22 @@
+# WorldCup Oracle 2026 — Dependencies
+# All free/open-source except Anthropic API (free tier available)
+
+# Core ML
+xgboost>=2.0.0
+scikit-learn>=1.4.0
+numpy>=1.26.0
+pandas>=2.0.0
+
+# Vector Store (free, local)
+chromadb>=0.5.0
+
+# LLM (free via claude.ai; API key needed for oracle_agent.py)
+anthropic>=0.40.0
+
+# Web UI
+streamlit>=1.35.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+tqdm>=4.66.0

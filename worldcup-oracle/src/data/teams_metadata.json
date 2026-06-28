@@ -1,0 +1,482 @@
+{
+  "Brazil": {
+    "elo_rating": 2080,
+    "fifa_ranking": 27,
+    "confederation": "CONMEBOL",
+    "world_cup_titles": 5,
+    "avg_age_squad": 24.4,
+    "coach": "Coach of Brazil",
+    "home_stadium": "National Stadium of Brazil",
+    "recent_form": "DLWWW"
+  },
+  "Argentina": {
+    "elo_rating": 2140,
+    "fifa_ranking": 52,
+    "confederation": "CONMEBOL",
+    "world_cup_titles": 3,
+    "avg_age_squad": 29.6,
+    "coach": "Coach of Argentina",
+    "home_stadium": "National Stadium of Argentina",
+    "recent_form": "WWWDL"
+  },
+  "Germany": {
+    "elo_rating": 1990,
+    "fifa_ranking": 33,
+    "confederation": "UEFA",
+    "world_cup_titles": 4,
+    "avg_age_squad": 27.5,
+    "coach": "Coach of Germany",
+    "home_stadium": "National Stadium of Germany",
+    "recent_form": "WWWWW"
+  },
+  "France": {
+    "elo_rating": 2050,
+    "fifa_ranking": 3,
+    "confederation": "UEFA",
+    "world_cup_titles": 2,
+    "avg_age_squad": 28.6,
+    "coach": "Coach of France",
+    "home_stadium": "National Stadium of France",
+    "recent_form": "WWDLL"
+  },
+  "Spain": {
+    "elo_rating": 1990,
+    "fifa_ranking": 4,
+    "confederation": "UEFA",
+    "world_cup_titles": 1,
+    "avg_age_squad": 26.8,
+    "coach": "Coach of Spain",
+    "home_stadium": "National Stadium of Spain",
+    "recent_form": "DLWWW"
+  },
+  "Italy": {
+    "elo_rating": 1910,
+    "fifa_ranking": 2,
+    "confederation": "UEFA",
+    "world_cup_titles": 4,
+    "avg_age_squad": 29.9,
+    "coach": "Coach of Italy",
+    "home_stadium": "National Stadium of Italy",
+    "recent_form": "WWDLL"
+  },
+  "England": {
+    "elo_rating": 1960,
+    "fifa_ranking": 5,
+    "confederation": "UEFA",
+    "world_cup_titles": 1,
+    "avg_age_squad": 24.5,
+    "coach": "Coach of England",
+    "home_stadium": "National Stadium of England",
+    "recent_form": "DLWWW"
+  },
+  "Portugal": {
+    "elo_rating": 1950,
+    "fifa_ranking": 38,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.4,
+    "coach": "Coach of Portugal",
+    "home_stadium": "National Stadium of Portugal",
+    "recent_form": "WWWWW"
+  },
+  "Netherlands": {
+    "elo_rating": 1940,
+    "fifa_ranking": 31,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.2,
+    "coach": "Coach of Netherlands",
+    "home_stadium": "National Stadium of Netherlands",
+    "recent_form": "DLWWW"
+  },
+  "Belgium": {
+    "elo_rating": 1920,
+    "fifa_ranking": 9,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.9,
+    "coach": "Coach of Belgium",
+    "home_stadium": "National Stadium of Belgium",
+    "recent_form": "WWDLL"
+  },
+  "Uruguay": {
+    "elo_rating": 1860,
+    "fifa_ranking": 36,
+    "confederation": "CONMEBOL",
+    "world_cup_titles": 2,
+    "avg_age_squad": 24.9,
+    "coach": "Coach of Uruguay",
+    "home_stadium": "National Stadium of Uruguay",
+    "recent_form": "WWWDL"
+  },
+  "Colombia": {
+    "elo_rating": 1820,
+    "fifa_ranking": 25,
+    "confederation": "CONMEBOL",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.3,
+    "coach": "Coach of Colombia",
+    "home_stadium": "National Stadium of Colombia",
+    "recent_form": "DLWWW"
+  },
+  "Mexico": {
+    "elo_rating": 1790,
+    "fifa_ranking": 20,
+    "confederation": "CONCACAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.2,
+    "coach": "Coach of Mexico",
+    "home_stadium": "National Stadium of Mexico",
+    "recent_form": "WWWWW"
+  },
+  "USA": {
+    "elo_rating": 1780,
+    "fifa_ranking": 14,
+    "confederation": "CONCACAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.5,
+    "coach": "Coach of USA",
+    "home_stadium": "National Stadium of USA",
+    "recent_form": "WDLWW"
+  },
+  "Canada": {
+    "elo_rating": 1760,
+    "fifa_ranking": 45,
+    "confederation": "CONCACAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 26.4,
+    "coach": "Coach of Canada",
+    "home_stadium": "National Stadium of Canada",
+    "recent_form": "DLWWW"
+  },
+  "Croatia": {
+    "elo_rating": 1870,
+    "fifa_ranking": 37,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.3,
+    "coach": "Coach of Croatia",
+    "home_stadium": "National Stadium of Croatia",
+    "recent_form": "WWWDL"
+  },
+  "Denmark": {
+    "elo_rating": 1840,
+    "fifa_ranking": 17,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.7,
+    "coach": "Coach of Denmark",
+    "home_stadium": "National Stadium of Denmark",
+    "recent_form": "WWDLL"
+  },
+  "Switzerland": {
+    "elo_rating": 1830,
+    "fifa_ranking": 54,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.4,
+    "coach": "Coach of Switzerland",
+    "home_stadium": "National Stadium of Switzerland",
+    "recent_form": "DLWWW"
+  },
+  "Poland": {
+    "elo_rating": 1770,
+    "fifa_ranking": 9,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.6,
+    "coach": "Coach of Poland",
+    "home_stadium": "National Stadium of Poland",
+    "recent_form": "WDLWW"
+  },
+  "Senegal": {
+    "elo_rating": 1810,
+    "fifa_ranking": 11,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.0,
+    "coach": "Coach of Senegal",
+    "home_stadium": "National Stadium of Senegal",
+    "recent_form": "WWDLL"
+  },
+  "Morocco": {
+    "elo_rating": 1800,
+    "fifa_ranking": 10,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.6,
+    "coach": "Coach of Morocco",
+    "home_stadium": "National Stadium of Morocco",
+    "recent_form": "WWWWW"
+  },
+  "Japan": {
+    "elo_rating": 1790,
+    "fifa_ranking": 6,
+    "confederation": "AFC",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.5,
+    "coach": "Coach of Japan",
+    "home_stadium": "National Stadium of Japan",
+    "recent_form": "DLWWW"
+  },
+  "South Korea": {
+    "elo_rating": 1770,
+    "fifa_ranking": 49,
+    "confederation": "AFC",
+    "world_cup_titles": 0,
+    "avg_age_squad": 24.0,
+    "coach": "Coach of South Korea",
+    "home_stadium": "National Stadium of South Korea",
+    "recent_form": "DLWWW"
+  },
+  "Australia": {
+    "elo_rating": 1750,
+    "fifa_ranking": 40,
+    "confederation": "AFC",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.9,
+    "coach": "Coach of Australia",
+    "home_stadium": "National Stadium of Australia",
+    "recent_form": "WWWWW"
+  },
+  "Ecuador": {
+    "elo_rating": 1720,
+    "fifa_ranking": 13,
+    "confederation": "CONMEBOL",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.9,
+    "coach": "Coach of Ecuador",
+    "home_stadium": "National Stadium of Ecuador",
+    "recent_form": "WWWDL"
+  },
+  "Chile": {
+    "elo_rating": 1710,
+    "fifa_ranking": 15,
+    "confederation": "CONMEBOL",
+    "world_cup_titles": 0,
+    "avg_age_squad": 23.7,
+    "coach": "Coach of Chile",
+    "home_stadium": "National Stadium of Chile",
+    "recent_form": "WDLWW"
+  },
+  "Peru": {
+    "elo_rating": 1685,
+    "fifa_ranking": 30,
+    "confederation": "CONMEBOL",
+    "world_cup_titles": 0,
+    "avg_age_squad": 26.3,
+    "coach": "Coach of Peru",
+    "home_stadium": "National Stadium of Peru",
+    "recent_form": "DLWWW"
+  },
+  "Venezuela": {
+    "elo_rating": 1655,
+    "fifa_ranking": 30,
+    "confederation": "CONMEBOL",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.5,
+    "coach": "Coach of Venezuela",
+    "home_stadium": "National Stadium of Venezuela",
+    "recent_form": "WWDLL"
+  },
+  "Costa Rica": {
+    "elo_rating": 1614,
+    "fifa_ranking": 43,
+    "confederation": "CONCACAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.2,
+    "coach": "Coach of Costa Rica",
+    "home_stadium": "National Stadium of Costa Rica",
+    "recent_form": "DLWWW"
+  },
+  "Panama": {
+    "elo_rating": 1654,
+    "fifa_ranking": 48,
+    "confederation": "CONCACAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 24.9,
+    "coach": "Coach of Panama",
+    "home_stadium": "National Stadium of Panama",
+    "recent_form": "DLWWW"
+  },
+  "Jamaica": {
+    "elo_rating": 1692,
+    "fifa_ranking": 11,
+    "confederation": "CONCACAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 24.4,
+    "coach": "Coach of Jamaica",
+    "home_stadium": "National Stadium of Jamaica",
+    "recent_form": "DLWWW"
+  },
+  "Trinidad and Tobago": {
+    "elo_rating": 1666,
+    "fifa_ranking": 49,
+    "confederation": "CONCACAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.1,
+    "coach": "Coach of Trinidad and Tobago",
+    "home_stadium": "National Stadium of Trinidad and Tobago",
+    "recent_form": "DLWWW"
+  },
+  "Saudi Arabia": {
+    "elo_rating": 1640,
+    "fifa_ranking": 51,
+    "confederation": "AFC",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.5,
+    "coach": "Coach of Saudi Arabia",
+    "home_stadium": "National Stadium of Saudi Arabia",
+    "recent_form": "WDLWW"
+  },
+  "Iran": {
+    "elo_rating": 1700,
+    "fifa_ranking": 33,
+    "confederation": "AFC",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.6,
+    "coach": "Coach of Iran",
+    "home_stadium": "National Stadium of Iran",
+    "recent_form": "WWDLL"
+  },
+  "Qatar": {
+    "elo_rating": 1613,
+    "fifa_ranking": 37,
+    "confederation": "AFC",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.9,
+    "coach": "Coach of Qatar",
+    "home_stadium": "National Stadium of Qatar",
+    "recent_form": "WWWDL"
+  },
+  "Iraq": {
+    "elo_rating": 1682,
+    "fifa_ranking": 50,
+    "confederation": "AFC",
+    "world_cup_titles": 0,
+    "avg_age_squad": 24.5,
+    "coach": "Coach of Iraq",
+    "home_stadium": "National Stadium of Iraq",
+    "recent_form": "WDLWW"
+  },
+  "Nigeria": {
+    "elo_rating": 1730,
+    "fifa_ranking": 48,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.5,
+    "coach": "Coach of Nigeria",
+    "home_stadium": "National Stadium of Nigeria",
+    "recent_form": "DLWWW"
+  },
+  "Ghana": {
+    "elo_rating": 1648,
+    "fifa_ranking": 46,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.4,
+    "coach": "Coach of Ghana",
+    "home_stadium": "National Stadium of Ghana",
+    "recent_form": "WWDLL"
+  },
+  "Cameroon": {
+    "elo_rating": 1621,
+    "fifa_ranking": 30,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.9,
+    "coach": "Coach of Cameroon",
+    "home_stadium": "National Stadium of Cameroon",
+    "recent_form": "WDLWW"
+  },
+  "Ivory Coast": {
+    "elo_rating": 1637,
+    "fifa_ranking": 60,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 26.6,
+    "coach": "Coach of Ivory Coast",
+    "home_stadium": "National Stadium of Ivory Coast",
+    "recent_form": "WWWWW"
+  },
+  "Tunisia": {
+    "elo_rating": 1656,
+    "fifa_ranking": 13,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 27.9,
+    "coach": "Coach of Tunisia",
+    "home_stadium": "National Stadium of Tunisia",
+    "recent_form": "WDLWW"
+  },
+  "Algeria": {
+    "elo_rating": 1651,
+    "fifa_ranking": 12,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.9,
+    "coach": "Coach of Algeria",
+    "home_stadium": "National Stadium of Algeria",
+    "recent_form": "WWWDL"
+  },
+  "Egypt": {
+    "elo_rating": 1684,
+    "fifa_ranking": 42,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 29.4,
+    "coach": "Coach of Egypt",
+    "home_stadium": "National Stadium of Egypt",
+    "recent_form": "WWWWW"
+  },
+  "South Africa": {
+    "elo_rating": 1647,
+    "fifa_ranking": 6,
+    "confederation": "CAF",
+    "world_cup_titles": 0,
+    "avg_age_squad": 29.9,
+    "coach": "Coach of South Africa",
+    "home_stadium": "National Stadium of South Africa",
+    "recent_form": "DLWWW"
+  },
+  "Serbia": {
+    "elo_rating": 1720,
+    "fifa_ranking": 6,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 26.3,
+    "coach": "Coach of Serbia",
+    "home_stadium": "National Stadium of Serbia",
+    "recent_form": "DLWWW"
+  },
+  "Austria": {
+    "elo_rating": 1710,
+    "fifa_ranking": 19,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 28.5,
+    "coach": "Coach of Austria",
+    "home_stadium": "National Stadium of Austria",
+    "recent_form": "WDLWW"
+  },
+  "Czechia": {
+    "elo_rating": 1646,
+    "fifa_ranking": 53,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 25.4,
+    "coach": "Coach of Czechia",
+    "home_stadium": "National Stadium of Czechia",
+    "recent_form": "WWDLL"
+  },
+  "Slovakia": {
+    "elo_rating": 1653,
+    "fifa_ranking": 40,
+    "confederation": "UEFA",
+    "world_cup_titles": 0,
+    "avg_age_squad": 26.8,
+    "coach": "Coach of Slovakia",
+    "home_stadium": "National Stadium of Slovakia",
+    "recent_form": "WWWWW"
+  }
+}
